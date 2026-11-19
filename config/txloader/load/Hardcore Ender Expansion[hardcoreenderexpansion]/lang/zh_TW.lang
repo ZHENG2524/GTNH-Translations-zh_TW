@@ -789,3 +789,5 @@ ec.reg.862=它會使用連續的飽含 $b:~energy_cluster:腐化能量$ 的飛�
 ec.reg.863=當被殺死時,會極罕見的掉落 $i:~auricion.
 ec.reg.864=掠奪附魔可以提升掉落機率.
 ec.reg.523=$i:~charm_pouch必須放在物品欄內,其中的$i:~charm:護符$才會生效.若安裝了Baubles或Baubles Expanded,也可以裝備在對應欄位.
+ec.title.main=Hardcore Ender Expansion - 終界圖鑑
+ec.title.main.bacon=Hardcore Bacon Expansion - 培根圖鑑

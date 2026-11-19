@@ -29,3 +29,7 @@ nei.options.tools.dump.neiaddons.dumped=%s 已匯出至 %s
 nei.options.tools.dump.neiaddons.bee_mutations=蜜蜂變異
 nei.options.tools.dump.neiaddons.tree_mutations=樹木變異
 nei.options.tools.dump.neiaddons.flower_mutations=花卉變異
+bdew.neiaddons.requirement.block=所需方塊
+bdew.neiaddons.requirement.blocks=所需方塊
+bdew.neiaddons.requirement.flowers=花
+bdew.neiaddons.requirement.pollen=花粉目標

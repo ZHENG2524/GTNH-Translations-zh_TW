@@ -1337,3 +1337,7 @@ gui.tooltips.appliedenergistics2.TypeFilterShowItemsOnly=只顯示物品
 gui.tooltips.appliedenergistics2.TypeFilterShowFluidsOnly=只顯示流體液滴(FC)
 gui.tooltips.appliedenergistics2.PinsSectionDisabled=標記區已禁用
 gui.appliedenergistics2.units.appliedenergstics=AE
+chat.appliedenergistics2.PatternRepeaterRouteOutputTrue=路由樣板輸出。
+chat.appliedenergistics2.PatternRepeaterRouteOutputFalse=忽略樣板輸出。
+waila.appliedenergistics2.RouteOutputTrue=§5路由輸出§r
+waila.appliedenergistics2.RouteOutputFalse=§5忽略輸出§r

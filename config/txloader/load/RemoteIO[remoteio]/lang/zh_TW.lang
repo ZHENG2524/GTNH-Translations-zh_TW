@@ -88,3 +88,6 @@ tile.machine.reservoir.name=蓄水箱
 tile.machine.heater.name=岩漿加熱器
 tile.intelligentWorkbench.name=智慧工作台
 tile.skylight.name=天窗
+documentation.category.block.upper=方塊
+documentation.category.item.upper=物品
+documentation.category.other.upper=其他

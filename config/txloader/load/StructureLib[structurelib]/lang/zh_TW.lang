@@ -203,3 +203,4 @@ structurelib.sortedregistry.inventoryproviders.5000-main-inventory=玩家主物�
 structurelib.sortedregistry.inventoryproviders.5000-main-inventory.tooltip=你的主物品欄中的36個槽位。護甲槽除外。
 structurelib.sortedregistry.inventoryproviders.7000-ender-inventory=終界箱子物品欄
 structurelib.sortedregistry.inventoryproviders.7000-ender-inventory.tooltip=連線到你的原版終界箱。需要身上至少有一個“終界揹包”之類的物品才能工作。
+item.structurelib.debugConstructableTrigger.name=除錯多方塊結構全息投影機
