@@ -53,3 +53,8 @@ gui.detrav.scanner.hint.invert=雙擊以反轉背景顏色
 # Prospector scanners
 gt.detrav.metatool.01.name=探礦儀（%s）
 gt.detrav.metatool.01.electric.name=電子探礦儀（%s）
+detrav.scanner.found.fluid=流體
+detrav.scanner.fail.chunks=掃描在 %s 個區塊失敗。祝下次好運！
+gui.detrav.scanner.all=全部
+detrav.scanner.chat.cancel=已取消待處理的掃描
+detrav.scanner.chat.scanning=掃描中...

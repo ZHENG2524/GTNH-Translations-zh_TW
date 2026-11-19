@@ -74,3 +74,4 @@ littletiles.little_bag.fill=已滿 %d%%
 littletiles.little_bag.materials=%d / %d 種材料
 littletiles.little_bag.hint=小方塊會轉換回材料
 littletiles.partial_tiles.amount=%d / %d 個小方塊
+tile.LTMissing.name=缺失方塊

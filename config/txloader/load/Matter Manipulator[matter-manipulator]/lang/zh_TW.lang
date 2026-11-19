@@ -314,3 +314,23 @@ mm.info.error.could_not_move_block=無法移動位於X=%d，Y=%d，Z=%d的方塊
 mm.info.error.could_not_move_protected_block=無法移動位於X=%d，Y=%d，Z=%d的受保護方塊：%s
 mm.info.error.could_not_move_invulnerable_block=無法移動位於X=%d，Y=%d，Z=%d的不可破壞方塊：%s
 mm.info.error.could_not_move_blocked_block=位於X=%d，Y=%d，Z=%d的源方塊%s的目標位置被阻擋
+mm.gui.smart_copy.interface_mode=現有介面：%s
+mm.gui.smart_copy.interface_mode.copy=僅複製
+mm.gui.smart_copy.interface_mode.convert_to_p2p=轉換成 P2P
+mm.gui.smart_copy.p2p_interface_mode=貼上的 P2P 介面：%s
+mm.gui.smart_copy.p2p_interface_mode.link_to_original=連結回原始介面
+mm.gui.smart_copy.p2p_interface_mode.copy_patterns=複製樣板
+mm.gui.smart_copy.copy_ae_patterns=複製 AE2 樣板：%s
+mm.info.crafting_errors=合成錯誤：
+mm.info.crafting_error_item=%sx %s
+mm.info.auto_craft_failed=自動合成失敗：%s
+mm.info.crafting_error_unknown=AE2 無法辨識失敗的物品（合成已取消或沒有可用的 CPU）
+mm.info.crafting_error_cancelled=AE2 合成連結已取消
+mm.info.crafting_error_calculation_not_started=AE2 尚未開始合成計算
+mm.info.crafting_error_cpu_unavailable=沒有可用或容量足夠的 AE2 合成 CPU
+mm.info.warning.p2p_source_changed=複製的介面已不在原處，因此未將其轉換為 P2P 輸入
+mm.info.warning.could_not_place_p2p_source=無法放置 P2P 輸入，介面已退還給你
+mm.chat.item.details.tier=等級：%s
+mm.tooltip.copying.interface_mode=現有介面：%s
+mm.tooltip.copying.p2p_interface_mode=貼上的 P2P 介面：%s
+mm.tooltip.copying.copy_ae_patterns=複製 AE2 樣板：%s

@@ -462,3 +462,4 @@ gt.blockmachines.projectmodulepumpt2.name=太空鑽機模組 Mk-II
 gt.blockmachines.projectmodulepumpt3.name=太空鑽機模組 Mk-III
 gt.blockmachines.projectmoduleresearch.name=太空研究模組
 gt.blockmachines.spaceelevator.name=太空電梯
+ig.infodata.dyson_swarm.modules_lost.fmt=本週期消耗的模組：§e%s§r

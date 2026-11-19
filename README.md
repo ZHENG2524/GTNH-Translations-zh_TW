@@ -7,8 +7,8 @@
 讓物品、機器、任務書和手冊都用台灣玩家熟悉的中文呈現。
 
 [![Release](https://img.shields.io/github/v/release/ZHENG2524/GTNH-Translations-zh_TW?include_prereleases&style=flat-square&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=2563eb)](../../releases)
-[![GTNH](https://img.shields.io/badge/GTNH-2.8.4-16a34a?style=flat-square)](https://www.gtnewhorizons.com/)
-[![GregTech](https://img.shields.io/badge/GregTech-5.09.51.482-f59e0b?style=flat-square)](https://github.com/GTNewHorizons/GT5-Unofficial)
+[![GTNH](https://img.shields.io/badge/GTNH-2.9.0-16a34a?style=flat-square)](https://www.gtnewhorizons.com/)
+[![GregTech](https://img.shields.io/badge/GregTech-5.09.54.265-f59e0b?style=flat-square)](https://github.com/GTNewHorizons/GT5-Unofficial)
 [![Stars](https://img.shields.io/github/stars/ZHENG2524/GTNH-Translations-zh_TW?style=flat-square&color=eab308)](../../stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/ZHENG2524/GTNH-Translations-zh_TW?style=flat-square&label=%E6%9C%80%E5%BE%8C%E6%9B%B4%E6%96%B0)](../../commits/main)
 

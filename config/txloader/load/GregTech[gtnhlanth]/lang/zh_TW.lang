@@ -297,3 +297,6 @@ TargetChamber.hint.11=提示方塊：4號：輸出匯流排
 TargetChamber.hint.12=提示方塊：5號：束流輸入倉
 beamline.particleinput=輸入粒子資訊：
 GT5U.gui.text.dissolution_ratio=§7流體輸入比例錯誤
+particle.name.fmt=%s (%s)
+"fluid.1,4-Butanediol"=1,4-丁二醇
+"fluid.Acidicised 1,4-Butanediol"=酸化1,4-丁二醇

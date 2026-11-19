@@ -620,3 +620,5 @@ command.buildcraft.buildcraft.deop.desc=- %s：移除 FakePlayer 管理員權限
 command.buildcraft.buildcraft.deop.help=撤銷BC模擬玩家(以採石場，機器人等名義執行動作)伺服器op權限.
 command.buildcraft.buildcraft.deop.format=格式: /%s
 item.pipePlug.name=管塞
+buildcraft.tanks.differentFluid=無法放在這裡：垂直堆疊的儲罐必須裝相同流體
+buildcraft.tanks.cannotConnectTanks=無法放在這裡：放在這裡會連接裝有不同流體的儲罐

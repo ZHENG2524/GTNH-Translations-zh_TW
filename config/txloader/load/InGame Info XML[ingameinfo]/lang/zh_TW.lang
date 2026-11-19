@@ -318,3 +318,4 @@ commands.ingameinfoxml.success=完成!
 commands.ingameinfoxml.failure=出現了錯誤!
 commands.ingameinfoxml.enable=InGame Info XML介面現在已啟用.
 commands.ingameinfoxml.disable=InGame Info XML介面現在已禁用.
+ingameinfoxml.tag.nextrain.disabled=天氣已停用

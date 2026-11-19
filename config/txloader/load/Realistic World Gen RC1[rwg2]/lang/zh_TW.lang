@@ -1,0 +1,15 @@
+generator.RWG2=真實世界生成-RC1
+generator.RWG2_CONTINENTS=真實世界生成-RC1 平滑版
+rwg2.buginfo.line1=GTNH 2.2.0.0 附帶的 RWG 版本有一個錯誤，導致世界生成方式與先前版本不同。
+rwg2.buginfo.line2=該錯誤已修復，之後的生成將恢復為 2.2.0.0 之前的風格。
+rwg2.buginfo.line3=可惜的是，無法自動偵測這個世界建立時使用的是哪個版本。
+rwg2.buginfo.line4=為了讓兩個版本的玩家都能在自己的世界繼續遊玩，不產生難看的新區塊邊界，
+rwg2.buginfo.line5=此版本的 RWG 兩者都支援，但升級世界時需要你選擇要使用哪一個。
+rwg2.buginfo.perlin= 是除 2.2.0.0 外所有版本使用的版本
+rwg2.buginfo.opensimplex= 是 2.2.0.0 使用的版本
+rwg2.noise.current_type=目前的噪聲類型為 %s
+rwg2.noise.unchanged=噪聲類型未變更。
+rwg2.noise.was_set_to.unknown=噪聲類型已設為 UNKNOWN，將預設使用 Perlin。
+rwg2.noise.was_set_to.generic=噪聲類型已設為 %s
+rwg2.noise.instant_new_chunks=所有新區塊都會立即以所選演算法生成。
+rwg2.noise.needs_restart=必須重新載入世界（伺服器重啟或單人重新登入）變更才會生效。
