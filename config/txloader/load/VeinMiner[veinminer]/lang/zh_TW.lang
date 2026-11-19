@@ -1,0 +1,93 @@
+# Command usage/error（指令語法保持原文）
+command.veinminer=/veinminer mode/blocklist/toollist/blocklimit/radius/per_tick/saveconfig/reloadconfig/help
+command.veinminer.enable=/veinminer mode auto/sneak/no_sneak
+command.veinminer.blocklist=/veinminer blocklist %s add/remove <mod id>:<block name> <metadata>
+command.veinminer.toollist=/veinminer toollist %s add/remove <tool id>
+
+command.veinminer.hasclient=你的用戶端似乎也裝了 VeinMiner，請改用 /veinminerc 指令。
+
+# Client command usage
+command.veinminerc.set.disabled=已停用 VeinMiner 用戶端按鍵綁定。
+command.veinminerc.set.pressed=已設定 VeinMiner 用戶端按鍵綁定：按下按鍵時啟用。
+command.veinminerc.set.released=已設定 VeinMiner 用戶端按鍵綁定：按下按鍵時停用。
+
+# Command result/Mode status
+command.veinminer.set.disable=VeinMiner 啟用方式：已停用
+command.veinminer.set.auto=VeinMiner 啟用方式：使用用戶端按鍵綁定
+command.veinminer.set.sneak=VeinMiner 啟用方式：潛行時
+command.veinminer.set.nosneak=VeinMiner 啟用方式：未潛行時
+
+# Command blocklist
+command.veinminer.blocklist.actionerror=/veinminer blocklist %s add/remove <mod id>:<block name> <metadata>
+command.veinminer.blocklist.itemerror=/veinminer blocklist %s %s  <mod id>:<block name> <metadata>
+command.veinminer.blocklist.add=已把 %s/%d 加入 %s 方塊白名單
+command.veinminer.blocklist.remove=已把 %s/%d 從 %s 方塊白名單移除
+
+# Command toollist
+command.veinminer.toollist.actionerror=/veinminer toollist %s add/remove <tool id>
+command.veinminer.toollist.itemerror=/veinminer toollist %s %s <tool id>
+command.veinminer.toollist.add=已把 %s 加入 %s 工具清單
+command.veinminer.toollist.remove=已把 %s 從 %s 工具清單移除
+
+command.veinminer.blocklimit=/veinminer blocklimit [-1 - 2147483647]
+command.veinminer.blocklimit.set=已把方塊上限設為 %d 個方塊
+command.veinminer.range=/veinminer radius [-1 - 1000]
+command.veinminer.range.set=已把半徑上限設為 %d 格
+command.veinminer.pertick=/veinminer per_tick <# blocks to destroy each tick>
+command.veinminer.pertick.set=已設定每刻破壞 %d 個方塊
+
+command.veinminer.saveconfig=已把設定儲存到設定檔
+command.veinminer.loadconfig=已從設定檔重新載入設定
+
+command.veinminer.cannotuse=非玩家不能使用 VeinMiner 指令
+command.veinminer.permissionDenied=你沒有權限使用這個子指令
+
+# Preferred mode confirmation
+mod.veinminer.preferredmode.auto=VeinMiner 使用用戶端按鍵綁定，詳情見模組設定。
+mod.veinminer.preferredmode.sneak=VeinMiner 已設定為潛行時啟用。
+mod.veinminer.preferredmode.nosneak=VeinMiner 已設定為潛行時停用。
+
+mod.veinminer.finished.tooHungry=你太餓了，無法使用 VeinMiner。
+mod.veinminer.finished.noExp=你的經驗不足，無法使用 VeinMiner。
+
+# Controls
+veinminer.key.category=Vein Miner
+veinminer.key.enable=啟用 Vein Miner
+
+# Command help.
+command.veinminer.help1=可用的子指令：
+command.veinminer.help2='mode'：變更 VeinMiner 的啟用模式
+command.veinminer.help3='blocklist'：把方塊加入 VeinMiner 白名單或從中移除
+command.veinminer.help4='toollist'：新增或移除可配合 VeinMiner 使用的工具
+command.veinminer.help5='blocklimit'：設定 VeinMiner 一次最多能破壞的方塊數量
+command.veinminer.help6='radius'：設定 VeinMiner 從第一個被破壞的方塊起，最遠收集方塊的距離
+command.veinminer.help7='per_tick'：設定 VeinMiner 破壞方塊的速率
+command.veinminer.help8='saveconfig'：把目前的設定值儲存到設定檔
+command.veinminer.help9='reloadconfig'：從設定檔載入設定值
+command.veinminer.help10='help'：顯示這段說明
+command.veinminer.help.enable1=可用的啟用模式：
+command.veinminer.help.enable2='auto'：以按鍵綁定啟用（用戶端沒裝模組時無效）。
+command.veinminer.help.enable3='sneak'：潛行時啟用
+command.veinminer.help.enable4='no_sneak'：未潛行時啟用
+
+# GUI config
+gui.veinminer.back=返回
+gui.veinminer.config=VeinMiner 設定
+gui.veinminer.config.disabled=已停用
+gui.veinminer.config.pressed=按下按鍵時
+gui.veinminer.config.released=放開按鍵時
+gui.veinminer.config.sneak=潛行時
+gui.veinminer.config.nosneak=未潛行時
+gui.veinminer.config.enable.text=啟用 VeinMiner：
+gui.veinminer.config.range=範圍：%d 個方塊
+gui.veinminer.config.blocklimit=方塊上限：%d 個方塊
+gui.veinminer.config.blocklimit.infinite=方塊上限：無限
+gui.veinminer.config.toolTypes=工具類型
+gui.veinminer.config.blocklist=方塊清單
+gui.veinminer.config.toollist=工具清單
+gui.veinminer.unknown=<未知>
+gui.veinminer.item.delete=從清單刪除
+gui.veinminer.item.add=新增
+gui.veinminer.item.clear=清空
+gui.veinminer.title.toollist=%s 工具清單
+gui.veinminer.title.blocklist=%s 方塊清單
