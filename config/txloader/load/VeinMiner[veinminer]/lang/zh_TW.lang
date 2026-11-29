@@ -4,16 +4,16 @@ command.veinminer.enable=/veinminer mode auto/sneak/no_sneak
 command.veinminer.blocklist=/veinminer blocklist %s add/remove <mod id>:<block name> <metadata>
 command.veinminer.toollist=/veinminer toollist %s add/remove <tool id>
 
-command.veinminer.hasclient=你的用戶端似乎也裝了 VeinMiner，請改用 /veinminerc 指令。
+command.veinminer.hasclient=你的客戶端似乎也裝了 VeinMiner，請改用 /veinminerc 指令。
 
 # Client command usage
-command.veinminerc.set.disabled=已停用 VeinMiner 用戶端按鍵綁定。
-command.veinminerc.set.pressed=已設定 VeinMiner 用戶端按鍵綁定：按下按鍵時啟用。
-command.veinminerc.set.released=已設定 VeinMiner 用戶端按鍵綁定：按下按鍵時停用。
+command.veinminerc.set.disabled=已停用 VeinMiner 客戶端按鍵綁定。
+command.veinminerc.set.pressed=已設定 VeinMiner 客戶端按鍵綁定：按下按鍵時啟用。
+command.veinminerc.set.released=已設定 VeinMiner 客戶端按鍵綁定：按下按鍵時停用。
 
 # Command result/Mode status
 command.veinminer.set.disable=VeinMiner 啟用方式：已停用
-command.veinminer.set.auto=VeinMiner 啟用方式：使用用戶端按鍵綁定
+command.veinminer.set.auto=VeinMiner 啟用方式：使用客戶端按鍵綁定
 command.veinminer.set.sneak=VeinMiner 啟用方式：潛行時
 command.veinminer.set.nosneak=VeinMiner 啟用方式：未潛行時
 
@@ -43,7 +43,7 @@ command.veinminer.cannotuse=非玩家不能使用 VeinMiner 指令
 command.veinminer.permissionDenied=你沒有權限使用這個子指令
 
 # Preferred mode confirmation
-mod.veinminer.preferredmode.auto=VeinMiner 使用用戶端按鍵綁定，詳情見模組設定。
+mod.veinminer.preferredmode.auto=VeinMiner 使用客戶端按鍵綁定，詳情見模組設定。
 mod.veinminer.preferredmode.sneak=VeinMiner 已設定為潛行時啟用。
 mod.veinminer.preferredmode.nosneak=VeinMiner 已設定為潛行時停用。
 
@@ -66,7 +66,7 @@ command.veinminer.help8='saveconfig'：把目前的設定值儲存到設定檔
 command.veinminer.help9='reloadconfig'：從設定檔載入設定值
 command.veinminer.help10='help'：顯示這段說明
 command.veinminer.help.enable1=可用的啟用模式：
-command.veinminer.help.enable2='auto'：以按鍵綁定啟用（用戶端沒裝模組時無效）。
+command.veinminer.help.enable2='auto'：以按鍵綁定啟用（客戶端沒裝模組時無效）。
 command.veinminer.help.enable3='sneak'：潛行時啟用
 command.veinminer.help.enable4='no_sneak'：未潛行時啟用
 

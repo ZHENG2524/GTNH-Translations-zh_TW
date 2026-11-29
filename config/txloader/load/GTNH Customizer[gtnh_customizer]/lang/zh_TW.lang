@@ -1,0 +1,117 @@
+# 設定介面
+gtnh_customizer.config.ui.title=設定 - %s
+
+# 設定分類 - 玩法調整
+gtnh_customizer.config.categories.gameplay=玩法調整
+gtnh_customizer.config.categories.gameplay.tooltip=遊戲玩法相關調整。
+gtnh_customizer.config.categories.gameplay.globally_immune_players=全域免疫敵對鎖定玩家
+gtnh_customizer.config.categories.gameplay.globally_immune_players.tooltip=全域免於被敵對生物鎖定的玩家名單。
+gtnh_customizer.config.categories.gameplay.prevent_ender_mob_teleportation=阻止終界系生物瞬移
+gtnh_customizer.config.categories.gameplay.prevent_ender_mob_teleportation.tooltip=是否阻止終界使者與類終界使者生物瞬移。
+
+# 設定分類 - 玩法調整 - 匠魂
+gtnh_customizer.config.categories.gameplay.tconstruct=匠魂（Tinkers' Construct）
+gtnh_customizer.config.categories.gameplay.tconstruct.tooltip=匠魂相關玩法調整。
+gtnh_customizer.config.categories.gameplay.tconstruct.can_bone_meal_slime_saplings=史萊姆樹苗可用骨粉催熟
+gtnh_customizer.config.categories.gameplay.tconstruct.can_bone_meal_slime_saplings.tooltip=是否允許對匠魂的史萊姆樹苗使用骨粉。
+
+# 設定分類 - 玩法調整 - 神秘時代
+gtnh_customizer.config.categories.gameplay.thaumcraft=神秘時代（Thaumcraft）
+gtnh_customizer.config.categories.gameplay.thaumcraft.tooltip=神秘時代相關玩法調整。
+gtnh_customizer.config.categories.gameplay.thaumcraft.can_bone_meal_greatwood_saplings=宏偉之木樹苗可用骨粉催熟
+gtnh_customizer.config.categories.gameplay.thaumcraft.can_bone_meal_greatwood_saplings.tooltip=是否允許對神秘時代的宏偉之木樹苗使用骨粉。
+gtnh_customizer.config.categories.gameplay.thaumcraft.can_bone_meal_silverwood_saplings=銀木樹苗可用骨粉催熟
+gtnh_customizer.config.categories.gameplay.thaumcraft.can_bone_meal_silverwood_saplings.tooltip=是否允許對神秘時代的銀木樹苗使用骨粉。
+
+# 設定分類 - 玩法調整 - Xaero 世界地圖
+gtnh_customizer.config.categories.gameplay.xaeros_world_map=Xaero 世界地圖
+gtnh_customizer.config.categories.gameplay.xaeros_world_map.tooltip=Xaero 世界地圖相關玩法調整。
+gtnh_customizer.config.categories.gameplay.xaeros_world_map.show_hovered_biome=顯示游標所在生物群系
+gtnh_customizer.config.categories.gameplay.xaeros_world_map.show_hovered_biome.tooltip=是否在世界地圖中顯示滑鼠游標停留處的生物群系。
+
+# 設定分類 - 指令
+gtnh_customizer.config.categories.command=指令設定
+gtnh_customizer.config.categories.command.tooltip=指令功能相關設定。
+gtnh_customizer.config.categories.command.repair_ignores_liquids=修復指令忽略液體
+gtnh_customizer.config.categories.command.repair_ignores_liquids.tooltip=執行 repair 指令射線偵測容器時，是否忽略液體方塊。
+gtnh_customizer.config.categories.command.extinguish_max_volume=滅火指令最大方塊數
+gtnh_customizer.config.categories.command.extinguish_max_volume.tooltip=extinguish 指令單次最多可處理的方塊數量。
+
+# 設定分類 - 除錯
+gtnh_customizer.config.categories.debugging=除錯設定
+gtnh_customizer.config.categories.debugging.tooltip=除錯相關設定。
+gtnh_customizer.config.categories.debugging.verbose_logging=詳細日誌
+gtnh_customizer.config.categories.debugging.verbose_logging.tooltip=是否啟用詳細日誌輸出。
+
+# 指令 - 跨維度傳送
+gtnh_customizer.commands.teleport_cross_dimension.usage=/teleport-cross-dimension [victim player] (<target player> [yaw override] | <x position> <y position> <z position> [dimension id | dimension name] [yaw])
+gtnh_customizer.commands.teleport_cross_dimension.error.wrong_usage=指令格式錯誤！
+gtnh_customizer.commands.teleport_cross_dimension.error.not_enough_arguments=參數不足！
+gtnh_customizer.commands.teleport_cross_dimension.error.bad_destination=無效的目標座標「%s %s %s」！
+gtnh_customizer.commands.teleport_cross_dimension.error.unknown_dimension=未知的維度 ID「%s」！
+gtnh_customizer.commands.teleport_cross_dimension.warning.sent_self_to_self=把你傳送到……你自己這裡？
+gtnh_customizer.commands.teleport_cross_dimension.info.teleported=已將「%s」傳送至 %s, %s, %s（%s, %s），維度「%s」（ID %s）
+
+# 指令 - 列出維度
+gtnh_customizer.commands.list_dimensions.usage=/list-dimensions [limit=512] [filters...]
+gtnh_customizer.commands.list_dimensions.error.invalid_limit=無效的上限值「%s」！
+gtnh_customizer.commands.list_dimensions.info.header=--- 維度清單 ---
+gtnh_customizer.commands.list_dimensions.info.entry=%s: %s
+
+# 指令 - 修復
+gtnh_customizer.commands.repair.usage=/repair [victim player] [item target=hand]
+gtnh_customizer.commands.repair.error.wrong_usage=指令格式錯誤！
+gtnh_customizer.commands.repair.error.invalid_item_target=無效的物品目標「%s」！必須為以下之一：%s
+gtnh_customizer.commands.repair.error.invalid_item_target.backhand_not_loaded=無效的物品目標「%s」（未載入 Backhand 模組）！
+gtnh_customizer.commands.repair.error.no_container=座標「%s %s %s」處沒有物品欄容器！
+gtnh_customizer.commands.repair.info.success=已成功修復你的物品！
+gtnh_customizer.commands.repair.info.admin_notify=玩家「%s」修復了 %s 件物品。
+
+# 指令 - 滅火
+gtnh_customizer.commands.extinguish.usage=/extinguish [radius=%s] | startXPos startYPos startZPos endXPos endYPos endZPos
+gtnh_customizer.commands.extinguish.error.wrong_usage=指令格式錯誤！
+gtnh_customizer.commands.extinguish.error.not_enough_arguments=參數不足！
+gtnh_customizer.commands.extinguish.error.volume_too_large=無法處理這麼多方塊（「%s」超過上限「%s」）！
+gtnh_customizer.commands.extinguish.info.success=已成功撲滅火焰！
+gtnh_customizer.commands.extinguish.info.admin_notify.radius=玩家「%s」撲滅了半徑 %s 格內的火焰。
+gtnh_customizer.commands.extinguish.info.admin_notify.zone=玩家「%s」撲滅了從「%s %s %s」到「%s %s %s」範圍內的火焰。
+
+# 指令 - 清除效果
+gtnh_customizer.commands.cure.usage=/cure [victim player] [effect type=negative]
+gtnh_customizer.commands.cure.error.wrong_usage=指令格式錯誤！
+gtnh_customizer.commands.cure.error.not_enough_arguments=參數不足！
+gtnh_customizer.commands.cure.info.success=已成功清除狀態效果！
+gtnh_customizer.commands.cure.info.admin_notify.self=玩家「%s」清除了自身 %d 個%s效果。
+gtnh_customizer.commands.cure.info.admin_notify.other=玩家「%s」清除了 %d 個%s效果（目標玩家：「%s」）。
+gtnh_customizer.commands.cure.args.negative=負面
+gtnh_customizer.commands.cure.args.positive=正面
+gtnh_customizer.commands.cure.args.modded=模組
+gtnh_customizer.commands.cure.args.vanilla=原版
+gtnh_customizer.commands.cure.args.all=全部
+
+# 指令 - 管理
+gtnh_customizer.commands.gtnh_customizer.usage=/gtnh_customizer [subcommand] [...args]
+gtnh_customizer.commands.gtnh_customizer.reload_config.usage=/gtnh_customizer reload_config
+gtnh_customizer.commands.gtnh_customizer.globally_immune_players.usage=/gtnh_customizer globally_immune_players [add|remove|clear] [victim player]
+gtnh_customizer.commands.gtnh_customizer.error.wrong_usage=指令格式錯誤！
+gtnh_customizer.commands.gtnh_customizer.error.not_enough_arguments=參數不足！
+gtnh_customizer.commands.gtnh_customizer.error.invalid_sub_command=無效或未知的子指令「%s」！
+gtnh_customizer.commands.gtnh_customizer.error.unsupported_sub_command=不支援的子指令「%s」！
+gtnh_customizer.commands.gtnh_customizer.error.reload_config.failed=重新載入模組設定失敗！
+gtnh_customizer.commands.gtnh_customizer.info.success.reload_config=已成功重新載入模組設定！
+gtnh_customizer.commands.gtnh_customizer.info.success.globally_immune_players.added=已將玩家「%s」加入全域免疫名單！
+gtnh_customizer.commands.gtnh_customizer.info.success.globally_immune_players.removed=已將玩家「%s」從全域免疫名單移除！
+gtnh_customizer.commands.gtnh_customizer.info.success.globally_immune_players.cleared=已清空全域免疫名單！
+
+# 按鍵綁定
+key.categories.gtnh_customizer=GTNH Customizer
+gtnh_customizer.keybindings.serverutilities.delete_nbt_tag=刪除 NBT 標籤
+gtnh_customizer.keybindings.serverutilities.accept_nbt_edits=套用 NBT 編輯
+gtnh_customizer.keybindings.serverutilities.accept_nbt_edits_alt=套用 NBT 編輯（備用鍵）
+gtnh_customizer.keybindings.serverutilities.cancel_nbt_edits=取消 NBT 編輯
+gtnh_customizer.keybindings.serverutilities.accept_nbt_value_change=套用 NBT 數值變更
+gtnh_customizer.keybindings.serverutilities.accept_nbt_value_change_alt=套用 NBT 數值變更（備用鍵）
+gtnh_customizer.keybindings.serverutilities.cancel_nbt_value_change=取消 NBT 數值變更
+
+# 其他翻譯
+gtnh_customizer.xaeros_world_map.biome_unknown=未知生物群系

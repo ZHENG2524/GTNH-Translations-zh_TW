@@ -106,7 +106,8 @@ def normalize_key(raw_key: str, is_gt: bool) -> str:
 def parse_entries(text: str, is_gt: bool = False) -> list[tuple[str, str]]:
     result: list[tuple[str, str]] = []
     for line in text.splitlines():
-        if "=" not in line or line.lstrip().startswith("#"):
+        stripped = line.lstrip("\ufeff").lstrip()
+        if "=" not in line or stripped.startswith("#"):
             continue
         raw_k, v = line.split("=", 1)
         if is_gt and not raw_k.strip().startswith("S:"):
