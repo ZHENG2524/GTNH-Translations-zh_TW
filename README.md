@@ -72,14 +72,14 @@
 - 英文原文或語言檔的 key
 - 你建議的台灣譯法
 
-動手前請先看[術語規範](docs/TERMINOLOGY.md)。改完可用這兩個工具檢查：
+動手前請先看[術語規範](docs/TERMINOLOGY.md)。改完可用統一工具檢查結構、用語冪等與格式（亦可搭配 `diff-game` 比對本機遊戲實例）：
 
 ```bash
-python3 tools/verify_translation.py --base HEAD
+python3 tools/gtnh_tw.py verify --base HEAD
 ```
 
 ```bash
-python3 tools/check_key_coverage.py --game /path/to/.minecraft
+python3 tools/gtnh_tw.py diff-game --game /path/to/.minecraft
 ```
 
 ## 📚 文件
@@ -93,7 +93,7 @@ python3 tools/check_key_coverage.py --game /path/to/.minecraft
 
 ## ⚠️ 已知限制
 
-- 寫死在模組程式碼裡的文字無法用語言檔翻譯。Extra Utilities 與 IronChest 有修補工具，見 `tools/`，模組更新後需重做。
+- 寫死在模組程式碼裡的文字無法用語言檔翻譯。Extra Utilities 與 IronChest 有修補工具，見 [`tools/patches/`](tools/patches/README.md)，模組更新後需先檢查相容性再重做。
 - 部分字串因版本差異保留原值，需要實測才能判斷。
 
 <details>

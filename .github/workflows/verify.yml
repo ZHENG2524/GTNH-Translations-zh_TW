@@ -1,0 +1,29 @@
+name: Verify Translations
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify structure, XML, terminology idempotence, and privacy
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            python3 tools/gtnh_tw.py verify --base "${{ github.event.pull_request.base.sha }}" --allow-key-changes
+          else
+            python3 tools/gtnh_tw.py verify
+          fi
