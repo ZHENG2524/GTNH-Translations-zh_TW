@@ -1,6 +1,15 @@
 # 翻譯校對持續進度
 
-最後更新：2026-11-29。語言檔基準 GTNH **2.9.0** / GregTech **5.09.54.265**。
+最後更新：2026-12-23。語言檔基準 GTNH **2.9.0** / GregTech **5.09.54.265**。
+
+2026-12-23 2.9.0 全面校準（待遊戲實測）：
+
+- **英文基準**：上游 GTNH-Translations `daily-history` 的 `80a569ab`（2026-11-01）；格式記號以這份英文為準，238 條刻意變動列在 `tools/rules/allowed_token_changes.json`。
+- **語言檔**：改 3,700 多條、補 108 條缺漏。內容為 2.9.0 改過的名稱與說明、佔位符、數值、簡轉繁錯字與台灣用語。
+- **電壓提示**：`gt.tileentity.eup_in`、`eup_out`、`eup_store` 在 2.9.0 改傳文字，`%d` 已改為 `%s`。2.8.4 的實測結果不能沿用，**需重測**。
+- **機器提示**：GT5U 2.9.0 改從 `config/txloader/load/gregtech/lang/zh_TW/tooltip/*.md` 讀取，新增 188 份並逐行對照英文。
+- **遊戲內指南**：新增 370 頁 `guidenh/_zh_tw`。由相同版本的上游 `zh_CN` 轉成台灣用語，標記、連結與物品 ID 已用程式比對，**內文未逐頁校對**。
+- **待查**：血祭壇柱子的提示寫「血腥神秘塊」，英文是任意材料；第 0 篇任務仍推薦簡體語言包，兩者先保留。
 
 2026-11-29 工具鏈重構與 2.9.0 收尾：整併 2.9.0 新增字串（PR #1）、修正 8 條用語殘留（`提取機`／`客戶端`），並補齊 `GTNH Planner`（183 條）與 `GTNH Customizer`（88 條）；本機 2.9.0 實例 248 個模組 jar 的 `en_US` 覆蓋率檢查已達零缺鍵。
 
@@ -110,6 +119,6 @@ python3 tools/gtnh_tw.py diff-game --game /path/to/.minecraft
 git diff --check
 ```
 
-- 常駐台灣用語規則集中於 `tools/rules/terms.json`，`verify` 會自動檢查 299 個語言檔的 UTF-8／結構／冪等性、XML 語法與隱私洩漏。
+- 常駐台灣用語規則集中於 `tools/rules/terms.json`，`verify` 會自動檢查 303 個語言檔與 558 份 Markdown 的編碼／結構、用語冪等性、XML 語法與隱私洩漏。
 - 2.8.4 時期的歷史批次驗證報告已歸檔於 `docs/archive/2.8.4/`（例如 [術語來源驗證](archive/2.8.4/verification-terms-2026-10-25.json) 與 [結構／冪等驗證](archive/2.8.4/verification-structure-2026-10-25.json)）。
 - 完整協作規範與工作流請見 [AI 交接入口](../HANDOFF_next_ai.md)。

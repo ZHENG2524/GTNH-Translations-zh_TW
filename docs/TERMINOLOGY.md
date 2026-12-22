@@ -1,6 +1,6 @@
 # 繁體中文術語規範（台灣）
 
-更新：2026-11-01；基準 GTNH 2.8.4 / GregTech 5.09.51.482。
+更新：2026-12-23；基準 GTNH 2.9.0 / GregTech 5.09.54.265。較早的查證來源以 2.8.4 為準，見文末來源索引。
 
 本表是後續校準的對照規範，**不是全倉庫套用完成清單**。每次只修改已確認的檔案與 key；未讀到原文、呼叫點或版本不符時，保留原值並記入 [進度與待查清單](TRANSLATION_PROGRESS.md)。簡轉繁與自動篩查不算人工語意校對。
 
@@ -8,7 +8,7 @@
 
 1. 安裝版本 jar 的英文、程式呼叫點與任務 JSON；執行時 GregTech 英文檔可能含歷史 key，須搭配同版本原碼判斷。
 2. 同版本上游原碼與遊戲實際用途；動態串接及跨行共用參數以呼叫契約為準。
-3. 可信中文用語與既有遊戲名稱；Wiki 僅作術語參考，不能拿新版本配方覆蓋 2.8.4。
+3. 可信中文用語與既有遊戲名稱；Wiki 僅作術語參考，不能拿其他版本的配方覆蓋安裝版本。
 4. 有充分證據才改。既有特殊名稱、梗、模組名稱與縮寫不因字面相似而被替換。
 
 ## 對照表
@@ -49,7 +49,8 @@
 | Impure Dust / dustImpure | 含雜粉 | 沿用；特定礦物處理階段。 |
 | Purified Dust / dustPure | 潔淨粉 | 已核對 OrePrefixes 與 BW 生成樣板；仍含可離心的副產物，煉藥鍋可轉為普通粉。 |
 | Clean Dust / dust | 粉／普通粉末 | 已核對煉藥鍋產物是 dust；英文敘述中的 pure/clean 不一定代表 dustPure。 |
-| Wrought Iron | 鍛鐵 | 已核對本機英文任務、GT 材料 304 與 Material.wroughtiron；與鑄鐵區分，只校準確認的任務條目。 |
+| Wrought Iron | 鍛鐵 | 2.8.4 的材料名；2.9.0 已由 Cast Iron 取代，舊 key 保留原值。 |
+| Cast Iron | 鑄鐵 | 2.9.0 的 GT 材料 304（`Material.castiron`）；任務與提示寫 Cast Iron 的都用鑄鐵。 |
 | Ingot | 錠 | 沿用；hot ingot 為熱錠。 |
 | Plate | 板 | 沿用；保留雙重、緻密等前綴。 |
 | Rod | 桿 | 沿用；stick 的其他模組語境另查。 |
@@ -80,6 +81,11 @@
 | Casing | 機械方塊 | 沿用 GT；Railcraft 的 Steam Turbine Housing 保留蒸汽渦輪機殼。 |
 | Extruder / Extruder Shape | 壓模機／模頭 | 已核對 GT 機器與 `gt.metaitem.01.3235x`；CoreMod 的 Extruder Shape 同用模頭。 |
 | Extractor | 提取機 | 已核對 GT 機器類型提示。 |
+| Backpack | 背包 | 2026-12-23 統一，取代「揹包」；動詞「揹」不變。遊戲內搜尋要打「背包」。 |
+| Air Quality | 空氣品質 | 品質（quality）與質量（mass）分開；反物質量、靜止質量、質量發生器維持「質量」。 |
+| Custom（形容詞） | 訂製 | 取代「定製」；設定類的 custom 用「自訂」或「自定義」沿用既有值。 |
+| Spacecraft | 太空船 | 取代「飛船」。 |
+| System on Chip | 晶片級系統 | 2026-12-22 統一，取代「片上系統」；「系統單晶片」待決定。 |
 | Data Stick | 快閃記憶體 | 沿用 `gt.metaitem.01.32708` 物品名。 |
 | Advanced Circuit Board | 高階電路基板 | 對齊 GT 既有名稱；CoreMod 的同類處理器基板用高階處理器基板。 |
 | Solar Panel | 太陽能板 | 採用；不用太陽能電池板。 |
