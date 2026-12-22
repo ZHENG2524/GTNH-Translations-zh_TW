@@ -237,6 +237,10 @@
       "gt.behaviour.paintspray.chain_amount",
       "gt.blockmachines.hatch.dataaccess.desc",
       "gt.coilheattooltip",
+      "gt.item.adv_sensor_card.dimension",
+      "gt.item.adv_sensor_card.tooltip.fried.1",
+      "gt.item.adv_sensor_card.tooltip.fried.2",
+      "gt.item.adv_sensor_card.tooltip.fried.3",
       "gt.tileentity.eup_in",
       "gt.tileentity.eup_out",
       "gt.tileentity.eup_store"

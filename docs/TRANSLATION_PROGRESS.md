@@ -4,7 +4,7 @@
 
 2026-12-23 2.9.0 全面校準（待遊戲實測）：
 
-- **英文基準**：上游 GTNH-Translations `daily-history` 的 `80a569ab`（2026-11-01）；格式記號以這份英文為準，238 條刻意變動列在 `tools/rules/allowed_token_changes.json`。
+- **英文基準**：上游 GTNH-Translations `daily-history` 的 `80a569ab`（2026-11-01）；格式記號以這份英文為準，242 條刻意變動列在 `tools/rules/allowed_token_changes.json`。
 - **語言檔**：改 3,700 多條、補 108 條缺漏。內容為 2.9.0 改過的名稱與說明、佔位符、數值、簡轉繁錯字與台灣用語。
 - **電壓提示**：`gt.tileentity.eup_in`、`eup_out`、`eup_store` 在 2.9.0 改傳文字，`%d` 已改為 `%s`。2.8.4 的實測結果不能沿用，**需重測**。
 - **機器提示**：GT5U 2.9.0 改從 `config/txloader/load/gregtech/lang/zh_TW/tooltip/*.md` 讀取，新增 188 份並逐行對照英文。
