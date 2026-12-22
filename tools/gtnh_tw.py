@@ -3,7 +3,7 @@
 
 子指令：
   normalize   套用或檢查 tools/rules/terms.json 台灣用語正規化規則
-  verify      執行結構、XML、用語冪等、Git 差異與隱私洩漏檢查
+  verify      執行結構、XML、Markdown、用語冪等、Git 差異與隱私洩漏檢查
   diff-game   唯讀比對本機遊戲實例的模組缺鍵、任務書／GregTech 差異與 jar 補丁狀態
   sync-game   安全同步語言檔到本機遊戲實例（預設 dry-run，--apply 會先備份並保留執行時 GT key）
   package     驗證通過後打包乾淨 Release ZIP、SHA256SUMS.txt 與驗證報告
@@ -367,6 +367,67 @@ def check_gregtech_braces(gt_path: Path) -> list[str]:
     return errors
 
 
+def _md_heading_slug(text: str) -> str:
+    text = re.sub(r"[*`]|<[^>]*>", "", text).strip().lower()
+    text = re.sub(r"[()（）]", "", text)
+    return re.sub(r"[\s\-_]+", "-", text)
+
+
+def check_markdown(root: Path) -> tuple[int, int, list[str]]:
+    """檢查 GT5U 機器提示（tooltip/*.md）與 GuideNH 指南（guidenh/_zh_tw/**/*.md）。
+
+    提示檔的指令寫成 {名稱:參數}，大括號不成對或冒號變成全形時，遊戲會顯示紅字錯誤；
+    指南檔則確認頁首、程式碼區塊與站內標題連結沒有斷掉。
+    """
+    errors: list[str] = []
+    config = root / "config"
+    tooltips = sorted(config.rglob("lang/zh_TW/tooltip/**/*.md"))
+    guides = sorted(config.rglob("guidenh/_zh_tw/**/*.md"))
+    headings: dict[Path, set[str]] = {}
+    texts: dict[Path, str] = {}
+    for path in [*tooltips, *guides]:
+        rel = path.relative_to(root).as_posix()
+        try:
+            text = path.read_text(encoding="utf-8")
+        except UnicodeDecodeError as exc:
+            errors.append(f"{rel}: UTF-8 解碼失敗: {exc}")
+            continue
+        if "\ufffd" in text:
+            errors.append(f"{rel}: 含有亂碼字元 U+FFFD")
+        texts[path] = text
+
+    for path in tooltips:
+        rel = path.relative_to(root).as_posix()
+        for no, line in enumerate(texts.get(path, "").splitlines(), 1):
+            plain = re.sub(r"\\.", "", line)
+            if plain.count("{") != plain.count("}"):
+                errors.append(f"{rel}:{no}: 大括號不成對")
+            for name in re.findall(r"\{([^:{}]*)", plain):
+                if not re.fullmatch(r"[A-Za-z0-9_/#-]+", name):
+                    errors.append(f"{rel}:{no}: 指令名稱不正確「{name[:20]}」（檢查是否用了全形冒號）")
+
+    for path in guides:
+        text = texts.get(path, "")
+        rel = path.relative_to(root).as_posix()
+        if text.startswith("---\n") and "\n---" not in text[4:]:
+            errors.append(f"{rel}: 頁首（front matter）沒有結尾")
+        if len(re.findall(r"^\s*```", text, re.M)) % 2:
+            errors.append(f"{rel}: 程式碼區塊沒有結尾")
+        headings[path.resolve()] = {
+            _md_heading_slug(h) for h in re.findall(r"^#+ +(.+)$", text, re.M)
+        }
+    for path in guides:
+        rel = path.relative_to(root).as_posix()
+        for target in re.findall(r"\]\(([^)\s]+)\)", texts.get(path, "")):
+            link, _, anchor = target.partition("#")
+            if "://" in target or ":" in link or link.startswith("/") or not anchor:
+                continue
+            page = (path.parent / link).resolve() if link else path.resolve()
+            if page in headings and _md_heading_slug(anchor) not in headings[page]:
+                errors.append(f"{rel}: 連結的標題不存在「{target}」")
+    return len(tooltips), len(guides), errors
+
+
 def run_verify(
     base: str | None = None,
     allow_key_changes: bool = False,
@@ -401,6 +462,10 @@ def run_verify(
             ET.parse(xp)
         except ET.ParseError as exc:
             errors.append(f"{xp.relative_to(REPO_ROOT)}: XML 語法錯誤: {exc}")
+
+    # 2b. Markdown 機器提示與指南
+    tooltip_files, guide_files, md_errors = check_markdown(REPO_ROOT)
+    errors.extend(md_errors)
 
     # 3. 用語規則冪等檢查
     rules = load_rules()
@@ -473,6 +538,8 @@ def run_verify(
         "base": base_rev,
         "language_files": len(files),
         "xml_files": len(xml_files),
+        "markdown_tooltips": tooltip_files,
+        "markdown_guides": guide_files,
         "entries": total_entries,
         "existing_duplicate_keys": total_dups,
         "existing_empty_values": total_empty,
