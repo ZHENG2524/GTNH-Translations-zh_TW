@@ -54,7 +54,7 @@ ingameinfoxml.tag.category.riding.name=騎乘
 ingameinfoxml.tag.category.time.name=世界時間
 ingameinfoxml.tag.category.world.name=世界名稱
 ingameinfoxml.tag.category.bloodmagic.name=血魔法
-ingameinfoxml.tag.category.simplyjetpacks.name=簡易噴氣揹包
+ingameinfoxml.tag.category.simplyjetpacks.name=簡易噴氣背包
 ingameinfoxml.tag.category.terrafirmacraft.name=群巒傳說
 ingameinfoxml.tag.category.thaumcraft.name=神秘時代
 ingameinfoxml.tag.category.gregtech.name=GregTech
@@ -275,11 +275,11 @@ ingameinfoxml.tag.bmlp.desc=當前§4LP§r.
 ingameinfoxml.tag.bmmaxlp.desc=最大§4LP§r.
 
 # gui - tag list - integration - simply jetpacks
-ingameinfoxml.tag.sjenergy.desc=噴氣揹包能量值.
-ingameinfoxml.tag.sjmaxenergy.desc=噴氣揹包能量上限。
-ingameinfoxml.tag.sjpercent.desc=噴氣揹包剩餘能量值(以百分比為單位).
-ingameinfoxml.tag.sjenabled.desc=如果啟用了噴氣揹包，返回§etrue§r，否則返回§efalse§r。
-ingameinfoxml.tag.sjhover.desc=如果噴氣揹包處於懸停模式，返回§etrue§r，否則返回§efalse§r。
+ingameinfoxml.tag.sjenergy.desc=噴氣背包能量值.
+ingameinfoxml.tag.sjmaxenergy.desc=噴氣背包能量上限。
+ingameinfoxml.tag.sjpercent.desc=噴氣背包剩餘能量值(以百分比為單位).
+ingameinfoxml.tag.sjenabled.desc=如果啟用了噴氣背包，返回§etrue§r，否則返回§efalse§r。
+ingameinfoxml.tag.sjhover.desc=如果噴氣背包處於懸停模式，返回§etrue§r，否則返回§efalse§r。
 
 # gui - tag list - integration - terrafirmacraft
 ingameinfoxml.tag.tfcrainfall.desc=你當前位置的降水量.

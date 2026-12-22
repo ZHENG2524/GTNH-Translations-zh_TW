@@ -16,7 +16,7 @@ inventory.PatternChest=模具箱
 inventory.PartChest=部件箱
 crafters.Smeltery=冶煉爐
 crafters.Frypan=煎鍋
-inventory.knapsack=揹包
+inventory.knapsack=背包
 toolstation.partholder=部件箱
 
 nei.options.keys.gui.tinkers_belt=切換旅行者腰帶
@@ -498,8 +498,8 @@ block.slime.congealed.blue.name=藍色凝固史萊姆塊
 block.slime.congealed.green.name=綠色凝固史萊姆塊
 block.slime.congealed.purple.name=紫色凝固史萊姆塊
 
-item.tconstruct.storage.name=揹包
-item.tconstruct.storage.knapsack.name=揹包
+item.tconstruct.storage.name=背包
+item.tconstruct.storage.knapsack.name=背包
 item.tconstruct.blankpattern.pattern.name=空白模具
 item.tconstruct.blankpattern.cast.name=空白鑄模
 item.tconstruct.Pattern.blank_clay_cast.name=空白黏土鑄模
@@ -785,7 +785,7 @@ achievement.tconstruct.dualConvenience.desc=使用煎鍋殺死生物並烹煮它
 achievement.tconstruct.doingItWrong.desc=你做錯了！
 achievement.tconstruct.betterCrafting.desc=將工作台放入合成網格中以製作合成站
 
-knapsack.tooltip=裝東西用的揹包。
+knapsack.tooltip=裝東西用的背包。
 strangefood1.tooltip=聞起來糟透了，但是如果
 strangefood2.tooltip=你真找不到其它吃的了……
 strangefood3.tooltip=看起來可以吃，但不知何故

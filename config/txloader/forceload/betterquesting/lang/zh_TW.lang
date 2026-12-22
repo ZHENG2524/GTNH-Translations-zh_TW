@@ -127,7 +127,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALOg.desc=Minecraft是以區塊為單位�
 
 # Quest: Permanent Offhand!
 betterquesting.quest.U7JoxM0mRaWx0MYriD2LtQ.name=§9§l永久的副手欄！
-betterquesting.quest.U7JoxM0mRaWx0MYriD2LtQ.desc=我們向下移植了高版本的副手槽供所有玩家使用。%n%n這個新功能可搭配任意能開啟介面的物品，比如揹包。這使得整理物品欄更容易，並有助於完成一些繁瑣的任務。%n%n主/副手切換預設快捷鍵：§9F§r%n%n[note]你還能在Backhand mod的客戶端設定中調整一些與火把相關的修改選項。這些選項預設關閉，但如果你喜歡在副手放火把的話，你會發現它們很有用的。[/note]
+betterquesting.quest.U7JoxM0mRaWx0MYriD2LtQ.desc=我們向下移植了高版本的副手槽供所有玩家使用。%n%n這個新功能可搭配任意能開啟介面的物品，比如背包。這使得整理物品欄更容易，並有助於完成一些繁瑣的任務。%n%n主/副手切換預設快捷鍵：§9F§r%n%n[note]你還能在Backhand mod的客戶端設定中調整一些與火把相關的修改選項。這些選項預設關閉，但如果你喜歡在副手放火把的話，你會發現它們很有用的。[/note]
 
 # Quest: In-game Guide
 betterquesting.quest.pcDIaSYHTkuVTBkdRwWWJw.name=遊戲內指南
@@ -140,7 +140,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAALA.desc=前人的智慧結晶，匯
 
 # Quest: Automating Power On/Off
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdg.name=§6§l自動開關機器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdg.desc=當你有了啟動時間很長的GT大型鍋爐或是大型內燃引擎後，可能就會想透過自動啟停節省燃料，因為多餘的能量或蒸汽只會白白浪費。另外，你的蒸汽/EU緩衝越大，鍋爐或引擎的預熱時間佔比就能越少，效率也會越高。%n%n在控制器上使用機器控制覆蓋板可以實現自動化開關。你可以將其放在頂部、底部，或挨著機械方塊——它們會傳輸紅石訊號。你可以用電烙鐵右鍵點選，消耗細焊錫導線將控制器的紅石訊號強度設定為“強”。強訊號可以穿過單個機械方塊，但無法穿過倉室、匯流排或其他方塊。如果你想接收控制器發出的紅石訊號，而不是用它來控制機器的啟停，可以搭配一個裝置活躍探測覆蓋板使用。%n%n藉助機器控制覆蓋板，就可以用紅石訊號控制機器的開關。如果你不想頻頻使用軟錘來手動關閉機器，這個技巧很好用。%n%n實現自動化的最佳方案是使用RS鎖存器。其中一個輸入端可以開啟機器，另一個輸入端可以關閉機器。用連接到閥門的比較器來檢測多方塊鐵製或鋼製儲罐中的蒸汽儲量。將訊號反轉，這樣蒸汽儲量低時就會傳送訊號啟動鍋爐；蒸汽儲量高時則關閉鍋爐。試著用較長的紅石線來降低訊號強度。由於鍋爐/渦輪機有預熱時間，可以設定為在蒸汽儲量為30%%時啟用它們，在90%%儲量時關閉它們。%n%n相比於常規的紅石線，紅色合金絲可以使紅石訊號傳遞更長的距離，而紅石導管可以無限距離傳遞。還可以用增幅紅晶提升訊號強度，必要時可以多次中繼。%n%n你可以將能量探測覆蓋板設定為“常規”“電力緩衝（含電池）”模式，監控電池箱中的能量，並用類似的方式開啟/關閉發電機。可以使用螺絲刀更改模式。鈍化紅晶能夠只讓大於等於設定閾值的紅石訊號透過，非常適合這一場景。%n%n這裡有影片版的教學：[url]https://www.youtube.com/watch?v=jPfnifJEO64[/url]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdg.desc=當你有了啟動時間很長的GT大型鍋爐或是大型內燃引擎後，可能就會想透過自動啟停節省燃料，因為多餘的能量或蒸汽只會白白浪費。另外，你的蒸汽/EU緩衝越大，鍋爐或引擎的預熱時間佔比就能越少，效率也會越高。%n%n在控制器上使用機器控制覆蓋板可以實現自動化開關。你可以將其放在頂部、底部，或挨著機械方塊——它們會傳輸紅石訊號。你可以用電烙鐵右鍵點選，消耗細焊錫導線將控制器的紅石訊號強度設定為“強”。強訊號可以穿過單個機械方塊，但無法穿過倉室、匯流排或其他方塊。如果你想接收控制器發出的紅石訊號，而不是用它來控制機器的啟停，可以搭配一個裝置活躍探測覆蓋板使用。%n%n藉助機器控制覆蓋板，就可以用紅石訊號控制機器的開關。如果你不想頻頻使用軟錘來手動關閉機器，這個技巧很好用。%n%n實現自動化的最佳方案是使用RS鎖存器。其中一個輸入端可以開啟機器，另一個輸入端可以關閉機器。用連接到閥門的比較器來檢測多方塊鐵製或鋼製儲罐中的蒸汽儲量。將訊號反轉，這樣蒸汽儲量低時就會傳送訊號啟動鍋爐；蒸汽儲量高時則關閉鍋爐。試著用較長的紅石線來降低訊號強度。由於鍋爐/渦輪機有預熱時間，可以設定為在蒸汽儲量為30%%時啟用它們，在90%%儲量時關閉它們。%n%n相比於常規的紅石線，紅色合金絲可以使紅石訊號傳遞更長的距離，而紅石導管可以無限距離傳遞。還可以用增幅紅晶提升訊號強度，必要時可以多次中繼。%n%n你可以將能量探測覆蓋板設定為“常規”“電力緩衝（含電池）”模式，監控電池箱中的能量，並用類似的方式開啟/關閉發電機。可以使用螺絲刀更改模式。鈍化紅晶能夠只讓大於等於設定閾值的紅石訊號通過，非常適合這一場景。%n%n這裡有影片版的教學：[url]https://www.youtube.com/watch?v=jPfnifJEO64[/url]
 
 # Quest: Underground Fluids
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ-w.name=地下的流體
@@ -148,7 +148,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ-w.desc=你可能想知道地下都有�
 
 # Quest: Covering Up
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALDw.name=覆蓋板通用手冊
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALDw.desc=本任務涵蓋了所有的覆蓋板，免得你忘了，或者任務書其他地方沒提到過。當然，如果某種覆蓋板有專屬任務，那麼肯定是專屬任務更加詳細。覆蓋板可以安裝在任意GT方塊、管道、機器、容器等上。不過能安裝並不代表它能正常工作。空手Shift+右鍵可以開啟大部分覆蓋板的介面。對於那些可以調節數值的覆蓋板，手持螺絲刀，右鍵點選左側可以減少，而右側可以增加。所有覆蓋板都會阻擋其附著面的雨水。一般來說，無論覆蓋板是否有介面，你都可以用螺絲刀對其進行調節。而所有覆蓋板，都可以使用撬棍移除。%n%n§l流體相關的覆蓋板：§r%n電動泵：以物品提示上指定的速度傳輸流體。%n%n流體校準器：精確校準透過其流體的速度，同時兼具電動泵的功能。可以按x/s或x/t兩種模式工作。%n%n蒸汽閥：傳輸速度更快，但只支援蒸汽。最高等級為IV。不支援過熱蒸汽。%n%n溢流閥：安裝於容器上時，可以銷毀超出其設定值的任意流體。%n%n流體探測覆蓋板：安裝於容器上時，可基於內部流體填充率，發出紅石訊號。普通模式下，空=15，滿=0。切換反轉模式，滿=15，空=0。常用於GT儲罐和倉室。%n%n終界流體覆蓋板：終界儲罐的覆蓋板版本，用於傳送流體。不過不會與終界儲罐相連線。%n%n排水道覆蓋板：在安裝面防雨，下雨時可以為容器裝水。無用。%n%n流體過濾器覆蓋板：過濾透過的流體。手持流體單元右鍵即可完成設定。%n%n扇板：啟用時阻擋物品/流體。可配合機器控制覆蓋板，用紅石訊號控制。外觀上不會顯示設定狀態。扇板需要插在管道之間，並且和機器控制覆蓋板在同一根管道上。%n%n§l物品相關覆蓋板：§r%n輸送帶：傳輸物品。在輸入模式下配合物品管道使用，或者貼在GT方塊/機器上。%n%n機械臂：從它所在機器內指定的“內部”槽位提取物品，傳輸到相鄰方塊內指定的“相鄰”槽位。槽位數字可能需要逐個試，因為似乎每臺機器對應的槽位編號都不一樣。當需要輸出的指定槽位已滿，機械臂將停止輸出。指向的輸出方塊必須為有槽位的有效方塊，否則機械臂的設定不會儲存。%n%n物品探測覆蓋板：安裝於方塊/機器上時，可基於內部物品填充率，發出紅石訊號。普通模式下，空=0，滿=15。它是按被佔用的槽位數量來檢測的，所以安裝在超級箱/量子箱上時，無法正確工作。比較適合用於匯流排。%n%n過濾輸送帶覆蓋板：可過濾至多一種物品（白名單/黑名單），並且有著輸送帶的基礎功能。固定為匯出或匯入模式。%n%n§lEU相關覆蓋板：§r%n能量探測覆蓋板：安裝在電池箱/能源站之類存電裝置上時，基於EU的填充率，發出紅石訊號。普通模式下，空=0，滿=15。請確保模式調整為電力緩衝（含電池）。不知何故，這種覆蓋板也可以探測蒸汽存量……%n%n導能升級覆蓋板：請閱讀物品提示，然後直接去問Bart這東西怎麼用吧，他懶得跟任何人解釋。 他八成會告訴你，程式碼就是最好的說明文件，和TecTech的那幫人一個德性。此覆蓋板可能壓根沒開發完，或者根本沒法用。%n%n（豪華）特斯拉線圈帽：配合特斯拉電塔使用，可以無線傳輸EU。 %n%n§l其他覆蓋板：§r%n玩家探測覆蓋板：探測玩家。範圍約為10格。[warn]目前，由於某些bug，安裝在非管道上時，所有者/其他玩家的檢測邏輯是反的。[/warn]%n%n裝置活躍探測覆蓋板：探測機器合成進度或閒置狀態。普通設定下，進度0%%=0紅石訊號，~95%%=14。在“機器空閒”模式，普通設定下，裝置閒置時為15，執行時為0。%n%n機器控制覆蓋板：基於紅石訊號，開啟/關閉機器。如果設定為“停用機器”，覆蓋板會無視紅石訊號，強制關閉機器。“安全模式”只對多方塊機器有效。當多方塊機器能量不足時，它會跳電並自動關閉，但預設設定的機器控制覆蓋板試圖重新開啟它，它就會不斷開機 - 跳電 - 吞原料。開啟“安全模式”則會在跳電後自動將覆蓋板變為“停用機器”狀態。而且你還會收到通知。[warn]目前安全模式可能是壞的？[/warn]%n%n維護提示覆蓋板：當符合特定條件時，發出紅石訊號。轉子 = 渦輪？%n%n紅石訊號發射器/接收器（內/外）：好吧，這玩意兒挺繞的，聽仔細了。首先，設定一個頻率，可以透過介面設定，也可以用土辦法：手持物品右鍵覆蓋板。空手=0，其他物品=物品的ID。小心別手滑重置成0了。真心建議，還是用介面吧。你可以將覆蓋板設定為“使用私人頻率”，原理和終界儲存(EnderStorage)的箱子與儲罐類似，這樣你就不會被伺服器裡到處亂飛的公共頻道干擾了。頻道狀態=紅石訊號等級。%n%n紅石訊號發射器（外），會將頻道狀態設定為安裝面接收的外部紅石訊號強度。你可以用這個把紅石訊號傳送到紅石訊號接收器（外）。%n紅石訊號發射器（內），會將機器自身發出的紅石訊號強度設為頻道狀態。[warn]但它總是傳送15級訊號，所以這東西沒用。[/warn]%n紅石訊號接收器（外），會根據頻道狀態輸出對應強度的紅石訊號。你可以用它接收來自紅石訊號發射器（外）的訊號。%n紅石訊號接收器（內），會根據頻道狀態控制機器能否工作，就像機器控制覆蓋板一樣。如果頻道狀態是0紅石訊號，機器就會保持關閉。只要訊號至少是1，機器就會開啟。你可以使用別處的紅石訊號發射器（外）給它傳輸訊號。%n紅石訊號接收器（內）還可以結合其他有“條件式”狀態的覆蓋板使用。%n%nIC2散熱片：能稍微加速機器的執行？ 看起來也挺酷。待辦：等個懂程式碼的去看看它到底有啥實際效果。%n%n工作台覆蓋板：在可安裝的方塊上，新增一個工作台功能。無用。%n%n木板/板/箔：阻擋安裝面的輸入/輸出。使用螺絲刀設定允許透過的類型。預設是阻擋所有類型。在設定覆蓋板時，記得先把輸出設定到另一面，再貼上這個，以免不小心改動了原有設定。你八成至少會手滑“用到”它一次。%n%n電腦螢幕覆蓋板：新增視覺外觀。純裝飾作用的覆蓋板。%n%n透鏡：純裝飾覆蓋板。%n%n你還可以用AE2偽裝板作為裝飾覆蓋板。%n%n[note]中文wiki 覆蓋板：§1§n[url]https://gtnh.huijiwiki.com/p/660[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALDw.desc=本任務涵蓋了所有的覆蓋板，免得你忘了，或者任務書其他地方沒提到過。當然，如果某種覆蓋板有專屬任務，那麼肯定是專屬任務更加詳細。覆蓋板可以安裝在任意GT方塊、管道、機器、容器等上。不過能安裝並不代表它能正常工作。空手Shift+右鍵可以開啟大部分覆蓋板的介面。對於那些可以調節數值的覆蓋板，手持螺絲刀，右鍵點選左側可以減少，而右側可以增加。所有覆蓋板都會阻擋其附著面的雨水。一般來說，無論覆蓋板是否有介面，你都可以用螺絲刀對其進行調節。而所有覆蓋板，都可以使用撬棍移除。%n%n§l流體相關的覆蓋板：§r%n電動泵：以物品提示上指定的速度傳輸流體。%n%n流體校準器：精確校準透過其流體的速度，同時兼具電動泵的功能。可以按x/s或x/t兩種模式工作。%n%n蒸汽閥：傳輸速度更快，但只支援蒸汽。最高等級為IV。不支援過熱蒸汽。%n%n溢流閥：安裝於容器上時，可以銷毀超出其設定值的任意流體。%n%n流體探測覆蓋板：安裝於容器上時，可基於內部流體填充率，發出紅石訊號。普通模式下，空=15，滿=0。切換反轉模式，滿=15，空=0。常用於GT儲罐和倉室。%n%n終界流體覆蓋板：終界儲罐的覆蓋板版本，用於傳送流體。不過不會與終界儲罐相連線。%n%n排水道覆蓋板：在安裝面防雨，下雨時可以為容器裝水。無用。%n%n流體過濾器覆蓋板：過濾通過的流體。手持流體單元右鍵即可完成設定。%n%n扇板：啟用時阻擋物品/流體。可配合機器控制覆蓋板，用紅石訊號控制。外觀上不會顯示設定狀態。扇板需要插在管道之間，並且和機器控制覆蓋板在同一根管道上。%n%n§l物品相關覆蓋板：§r%n輸送帶：傳輸物品。在輸入模式下配合物品管道使用，或者貼在GT方塊/機器上。%n%n機械臂：從它所在機器內指定的“內部”槽位提取物品，傳輸到相鄰方塊內指定的“相鄰”槽位。槽位數字可能需要逐個試，因為似乎每臺機器對應的槽位編號都不一樣。當需要輸出的指定槽位已滿，機械臂將停止輸出。指向的輸出方塊必須為有槽位的有效方塊，否則機械臂的設定不會儲存。%n%n物品探測覆蓋板：安裝於方塊/機器上時，可基於內部物品填充率，發出紅石訊號。普通模式下，空=0，滿=15。它是按被佔用的槽位數量來檢測的，所以安裝在超級箱/量子箱上時，無法正確工作。比較適合用於匯流排。%n%n過濾輸送帶覆蓋板：可過濾至多一種物品（白名單/黑名單），並且有著輸送帶的基礎功能。固定為匯出或匯入模式。%n%n§lEU相關覆蓋板：§r%n能量探測覆蓋板：安裝在電池箱/能源站之類存電裝置上時，基於EU的填充率，發出紅石訊號。普通模式下，空=0，滿=15。請確保模式調整為電力緩衝（含電池）。不知何故，這種覆蓋板也可以探測蒸汽存量……%n%n導能升級覆蓋板：請閱讀物品提示，然後直接去問Bart這東西怎麼用吧，他懶得跟任何人解釋。 他八成會告訴你，程式碼就是最好的說明文件，和TecTech的那幫人一個德性。此覆蓋板可能壓根沒開發完，或者根本沒法用。%n%n（豪華）特斯拉線圈帽：配合特斯拉電塔使用，可以無線傳輸EU。 %n%n§l其他覆蓋板：§r%n玩家探測覆蓋板：探測玩家。範圍約為10格。[warn]目前，由於某些bug，安裝在非管道上時，所有者/其他玩家的檢測邏輯是反的。[/warn]%n%n裝置活躍探測覆蓋板：探測機器合成進度或閒置狀態。普通設定下，進度0%%=0紅石訊號，~95%%=14。在“機器空閒”模式，普通設定下，裝置閒置時為15，執行時為0。%n%n機器控制覆蓋板：基於紅石訊號，開啟/關閉機器。如果設定為“停用機器”，覆蓋板會無視紅石訊號，強制關閉機器。“安全模式”只對多方塊機器有效。當多方塊機器能量不足時，它會跳電並自動關閉，但預設設定的機器控制覆蓋板試圖重新開啟它，它就會不斷開機 - 跳電 - 吞原料。開啟“安全模式”則會在跳電後自動將覆蓋板變為“停用機器”狀態。而且你還會收到通知。[warn]目前安全模式可能是壞的？[/warn]%n%n維護提示覆蓋板：當符合特定條件時，發出紅石訊號。轉子 = 渦輪？%n%n紅石訊號發射器/接收器（內/外）：好吧，這玩意兒挺繞的，聽仔細了。首先，設定一個頻率，可以透過介面設定，也可以用土辦法：手持物品右鍵覆蓋板。空手=0，其他物品=物品的ID。小心別手滑重置成0了。真心建議，還是用介面吧。你可以將覆蓋板設定為“使用私人頻率”，原理和終界儲存(EnderStorage)的箱子與儲罐類似，這樣你就不會被伺服器裡到處亂飛的公共頻道干擾了。頻道狀態=紅石訊號等級。%n%n紅石訊號發射器（外），會將頻道狀態設定為安裝面接收的外部紅石訊號強度。你可以用這個把紅石訊號傳送到紅石訊號接收器（外）。%n紅石訊號發射器（內），會將機器自身發出的紅石訊號強度設為頻道狀態。[warn]但它總是傳送15級訊號，所以這東西沒用。[/warn]%n紅石訊號接收器（外），會根據頻道狀態輸出對應強度的紅石訊號。你可以用它接收來自紅石訊號發射器（外）的訊號。%n紅石訊號接收器（內），會根據頻道狀態控制機器能否工作，就像機器控制覆蓋板一樣。如果頻道狀態是0紅石訊號，機器就會保持關閉。只要訊號至少是1，機器就會開啟。你可以使用別處的紅石訊號發射器（外）給它傳輸訊號。%n紅石訊號接收器（內）還可以結合其他有“條件式”狀態的覆蓋板使用。%n%nIC2散熱片：能稍微加速機器的執行？ 看起來也挺酷。待辦：等個懂程式碼的去看看它到底有啥實際效果。%n%n工作台覆蓋板：在可安裝的方塊上，新增一個工作台功能。無用。%n%n木板/板/箔：阻擋安裝面的輸入/輸出。使用螺絲刀設定允許通過的類型。預設是阻擋所有類型。在設定覆蓋板時，記得先把輸出設定到另一面，再貼上這個，以免不小心改動了原有設定。你八成至少會手滑“用到”它一次。%n%n電腦螢幕覆蓋板：新增視覺外觀。純裝飾作用的覆蓋板。%n%n透鏡：純裝飾覆蓋板。%n%n你還可以用AE2偽裝板作為裝飾覆蓋板。%n%n[note]中文wiki 覆蓋板：§1§n[url]https://gtnh.huijiwiki.com/p/660[/url]§r[/note]
 
 # Quest: Lootbag Uptiering
 betterquesting.quest.ZM4oSqeWQRW1Y-zoE01ivg.name=戰利品袋升級
@@ -156,7 +156,7 @@ betterquesting.quest.ZM4oSqeWQRW1Y-zoE01ivg.desc=在GTNH中，戰利品袋（loo
 
 # Quest: Build Your Own Keep Inventory
 betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.name=§5§l手搓死亡不掉落
-betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.desc=Ender IO 模組加入了遊戲中最實用的附魔之一：靈魂綁定。附有此魔咒的物品在死亡時會保留在你的物品欄中，而其他物品則會進入你的墳墓。%n%n最棒的是：它幾乎適用於所有物品，甚至包括通常排斥附魔的物品：%n%n揹包（普通揹包和冒險揹包）——包括其中的所有物品%n渡鴉斗篷和天空之杖%n甚至匠魂工具——它們通常完全無視原版附魔%n%n如何獲取：%n%nEnder IO 的附魔製造機可以使用書與筆和終界水晶合成靈魂綁定附魔書。參見 [questlink]AAAAAAAAAAAAAAAAAAAAqg==[/questlink] 任務。%n%n戰利品袋有時能夠開出附魔書，其中包含靈魂綁定——更高階的袋子提供更好的機率。參見“你是否感到不幸？”任務。%n%n找到了已經帶有靈魂綁定的物品？可以使用龍之進化的祛魔臺將其剝離以獲得附魔書。參見 [questlink]AAAAAAAAAAAAAAAAAAAIFA==[/questlink] 任務——在祛魔臺周圍放置書架會減少其造成的損害。%n%n使用這個附魔則很簡單：使用原版鐵砧，就像其他任何附魔一樣。%n%n[note]附註：將靈魂綁定附魔在揹包本身上——揹包及其內部所有物品在死亡時都會伴隨你。[/note]
+betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.desc=Ender IO 模組加入了遊戲中最實用的附魔之一：靈魂綁定。附有此魔咒的物品在死亡時會保留在你的物品欄中，而其他物品則會進入你的墳墓。%n%n最棒的是：它幾乎適用於所有物品，甚至包括通常排斥附魔的物品：%n%n背包（普通背包和冒險背包）——包括其中的所有物品%n渡鴉斗篷和天空之杖%n甚至匠魂工具——它們通常完全無視原版附魔%n%n如何獲取：%n%nEnder IO 的附魔製造機可以使用書與筆和終界水晶合成靈魂綁定附魔書。參見 [questlink]AAAAAAAAAAAAAAAAAAAAqg==[/questlink] 任務。%n%n戰利品袋有時能夠開出附魔書，其中包含靈魂綁定——更高階的袋子提供更好的機率。參見“你是否感到不幸？”任務。%n%n找到了已經帶有靈魂綁定的物品？可以使用龍之進化的祛魔臺將其剝離以獲得附魔書。參見 [questlink]AAAAAAAAAAAAAAAAAAAIFA==[/questlink] 任務——在祛魔臺周圍放置書架會減少其造成的損害。%n%n使用這個附魔則很簡單：使用原版鐵砧，就像其他任何附魔一樣。%n%n[note]附註：將靈魂綁定附魔在背包本身上——背包及其內部所有物品在死亡時都會伴隨你。[/note]
 
 
 ## Quest Line: Tier 0 - Stone Age
@@ -165,7 +165,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAAQ.desc=本章節將繼續引導你
 
 # Quest: Do You Really Need Them All?
 betterquesting.quest.4g20EVdxSWyOUMhZXkcIWQ.name=§a§l真就全都要嗎？
-betterquesting.quest.4g20EVdxSWyOUMhZXkcIWQ.desc=還有更多揹包：守財奴、神秘使、鐵路工……%n%n[note]提示：滾到最底下看看呢[/note]
+betterquesting.quest.4g20EVdxSWyOUMhZXkcIWQ.desc=還有更多背包：守財奴、神秘使、鐵路工……%n%n[note]提示：滾到最底下看看呢[/note]
 
 # Quest: A Better Furnace!
 betterquesting.quest.5EdKBIyDTYa7xhnSCUZmiQ.name=§a§l更好的熔爐！
@@ -305,11 +305,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5g.desc=你發現了一種使皮革更�
 
 # Quest: Need More Space?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5w.name=§a§l需要更多的空間嗎？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5w.desc=如你所知，鞣製皮革結實得多，拿來做個揹包正合適。我們這就製作一個“挖掘者揹包”和一個“採礦者揹包”吧。每種揹包能存放的物品類型不同。那就兩種都帶上，開啟你第一次真正的揹包採礦之旅吧。%n%n一些小貼士：%n- 手持揹包時，按住潛行+右擊，可以切換揹包的模式。預設模式下，揹包會自動拾取地上的物品；補給模式會用揹包中的物品補充你物品欄裡的同類物品；鎖定模式則禁止揹包接收任何物品。%n%n- 在物品欄中，將滑鼠懸停在揹包上並按下“啟用物品欄物品”快捷鍵（預設為G），可以直接開啟該揹包。注意：如果揹包位於快捷欄中，此操作無效。%n%n- 手持揹包時，對著箱子、抽屜或任何其他可接收物品的方塊表面，按住潛行+右擊，可以將揹包中的全部物品轉移到該方塊中。用這個方法可以快速清空揹包。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5w.desc=如你所知，鞣製皮革結實得多，拿來做個背包正合適。我們這就製作一個“挖掘者背包”和一個“採礦者背包”吧。每種背包能存放的物品類型不同。那就兩種都帶上，開啟你第一次真正的背包採礦之旅吧。%n%n一些小貼士：%n- 手持背包時，按住潛行+右擊，可以切換背包的模式。預設模式下，背包會自動拾取地上的物品；補給模式會用背包中的物品補充你物品欄裡的同類物品；鎖定模式則禁止背包接收任何物品。%n%n- 在物品欄中，將滑鼠懸停在背包上並按下“啟用物品欄物品”快捷鍵（預設為G），可以直接開啟該背包。注意：如果背包位於快捷欄中，此操作無效。%n%n- 手持背包時，對著箱子、抽屜或任何其他可接收物品的方塊表面，按住潛行+右擊，可以將背包中的全部物品轉移到該方塊中。用這個方法可以快速清空背包。
 
 # Quest: You Need Them All!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6A.name=§a§l你全部都需要！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6A.desc=還有更多揹包：林業員、建築師、狩獵者……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6A.desc=還有更多背包：林業員、建築師、狩獵者……
 
 # Quest: A Better Lunch Bag
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6Q.name=§a§l更好的午餐盒
@@ -365,7 +365,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEaQ.desc=鎬子挖礦、鏟子挖坑，�
 
 # Quest: Divine Rod of the Gods?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4A.name=§a§l天賜尋龍尺？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4A.desc=尋礦魔杖能減輕找礦脈的負擔。如果你還不確定如何合成其中的磁鐵桿，去NEI看看它的無序合成頁面。%n%n往尋礦魔杖裡塞進一個礦石樣本，它就會告訴你附近是否有這種礦石。如果離目標礦石足夠近，你就能聽到魔杖發出的聲音，要是附近有大量目標礦石，魔杖甚至會往下一翻，徹底倒轉，指向地面。%n%n先用NEI找出哪種礦石是你目前最需要的。如果你手頭沒有所需的礦石，一些基礎的礦石可以在自動售貨機中購買。%n%n對著地面Shift+右鍵以開啟魔杖的物品欄，並將樣本礦石放入物品槽中。%n魔杖的搜尋範圍是上下60格，所以如果你在海拔太高的地方，或者礦脈太深，就可能錯過目標礦脈。%n%n尋礦魔杖的工作機制似乎是基於GT的“材料”系統，所以任何相同“材料”的東西都能找到。%n包括粉碎礦石、粉、錠、寶石、板，等等。而沒有註冊材料的，魔杖似乎只會搜尋那一種方塊——比如，你沒法拿著黏土球去搜尋黏土塊。%n%n如果搜到的礦石屬於某條礦脈，聊天框還會彈出發現提示，同時礦脈資訊會自動記錄到旅行地圖中。%n%n尋礦魔杖在揹包和快捷欄中也能生效，不用非得拿在手上用。當然，拿著它確實更有範兒。%n%n魔杖中的礦石綁定的是玩家本人，並不儲存在魔杖內。所以如果你想要把魔杖給別人用，請先將其中的礦石拿出來。%n%n尋礦魔杖在太空無法使用！海量的恆星輻射能量干擾了它的工作！也可能開發者只是想讓你用點比破木棍更複雜的東西找礦。隨你怎麼想吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4A.desc=尋礦魔杖能減輕找礦脈的負擔。如果你還不確定如何合成其中的磁鐵桿，去NEI看看它的無序合成頁面。%n%n往尋礦魔杖裡塞進一個礦石樣本，它就會告訴你附近是否有這種礦石。如果離目標礦石足夠近，你就能聽到魔杖發出的聲音，要是附近有大量目標礦石，魔杖甚至會往下一翻，徹底倒轉，指向地面。%n%n先用NEI找出哪種礦石是你目前最需要的。如果你手頭沒有所需的礦石，一些基礎的礦石可以在自動售貨機中購買。%n%n對著地面Shift+右鍵以開啟魔杖的物品欄，並將樣本礦石放入物品槽中。%n魔杖的搜尋範圍是上下60格，所以如果你在海拔太高的地方，或者礦脈太深，就可能錯過目標礦脈。%n%n尋礦魔杖的工作機制似乎是基於GT的“材料”系統，所以任何相同“材料”的東西都能找到。%n包括粉碎礦石、粉、錠、寶石、板，等等。而沒有註冊材料的，魔杖似乎只會搜尋那一種方塊——比如，你沒法拿著黏土球去搜尋黏土塊。%n%n如果搜到的礦石屬於某條礦脈，聊天框還會彈出發現提示，同時礦脈資訊會自動記錄到旅行地圖中。%n%n尋礦魔杖在背包和快捷欄中也能生效，不用非得拿在手上用。當然，拿著它確實更有範兒。%n%n魔杖中的礦石綁定的是玩家本人，並不儲存在魔杖內。所以如果你想要把魔杖給別人用，請先將其中的礦石拿出來。%n%n尋礦魔杖在太空無法使用！海量的恆星輻射能量干擾了它的工作！也可能開發者只是想讓你用點比破木棍更複雜的東西找礦。隨你怎麼想吧。
 
 # Quest: A Better Crafting Table
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF5A.name=§a§l一個更好的工作台
@@ -594,7 +594,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAB8A.desc=現在製造橡膠變得更複�
 
 # Quest: Lit Way to Get Charred
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB8Q.name=§c§l點燃製炭之路
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB8Q.desc=“木炭堆點火器”是一種批次生產木炭的另一種選擇。該裝置不消耗電力或蒸汽，但會產生大量汙染。操作步驟如下：%n%n1. 用磚塊鋪設最大不超過11×11格的地板；%n2. 在磚地板上堆放1-5層高的原木（不能留有空隙）；%n3. 將木炭堆點火器置於頂層原木中心格的正上方；%n4. 用泥土或草方塊覆蓋原木堆其餘暴露面；%n5. 木炭堆點火器將立即開始工作；%n6. 經過一段時間，原木將轉化為易碎的木炭塊；%n7. 使用斧頭破壞這些方塊以獲取木炭（時運附魔不會影響掉落率）。%n%n如果這是你第一次搭建多方塊結構，請開啟揹包介面並將滑鼠懸停在物品上方，然後按住Shift鍵以檢視詳細物品提示瞭解建造要求，或存取[url]https://wiki.gtnewhorizons.com/wiki/Charcoal_Pile_Igniter[/url]獲取帶步驟圖解的詳細說明。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB8Q.desc=“木炭堆點火器”是一種批次生產木炭的另一種選擇。該裝置不消耗電力或蒸汽，但會產生大量汙染。操作步驟如下：%n%n1. 用磚塊鋪設最大不超過11×11格的地板；%n2. 在磚地板上堆放1-5層高的原木（不能留有空隙）；%n3. 將木炭堆點火器置於頂層原木中心格的正上方；%n4. 用泥土或草方塊覆蓋原木堆其餘暴露面；%n5. 木炭堆點火器將立即開始工作；%n6. 經過一段時間，原木將轉化為易碎的木炭塊；%n7. 使用斧頭破壞這些方塊以獲取木炭（時運附魔不會影響掉落率）。%n%n如果這是你第一次搭建多方塊結構，請開啟背包介面並將滑鼠懸停在物品上方，然後按住Shift鍵以檢視詳細物品提示瞭解建造要求，或存取[url]https://wiki.gtnewhorizons.com/wiki/Charcoal_Pile_Igniter[/url]獲取帶步驟圖解的詳細說明。
 
 # Quest: Tool Forge
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5Q.name=§c§l工具裝配台
@@ -606,7 +606,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5g.desc=製作一柄大錘，你就可�
 
 # Quest: Cutting a Tree log by log is so Old School
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.name=§c§l一根一根砍樹已經過氣了
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.desc=製作一把伐木斧，你就可以一次砍倒整棵樹。當你準備砍掉一棵神聖橡木時，別忘了帶上揹包。%n%n專業建議：用木質模具做出一個純地獄岩材質的伐木斧——挖掘速度越慢，升級所需的經驗越少。然後在升級得到的強化槽中打上耐久升級。等你等級刷夠了，就可以換更好的材料了，例如鋼、鋅曜鋼或者其他材料。記住，自動熔鍊不會生效，別試著打上自動熔鍊。%n%n本任務接受任意材料製成的伐木斧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.desc=製作一把伐木斧，你就可以一次砍倒整棵樹。當你準備砍掉一棵神聖橡木時，別忘了帶上背包。%n%n專業建議：用木質模具做出一個純地獄岩材質的伐木斧——挖掘速度越慢，升級所需的經驗越少。然後在升級得到的強化槽中打上耐久升級。等你等級刷夠了，就可以換更好的材料了，例如鋼、鋅曜鋼或者其他材料。記住，自動熔鍊不會生效，別試著打上自動熔鍊。%n%n本任務接受任意材料製成的伐木斧。
 
 # Quest: Mining Dirt Block by Block is so Old School
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6A.name=§c§l一塊一塊挖土已經過氣了
@@ -622,7 +622,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACGA.desc=讓我們來做一個板模具�
 
 # Quest: How Can I Carry All These Items?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACLg.name=§c§l這麼多東西往哪放？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACLg.desc=在你燒煉第一塊鋼後，你就能製作一個小揹包。它有36個格子，比一個小箱子多一點，後面你還能給它擴容。%n%n你最多可以在物品欄內同時放四個這種揹包。%n%n你可以背上一個並將其設定為自動撿拾模式，檢查“控制”中的“開啟揹包”快捷鍵是否已綁定並且沒有衝突。綁定的快捷鍵僅在揹包放入背部槽位（Shift+<開啟揹包快捷鍵>）後方可生效。%n§r%n當在手上拿著揹包的時候，你可以透過Shift+滑鼠右鍵重新命名你的揹包。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACLg.desc=在你燒煉第一塊鋼後，你就能製作一個小背包。它有36個格子，比一個小箱子多一點，後面你還能給它擴容。%n%n你最多可以在物品欄內同時放四個這種背包。%n%n你可以背上一個並將其設定為自動撿拾模式，檢查“控制”中的“開啟背包”快捷鍵是否已綁定並且沒有衝突。綁定的快捷鍵僅在背包放入背部槽位（Shift+<開啟背包快捷鍵>）後方可生效。%n§r%n當在手上拿著背包的時候，你可以透過Shift+滑鼠右鍵重新命名你的背包。
 
 # Quest: Upgrade of the Upgrade of the...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACVA.name=§c§l升級，升級，升級……
@@ -630,7 +630,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACVA.desc=升級時間到。為你的工�
 
 # Quest: Moving Your Tanks, Chests, and Barrels
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACcQ.name=§c§l移動你的儲罐、箱子和桶
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACcQ.desc=想搬運箱子和木桶，還不想讓東西散落一地（說的就是你，Buildcraft™）？  沒問題！做臺手推車，你就可以帶著裝滿的箱子、桶或抽屜到任何地方去。但注意，搬運時會獲得緩慢效果，希望你要去的地方不怎麼遠。你還可以用它來搬運原本不可移動的BC儲罐和鐵儲罐，而不會丟失其中的液體；也可以搬動工作台，而不會丟失已儲存的配方。%n%n手持空的手推車Shift右擊可以摺疊它。摺疊後它無法攜帶任何東西，但可以堆疊，並且可以放入揹包。%n%n§3PS：以後你可以透過飛行或穿戴旅行者腰帶，無視緩慢效果。§r
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACcQ.desc=想搬運箱子和木桶，還不想讓東西散落一地（說的就是你，Buildcraft™）？  沒問題！做臺手推車，你就可以帶著裝滿的箱子、桶或抽屜到任何地方去。但注意，搬運時會獲得緩慢效果，希望你要去的地方不怎麼遠。你還可以用它來搬運原本不可移動的BC儲罐和鐵儲罐，而不會丟失其中的液體；也可以搬動工作台，而不會丟失已儲存的配方。%n%n手持空的手推車Shift右擊可以摺疊它。摺疊後它無法攜帶任何東西，但可以堆疊，並且可以放入背包。%n%n§3PS：以後你可以透過飛行或穿戴旅行者腰帶，無視緩慢效果。§r
 
 # Quest: One Anvil...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACtg.name=§c§l一個鐵砧……
@@ -802,7 +802,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHQ.desc=木門能讓你的住房更安�
 
 # Quest: Tame an Ocelot to Get a Friend
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJKg.name=§c§l馴服一隻豹貓做朋友
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJKg.desc=準備好所需的材料後，你就需要去找一隻豹貓來馴服了。%n%n豹貓通常出沒在叢林生物群系中。%n%n如果你實在找不到豹貓，也可以直接用生怪蛋召喚一隻出來。%n%n你可以透過餵食生魚來馴服豹貓。因此，請把生魚放進揹包，從快捷欄中選取它。%n%n就像原版 Minecraft 裡一樣，被馴服的豹貓會變成貓。貓可以驅趕苦力怕。%n%n§3提示：在嘗試馴服豹貓時，請確保周圍空曠，讓豹貓有足夠的活動空間。如果空間太狹小，就沒法成功馴服它。%n%n接下來，手持生魚，保持不動。如果你移動了，就會把豹貓嚇跑。只要你保持靜止，豹貓最終會注意到你手裡的魚，並慢慢朝你走來。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJKg.desc=準備好所需的材料後，你就需要去找一隻豹貓來馴服了。%n%n豹貓通常出沒在叢林生物群系中。%n%n如果你實在找不到豹貓，也可以直接用生怪蛋召喚一隻出來。%n%n你可以透過餵食生魚來馴服豹貓。因此，請把生魚放進背包，從快捷欄中選取它。%n%n就像原版 Minecraft 裡一樣，被馴服的豹貓會變成貓。貓可以驅趕苦力怕。%n%n§3提示：在嘗試馴服豹貓時，請確保周圍空曠，讓豹貓有足夠的活動空間。如果空間太狹小，就沒法成功馴服它。%n%n接下來，手持生魚，保持不動。如果你移動了，就會把豹貓嚇跑。只要你保持靜止，豹貓最終會注意到你手裡的魚，並慢慢朝你走來。
 
 # Quest: Advanced Solar Boilers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJVQ.name=§c§l高階太陽能鍋爐
@@ -814,7 +814,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXw.desc=去命名器是一臺簡單而�
 
 # Quest: What Engineer Doesn't Want a Portable Workbench?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJZw.name=§c§l哪個工程師不想要一個便攜的工作台？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJZw.desc=這種揹包犧牲了一部分空間，為你提供了行動式的工作台。你得把想要用於合成的物品放入揹包，這樣，就可以用它快速合成大量物品。%n%n稍後，你也可以用庫存較大的林業工作台進行相同的操作。當你到達MV階段，可以換成探險揹包，它有一對儲槽， 能儲存流體。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJZw.desc=這種背包犧牲了一部分空間，為你提供了行動式的工作台。你得把想要用於合成的物品放入背包，這樣，就可以用它快速合成大量物品。%n%n稍後，你也可以用庫存較大的林業工作台進行相同的操作。當你到達MV階段，可以換成探險背包，它有一對儲槽， 能儲存流體。
 
 # Quest: Pumping Water
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJjg.name=§c§l抽水
@@ -1127,7 +1127,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAChA.desc=蒸餾某些“精煉氣體”�
 
 # Quest: Electrotine Battery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAChg.name=§2§l空電池（藍石）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAChg.desc=空電池這種藍石電池專門用於PR的機器跟噴氣揹包中。藍石粉由紅石跟琥珀金粉攪拌而成，或者直接在地獄挖礦獲取。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAChg.desc=空電池這種藍石電池專門用於PR的機器跟噴氣背包中。藍石粉由紅石跟琥珀金粉攪拌而成，或者直接在地獄挖礦獲取。
 
 # Quest: Arc Furnace
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAClg.name=§2§l電弧爐
@@ -1223,7 +1223,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQw.desc=在你製造了一臺切割機�
 
 # Quest: Firestone Ore/Dust
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE_w.name=§2§l火石礦/粉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE_w.desc=BC裡面的建築機和填充機都要用到火石。不幸的是火石只會在地獄岩漿湖的底部生成……%n%n不過這裡有一些提示可能會幫助到你：%n%n-火石只會在6格深以上的岩漿湖中生成，並且它只會取代地獄岩，所以一個充滿了靈魂沙的峽谷是絕對不會產生火石的。你能想到檢查岩漿深度，並獲知底部有什麼的方法嗎？%n-或者，如果你可以讓自己的腦袋保持在岩漿上方正確的高度，並找到一個正確的角度，你就能直接看到岩漿湖的底部-當然，一個可以懸停的揹包是必不可少的。%n-……或者直接把滑鼠移到旅行者地圖上檢視生物群系。 地獄（Hell）就是預設的地獄岩地形。%n%n只要在GT採礦機的工作範圍內，火石也可以直接被挖出來。火石礦石或火石都會不斷點燃身邊的方塊，因此找到後馬上將它們收納到揹包裡。%n%n[warn]點選下方選框以確認你已經準備好獲取本任務的獎勵，以及處理它可能導致的火災。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE_w.desc=BC裡面的建築機和填充機都要用到火石。不幸的是火石只會在地獄岩漿湖的底部生成……%n%n不過這裡有一些提示可能會幫助到你：%n%n-火石只會在6格深以上的岩漿湖中生成，並且它只會取代地獄岩，所以一個充滿了靈魂沙的峽谷是絕對不會產生火石的。你能想到檢查岩漿深度，並獲知底部有什麼的方法嗎？%n-或者，如果你可以讓自己的腦袋保持在岩漿上方正確的高度，並找到一個正確的角度，你就能直接看到岩漿湖的底部-當然，一個可以懸停的背包是必不可少的。%n-……或者直接把滑鼠移到旅行者地圖上檢視生物群系。 地獄（Hell）就是預設的地獄岩地形。%n%n只要在GT採礦機的工作範圍內，火石也可以直接被挖出來。火石礦石或火石都會不斷點燃身邊的方塊，因此找到後馬上將它們收納到背包裡。%n%n[warn]點選下方選框以確認你已經準備好獲取本任務的獎勵，以及處理它可能導致的火災。[/warn]
 
 # Quest: Ardite and Cobalt
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEaw.name=§2§l阿迪特和鈷
@@ -2622,7 +2622,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFwg.desc=或者至少和drum（多義：
 
 # Quest: Radon Decay
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyA.name=§8§l氡衰變
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyA.desc=氡用於合成EV發射器和感測器。%n%n你可以篩選釷礦石、瀝青鈾礦石、晶質鈾礦石或鈾-238礦石獲取鐳-226。它需要在揹包裡保留4500秒（75分鐘）才能完成衰變，如果你沒有穿全套防化服，就會持續獲得debuff。做一個鉛封盒，讓鐳在裡面衰變是個不錯的方法。%n%n釷礦石可以從地獄獲取，但其他三種礦石需要2階火箭才能獲取。然而，釷礦石中獲得鐳的機率要小得多，所以你需要大量的釷才能繼續。%n%n完成衰變後，你可以從中電解出氡，並繼續製作下一階的電路。但你還不能進行氡循環，因為它需要鈽-239。%n%n[note]完成以下一種物品要求即可。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyA.desc=氡用於合成EV發射器和感測器。%n%n你可以篩選釷礦石、瀝青鈾礦石、晶質鈾礦石或鈾-238礦石獲取鐳-226。它需要在背包裡保留4500秒（75分鐘）才能完成衰變，如果你沒有穿全套防化服，就會持續獲得debuff。做一個鉛封盒，讓鐳在裡面衰變是個不錯的方法。%n%n釷礦石可以從地獄獲取，但其他三種礦石需要2階火箭才能獲取。然而，釷礦石中獲得鐳的機率要小得多，所以你需要大量的釷才能繼續。%n%n完成衰變後，你可以從中電解出氡，並繼續製作下一階的電路。但你還不能進行氡循環，因為它需要鈽-239。%n%n[note]完成以下一種物品要求即可。[/note]
 
 # Quest: Sodium Sulfide
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdA.name=§8§l硫化鈉
@@ -4497,7 +4497,7 @@ betterquesting.quest.GslQBIW9QKaCz7FFpkrv6g.desc=隨著神鍛的不斷使用，�
 
 # Quest: A Diode, But For Condensate
 betterquesting.quest.HvtY6xu3RAKjwhAZCTwK8A.name=§9§l§n凝聚態物質專用二極體
-betterquesting.quest.HvtY6xu3RAKjwhAZCTwK8A.desc=到了這個程度，運輸凝聚態物質已不僅僅是壓力或管道容量的問題。每條相連的管道都成為了同一個量子網路的一部分，其內容物可從任何地方被觀察和提取。你需要的是，為一種並不特別在意自己流向何方的東西，施加一個方向。%n%n如同那隻麥克斯韋妖，§5§l麥克斯韋門§r 能將一種狀態與另一種狀態分離開來。連接至其輸出端的網路可以觀察並從輸入端抽取凝聚態物質，而輸入端則對門另一側的一切保持不可見。控制器中的過濾器還能進一步將此通道限制為單一類型的凝聚態物質。%n%n但有一個例外：糾纏裝置會使麥克斯韋門反向運作——它只能將凝聚態物質從輸出端網路推向輸入端網路。%n%n[note]麥克斯韋門並非必需。它本身不會移動凝聚態物質，僅控制哪一側可以存取它。[/note]%n%n[note]麥克斯韋門在啟用狀態下會持續消耗 1A UIV 電力，即使沒有凝聚態物質透過時也是如此。[/note]
+betterquesting.quest.HvtY6xu3RAKjwhAZCTwK8A.desc=到了這個程度，運輸凝聚態物質已不僅僅是壓力或管道容量的問題。每條相連的管道都成為了同一個量子網路的一部分，其內容物可從任何地方被觀察和提取。你需要的是，為一種並不特別在意自己流向何方的東西，施加一個方向。%n%n如同那隻麥克斯韋妖，§5§l麥克斯韋門§r 能將一種狀態與另一種狀態分離開來。連接至其輸出端的網路可以觀察並從輸入端抽取凝聚態物質，而輸入端則對門另一側的一切保持不可見。控制器中的過濾器還能進一步將此通道限制為單一類型的凝聚態物質。%n%n但有一個例外：糾纏裝置會使麥克斯韋門反向運作——它只能將凝聚態物質從輸出端網路推向輸入端網路。%n%n[note]麥克斯韋門並非必需。它本身不會移動凝聚態物質，僅控制哪一側可以存取它。[/note]%n%n[note]麥克斯韋門在啟用狀態下會持續消耗 1A UIV 電力，即使沒有凝聚態物質通過時也是如此。[/note]
 
 # Quest: Star Fuel and Dark Matter
 betterquesting.quest.II3sjr1cSPOMXaSG70S_eg.name=§9§l§n恆星燃料與暗物質
@@ -4597,7 +4597,7 @@ betterquesting.quest.q6WN7XY8Qf6PNgWTy7RrBA.desc=有點貴，但能用來製作�
 
 # Quest: Tier 11 (UIV)
 betterquesting.quest.u-1Y-eQ-TLyw-WGi5EEnVA.name=§9§l§n第11階段（UIV）
-betterquesting.quest.u-1Y-eQ-TLyw-WGi5EEnVA.desc=你已經享用了異星餅乾，現在繼續前進吧？%n%n歡迎來到UIV，一個有許多新的大機器可以玩的好階段！一開始，這一級主要是解決你的DTPF催化劑問題，並解鎖永恆線圈。之後，後期內容將在你面前展開，如諸神之鍛爐，玻色-愛因斯坦凝聚態裝置，以及黑洞壓縮機。直到整合包的終點，你都需要使用這些大機器！%n%n此外還引入了一些QoL（生活質量）道具，比如樣板輸入鏡像，Debug未定元解析器和魔導源質儲存元件。%n%n你還會解鎖戴森雲和半穩定反物質穩定序列器，這是兩種非常強大的發電方案。%n%n[note]中文wiki UIV階段：  §1§n[url]https://gtnh.huijiwiki.com/p/94618[/url]§r[/note]
+betterquesting.quest.u-1Y-eQ-TLyw-WGi5EEnVA.desc=你已經享用了異星餅乾，現在繼續前進吧？%n%n歡迎來到UIV，一個有許多新的大機器可以玩的好階段！一開始，這一級主要是解決你的DTPF催化劑問題，並解鎖永恆線圈。之後，後期內容將在你面前展開，如諸神之鍛爐，玻色-愛因斯坦凝聚態裝置，以及黑洞壓縮機。直到整合包的終點，你都需要使用這些大機器！%n%n此外還引入了一些QoL（生活品質）道具，比如樣板輸入鏡像，Debug未定元解析器和魔導源質儲存元件。%n%n你還會解鎖戴森雲和半穩定反物質穩定序列器，這是兩種非常強大的發電方案。%n%n[note]中文wiki UIV階段：  §1§n[url]https://gtnh.huijiwiki.com/p/94618[/url]§r[/note]
 
 # Quest: Fuwusion MK5
 betterquesting.quest.vLnSpTweSki3BaorBNQhxQ.name=§9§l§n核融合，但是 MK-V
@@ -4907,7 +4907,7 @@ betterquesting.quest.smCKxKkMSeyIAUeFInS4hQ.desc=你需要竭盡所能儘快做�
 
 # Quest: An Offering To The Gods
 betterquesting.quest.ztV-j35XSXaQ0OQ1TSyKew.name=§4§l§n祭祀諸神
-betterquesting.quest.ztV-j35XSXaQ0OQ1TSyKew.desc=又一個星門配方，又一個獎盃。你已經知道規矩了：提交兩個舊版星門價值的材料，獲得一座可愛的小獎盃。%n%n[note]我們的旅程來到了最近的一站，來到了最佳化的時代。%n%n來到2025年，遊戲變得比之前都要最佳化：如此最佳化，以至於實際上我們可能新增了略微有些過量的生活質量改善，結果讓這座星門獲得了“EZ Gate”的暱稱。當然，簡單是相對的；不管怎麼說，這仍然是一座星門。%n%n物質操縱者徹底改變了基地建設和基礎設施擴張，允許下單、複製和移動整套結構，NEI自動合成也讓前期進度顯著加快了。Et Futurum Requiem模組給整合包帶來了地獄合金和海晶石，以及它們的全新產線。在進度末期，T4奈米鍛爐提供了急需的T3堆量的替代品，同時鴻蒙之眼保底機制也讓隨機數發生器的惡意更可控了。%n%n自動化手段也同時改進，數年積累的知識讓從前會讓整個團隊花費數月來解決的問題變成了理解到位的產能挑戰。在整合包之外，整個社群創造了無數的計算器、規劃器、視覺化工具，以及專為自動化、基地規劃、產線最佳化或者純粹整活設計的程式。%n%n它們帶來的變化是難以忽視的。這個時代完成的星門比任何之前的時代都多，Discord上的星門統計數在2.9釋出前已經超過了1000。%n%n在2026年1月26日，一個由幾位這個整合包上最有天賦和經驗的玩家組成的團隊僅用了22天16小時45分鐘就完成了一次完整的星門規則流程，並創造了新的速通記錄。在同一個速通中，§aPxx500§r和§aAdam§r達成了記錄中首個奧運五門（五套星門）。%n%n在單人挑戰方面，第一個單人GTNH: Gods（三套星門）在2025年7月2日由§aSintken§r達成，第二個則在不久後的2025年7月24日由§aLordPeverell§r達成。%n%nP.S.：這是一如既往的名單：%n-物質操縱者%n-離心中樞%n-大型強子對撞機%n-LATEX%n-奈米晶片組裝複合體%n-玻色-愛因斯坦凝聚態組裝線%n-異星鑄造塔%n-太陽能板製造廠%n-T4奈米鍛爐%n-鴻蒙之眼保底機制%n-超級庫存補充器[/note]%n%n§2P.S.：以防你好奇，2.7是需要兩套星門來認證一次完整流程的最後一個版本。在2.8版本這個要求被降為了一套，但要完成這個任務你還是需要兩套星門的量，因為這兩個版本之間星門的配方沒有變化。%n%n抱歉，任務大師們 :P§r
+betterquesting.quest.ztV-j35XSXaQ0OQ1TSyKew.desc=又一個星門配方，又一個獎盃。你已經知道規矩了：提交兩個舊版星門價值的材料，獲得一座可愛的小獎盃。%n%n[note]我們的旅程來到了最近的一站，來到了最佳化的時代。%n%n來到2025年，遊戲變得比之前都要最佳化：如此最佳化，以至於實際上我們可能新增了略微有些過量的生活品質改善，結果讓這座星門獲得了“EZ Gate”的暱稱。當然，簡單是相對的；不管怎麼說，這仍然是一座星門。%n%n物質操縱者徹底改變了基地建設和基礎設施擴張，允許下單、複製和移動整套結構，NEI自動合成也讓前期進度顯著加快了。Et Futurum Requiem模組給整合包帶來了地獄合金和海晶石，以及它們的全新產線。在進度末期，T4奈米鍛爐提供了急需的T3堆量的替代品，同時鴻蒙之眼保底機制也讓隨機數發生器的惡意更可控了。%n%n自動化手段也同時改進，數年積累的知識讓從前會讓整個團隊花費數月來解決的問題變成了理解到位的產能挑戰。在整合包之外，整個社群創造了無數的計算器、規劃器、視覺化工具，以及專為自動化、基地規劃、產線最佳化或者純粹整活設計的程式。%n%n它們帶來的變化是難以忽視的。這個時代完成的星門比任何之前的時代都多，Discord上的星門統計數在2.9釋出前已經超過了1000。%n%n在2026年1月26日，一個由幾位這個整合包上最有天賦和經驗的玩家組成的團隊僅用了22天16小時45分鐘就完成了一次完整的星門規則流程，並創造了新的速通記錄。在同一個速通中，§aPxx500§r和§aAdam§r達成了記錄中首個奧運五門（五套星門）。%n%n在單人挑戰方面，第一個單人GTNH: Gods（三套星門）在2025年7月2日由§aSintken§r達成，第二個則在不久後的2025年7月24日由§aLordPeverell§r達成。%n%nP.S.：這是一如既往的名單：%n-物質操縱者%n-離心中樞%n-大型強子對撞機%n-LATEX%n-奈米晶片組裝複合體%n-玻色-愛因斯坦凝聚態組裝線%n-異星鑄造塔%n-太陽能板製造廠%n-T4奈米鍛爐%n-鴻蒙之眼保底機制%n-超級庫存補充器[/note]%n%n§2P.S.：以防你好奇，2.7是需要兩套星門來認證一次完整流程的最後一個版本。在2.8版本這個要求被降為了一套，但要完成這個任務你還是需要兩套星門的量，因為這兩個版本之間星門的配方沒有變化。%n%n抱歉，任務大師們 :P§r
 
 
 ## Quest Line: Feeding Yourself
@@ -5040,11 +5040,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFAg.desc=囤積糖是不是一個好主�
 
 # Quest: Honey for sugar.
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFAw.name=蜂蜜的糖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFAw.desc=蜂蜜中含有大量的糖，因此多準備一些蜂蜜可能是個好主意。%n%n[note]只要揹包中有單元或者桶裝的流體就可以提交了。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFAw.desc=蜂蜜中含有大量的糖，因此多準備一些蜂蜜可能是個好主意。%n%n[note]只要背包中有單元或者桶裝的流體就可以提交了。[/note]
 
 # Quest: Wasps honey
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBA.name=黃蜂蜂蜜
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBA.desc=在地獄可以找到巨型黃蜂。 快！ 潛入蜂巢偷一些蜂蜜！%n%n這些巨大的蜂巢懸掛在地獄天花板上。其中只有大概一半含有蜂蜜，聚集在蜂巢下半部分的一層蜂蜜塊下。如果你遇到的是空的，可以另找一個。%n%n[note]只要揹包中有單元或者桶裝的流體就可以提交了。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBA.desc=在地獄可以找到巨型黃蜂。 快！ 潛入蜂巢偷一些蜂蜜！%n%n這些巨大的蜂巢懸掛在地獄天花板上。其中只有大概一半含有蜂蜜，聚集在蜂巢下半部分的一層蜂蜜塊下。如果你遇到的是空的，可以另找一個。%n%n[note]只要背包中有單元或者桶裝的流體就可以提交了。[/note]
 
 # Quest: Really OP Food
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyw.name=真正op的食物
@@ -5766,7 +5766,7 @@ betterquesting.quest.-MexGhcYQ0OUrr5xgriDXQ.desc=鑑於你的神秘魔法研究�
 
 # Quest: Basic Flight Potion
 betterquesting.quest.4LY2S8QsSw-JdMGrF8FUsQ.name=基礎飛行藥水
-betterquesting.quest.4LY2S8QsSw-JdMGrF8FUsQ.desc=厭倦了噴氣揹包？想要無限制的自由飛行？心動不如行動！%n%n只需使用你的全新MV組裝機和一個雞戰利品，便可以製造一瓶來自血魔法的基礎飛行藥水，在你必須做新的之前，它能給予你7分鐘的創造飛行效果，並且還能使用8次！%n%n[note]雞戰利品是來自雞的稀有掉落物。[/note]%n%n[note]解鎖血魔法後，你就可以自己製造飛行藥水了，效果最長可達19分鐘，並且可以在鍊金術臺上使用填充劑填充使用次數。[/note]
+betterquesting.quest.4LY2S8QsSw-JdMGrF8FUsQ.desc=厭倦了噴氣背包？想要無限制的自由飛行？心動不如行動！%n%n只需使用你的全新MV組裝機和一個雞戰利品，便可以製造一瓶來自血魔法的基礎飛行藥水，在你必須做新的之前，它能給予你7分鐘的創造飛行效果，並且還能使用8次！%n%n[note]雞戰利品是來自雞的稀有掉落物。[/note]%n%n[note]解鎖血魔法後，你就可以自己製造飛行藥水了，效果最長可達19分鐘，並且可以在鍊金術臺上使用填充劑填充使用次數。[/note]
 
 # Quest: Relocator
 betterquesting.quest.8QSORTVOSOaUXC6mQurMgA.name=定位器
@@ -5781,32 +5781,32 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAChQ.name=滑翔翼
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAChQ.desc=如果你想跳下懸崖，而不出現某某玩家從高處跌落的訊息，找個辦法降低你的掉落速度應該是個好主意。 商店裡的羽落藥水賣光了，做個滑翔翼吧。
 
 # Quest: Electrotine Jetpack
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAChw.name=噴氣揹包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAChw.desc=滑翔翼讓你可以安全降落，但沒辦法讓你往上飛。研究藍石後，你發現它的能量足夠讓你做出第一個噴氣揹包。%n%n一個鑽石胸甲加上四個空電池，就足夠讓你飛上天。%n%n但它並沒有懸停模式，所以最好帶著你的滑翔翼。%n%n提示：這個噴氣揹包無法飛到超過Y-128的高度。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAChw.name=噴氣背包
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAChw.desc=滑翔翼讓你可以安全降落，但沒辦法讓你往上飛。研究藍石後，你發現它的能量足夠讓你做出第一個噴氣背包。%n%n一個鑽石胸甲加上四個空電池，就足夠讓你飛上天。%n%n但它並沒有懸停模式，所以最好帶著你的滑翔翼。%n%n提示：這個噴氣背包無法飛到超過Y-128的高度。
 
 # Quest: Refill Your Jetpack
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACiA.name=裝填噴氣揹包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACiA.desc=好極了……你現在有一個空的噴氣揹包。 你需要25個藍石粉來完全裝滿它。 製作藍石發電機跟充電臺以便使用藍石的能量。%n%n你馬上就會發現，雖然充電又快又便宜，但是也會在眨眼間就用盡了。儘管如此，配合滑翔翼可以讓你飛上空中，逃離一些困境。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACiA.name=裝填噴氣背包
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACiA.desc=好極了……你現在有一個空的噴氣背包。 你需要25個藍石粉來完全裝滿它。 製作藍石發電機跟充電臺以便使用藍石的能量。%n%n你馬上就會發現，雖然充電又快又便宜，但是也會在眨眼間就用盡了。儘管如此，配合滑翔翼可以讓你飛上空中，逃離一些困境。
 
 # Quest: Coal Steam Jetpack
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACiQ.name=燃煤噴氣揹包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACiQ.desc=你的燃煤噴氣揹包需要水跟炭來製造蒸汽。在短暫的暖機之後，就可以起飛了。記住你需要滑翔翼來安全的降落。%n%n將蒸汽揹包裝在你的背上，並按shift以及探險揹包動作鍵來啟動它。%n%n這些噴氣揹包的最大飛行高度是185層。%n%n垂直速度在超過理想高度後，會線性降低。噴氣揹包的理想高度是135層，直升機揹包的理想高度是100層。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACiQ.name=燃煤噴氣背包
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACiQ.desc=你的燃煤噴氣背包需要水跟炭來製造蒸汽。在短暫的暖機之後，就可以起飛了。記住你需要滑翔翼來安全的降落。%n%n將蒸汽背包裝在你的背上，並按shift以及探險背包動作鍵來啟動它。%n%n這些噴氣背包的最大飛行高度是185層。%n%n垂直速度在超過理想高度後，會線性降低。噴氣背包的理想高度是135層，直升機背包的理想高度是100層。
 
 # Quest: Copterpack, More 'Hover' than 'Jet'
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACig.name=直升機揹包，更擅懸停
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACig.desc=直升機揹包是第一個有盤旋模式的噴氣揹包。它可以使用多種桶裝燃料。%n%n桶裝雜酚油、岩漿、石油，或燃料都可以。%n%n裝備你的直升機揹包，按住潛行鍵並按下探險揹包動作鍵來啟動它。你可以在正常模式跟盤旋模式間切換。%n%n最大飛行高度是200層。%n%n垂直速度在超過理想高度後，會線性降低。噴氣揹包的理想高度是135層，直升機揹包的理想高度是100層。%n%n[note]掉落物會被吹走，就像現實裡的直升機一樣，所以在終界或懸崖邊需要注意這一點。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACig.name=直升機背包，更擅懸停
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACig.desc=直升機背包是第一個有盤旋模式的噴氣背包。它可以使用多種桶裝燃料。%n%n桶裝雜酚油、岩漿、石油，或燃料都可以。%n%n裝備你的直升機背包，按住潛行鍵並按下探險背包動作鍵來啟動它。你可以在正常模式跟盤旋模式間切換。%n%n最大飛行高度是200層。%n%n垂直速度在超過理想高度後，會線性降低。噴氣背包的理想高度是135層，直升機背包的理想高度是100層。%n%n[note]掉落物會被吹走，就像現實裡的直升機一樣，所以在終界或懸崖邊需要注意這一點。[/note]
 
 # Quest: Electric Jetpack
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACiw.name=電力噴氣揹包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACiw.desc=你的第一個電力噴氣揹包，可以在任意LV機器中充電。你需要按IC2的切換模式鍵及空格鍵來切換飛航模式。當你想下降時，記得關閉懸停模式，否則會耗盡你的噴氣揹包。%n%n噴氣揹包唯一的限制是不能飛超過185層。%n%n想要在旅途中為噴氣揹包充電，你需要製作一個IC2能量充電電池。你需要將噴氣揹包從裝備欄脫下，放入快捷欄，然後Shift+右鍵啟用充電電池。%n%n稍後GT++的充能工具包是一種腰帶，它可以為你的護甲以及物品欄中的物品充電。配方請在NEI中檢視。%n%n最後，還有GT++的無線充電器，它可以為你物品欄和裝備欄中的物品充電，以你的基地為中心，覆蓋很大一片範圍。當你完成了你的奈米套裝後會有一個相關任務解鎖。唯一要記住的就是，當你去了其他維度，你的噴氣揹包將不會被即時充電！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACiw.name=電力噴氣背包
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACiw.desc=你的第一個電力噴氣背包，可以在任意LV機器中充電。你需要按IC2的切換模式鍵及空格鍵來切換飛航模式。當你想下降時，記得關閉懸停模式，否則會耗盡你的噴氣背包。%n%n噴氣背包唯一的限制是不能飛超過185層。%n%n想要在旅途中為噴氣背包充電，你需要製作一個IC2能量充電電池。你需要將噴氣背包從裝備欄脫下，放入快捷欄，然後Shift+右鍵啟用充電電池。%n%n稍後GT++的充能工具包是一種腰帶，它可以為你的護甲以及物品欄中的物品充電。配方請在NEI中檢視。%n%n最後，還有GT++的無線充電器，它可以為你物品欄和裝備欄中的物品充電，以你的基地為中心，覆蓋很大一片範圍。當你完成了你的奈米套裝後會有一個相關任務解鎖。唯一要記住的就是，當你去了其他維度，你的噴氣背包將不會被即時充電！
 
 # Quest: Fueled Jetpack
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACjA.name=燃氣噴氣揹包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACjA.desc=這個噴氣揹包使用IC2的沼氣，最高可飛到245層。你需要使用IC2的切換模式鍵+空格鍵來切換飛航模式。%n%n空的噴氣揹包可以在流體儲罐中（重新）裝填沼氣。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACjA.name=燃氣噴氣背包
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACjA.desc=這個噴氣背包使用IC2的沼氣，最高可飛到245層。你需要使用IC2的切換模式鍵+空格鍵來切換飛航模式。%n%n空的噴氣背包可以在流體儲罐中（重新）裝填沼氣。
 
 # Quest: Advanced Electric Jetpack
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACjQ.name=進階電力噴氣揹包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACjQ.desc=進階電力噴氣揹包是電力噴氣揹包的升級版。%n裝備為胸甲並且充有EU時，它可讓玩家飛行。進階電力噴氣揹包不提供護甲，但其內部儲存的3M EU可以為你的工具充電，類似於進階蘭波頓電池揹包。%n%n進階噴氣揹包的最大飛行高度是256層。%n%n[note]開啟噴氣揹包的按鍵是GraviSuite一欄下的Gravi Fly Key。空格鍵提升高度。按住空格時按下IC2的Mode Switch Key可以啟用懸停模式。進階電力噴氣揹包也可以為工具充電。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACjQ.name=進階電力噴氣背包
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACjQ.desc=進階電力噴氣背包是電力噴氣背包的升級版。%n裝備為胸甲並且充有EU時，它可讓玩家飛行。進階電力噴氣背包不提供護甲，但其內部儲存的3M EU可以為你的工具充電，類似於進階蘭波頓電池背包。%n%n進階噴氣背包的最大飛行高度是256層。%n%n[note]開啟噴氣背包的按鍵是GraviSuite一欄下的Gravi Fly Key。空格鍵提升高度。按住空格時按下IC2的Mode Switch Key可以啟用懸停模式。進階電力噴氣背包也可以為工具充電。[/note]
 
 # Quest: Row, Row, Row Your Boat
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACmg.name=讓我們蕩起雙槳
@@ -5830,7 +5830,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.desc=與其他小艇不同，這驚�
 
 # Quest: Electric Boat
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACnw.name=電動船
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACnw.desc=電動船的運作和原版的船相似，以相當快的速度穿過水面。當撞擊時將會掉出船本身，而不是通常的木棒。這當然非常好，但如果我們利用電力引擎呢？在胸甲一欄穿上電力儲存裝置，例如電池揹包或儲電揹包。電動船將會吸取揹包的電力，並推動你以超音速前進！每前進一格約消耗100EU，所以就算很好的電池揹包也持續不了多久！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACnw.desc=電動船的運作和原版的船相似，以相當快的速度穿過水面。當撞擊時將會掉出船本身，而不是通常的木棒。這當然非常好，但如果我們利用電力引擎呢？在胸甲一欄穿上電力儲存裝置，例如電池背包或儲電背包。電動船將會吸取背包的電力，並推動你以超音速前進！每前進一格約消耗100EU，所以就算很好的電池背包也持續不了多久！
 
 # Quest: Boat Shape?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACoA.name=船模具
@@ -5850,14 +5850,14 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACpA.desc=撬棍有RC版本跟GT版本（
 
 # Quest: Minecart
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACpQ.name=礦車
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACpQ.desc=當你製作出第一輛礦車後，就可以啟程了……%n%n好吧，其實並沒有。你首先需要某種軌道。%n%n[note]任務書有限公司在此宣告，我們不以任何形式擔保礦車或列車的實用性。尤其是當你有了錘子和揹包後，一次性挖空一整條礦脈完全不成問題。[/note]%n%n[warn]警告：未受保護的礦車可能會因雷擊而脫軌。請用方塊遮蓋該區域，以防止礦車消失。[/warn]%n%n[warn]另外，請確保你的礦車待在同一個區塊內，或者使用區塊載入器覆蓋礦車工作範圍內的整個區域。區塊的載入／卸載可能會導致礦車消失或複製。[/warn]%n%n[note]除非純粹為了娛樂，否則不建議製作此類物品。因為礦車所能實現的功能，其他替代方案（包括但不限於長距離流體管道）能做得更好。過多的礦車和火車極易引發伺服器卡頓，屆時你可能仍會被要求改用其他方案。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACpQ.desc=當你製作出第一輛礦車後，就可以啟程了……%n%n好吧，其實並沒有。你首先需要某種軌道。%n%n[note]任務書有限公司在此宣告，我們不以任何形式擔保礦車或列車的實用性。尤其是當你有了錘子和背包後，一次性挖空一整條礦脈完全不成問題。[/note]%n%n[warn]警告：未受保護的礦車可能會因雷擊而脫軌。請用方塊遮蓋該區域，以防止礦車消失。[/warn]%n%n[warn]另外，請確保你的礦車待在同一個區塊內，或者使用區塊載入器覆蓋礦車工作範圍內的整個區域。區塊的載入／卸載可能會導致礦車消失或複製。[/warn]%n%n[note]除非純粹為了娛樂，否則不建議製作此類物品。因為礦車所能實現的功能，其他替代方案（包括但不限於長距離流體管道）能做得更好。過多的礦車和火車極易引發伺服器卡頓，屆時你可能仍會被要求改用其他方案。[/note]
 
 # Quest: The Transcontinental Railroad
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADYg.name=橫貫鐵路
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADYg.desc=已發現的不同礦脈看來似乎相隔頗遠。想縮短路程的其中一個方法就是製造一條從基地通往不同礦脈的鐵路，然而，讓人難過的是，這將耗費你大量的鐵和雜酚油……來，別忘了把最後一個象徵性的鉚釘放在你的其中一條新火車路線上！
 
 # Quest: Jetpack v.0.1 Alpha
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADag.name=噴氣揹包v.0.1 內部測試
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADag.name=噴氣背包v.0.1 內部測試
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADag.desc=你喜歡飛行嗎？好，那做個滑溜溜的彈跳板，享受那美好的視野！
 
 # Quest: Minecart with Tank, Workbench or Furnace
@@ -6014,16 +6014,16 @@ betterquesting.quest.tJdwTeS6TOOFACQhNuUvEw.desc=IC2傳送機允許在兩個已�
 
 # Quest: Spare Battery
 betterquesting.quest.vv296Z3mSUqkQEaiJqQcOw.name=閒置電池
-betterquesting.quest.vv296Z3mSUqkQEaiJqQcOw.desc=電力噴氣揹包也許很適於飛行，但它並不很持久。%n%n要是有種整合的、可升級的、可攜帶的電池包就好了……%n%n誒不對，好像還真有！%n%n§5§l充電工具包§r是一種可為你的護甲以及快捷欄物品充電的電池包。只需把它放在Baubles的腰帶欄中即可工作！現階段，HV版本的充電工具包應該足夠你用了。%n%n[note]當你解鎖需要更高電壓才能充電的物品時，就可以考慮升級充電工具包了。充電工具包能夠為同等級或低等級的物品充電，但不能為高等級的物品充電。[/note]
+betterquesting.quest.vv296Z3mSUqkQEaiJqQcOw.desc=電力噴氣背包也許很適於飛行，但它並不很持久。%n%n要是有種整合的、可升級的、可攜帶的電池包就好了……%n%n誒不對，好像還真有！%n%n§5§l充電工具包§r是一種可為你的護甲以及快捷欄物品充電的電池包。只需把它放在Baubles的腰帶欄中即可工作！現階段，HV版本的充電工具包應該足夠你用了。%n%n[note]當你解鎖需要更高電壓才能充電的物品時，就可以考慮升級充電工具包了。充電工具包能夠為同等級或低等級的物品充電，但不能為高等級的物品充電。[/note]
 
 
 ## Quest Line: ...Without Dying
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAACw.name=……擺脫死亡
-betterquesting.questline.AAAAAAAAAAAAAAAAAAAACw.desc=你需要武器和裝甲才能免於不斷死亡。 這裡還有一些實用工具，比如探險揹包，以及一些基地防禦工事。
+betterquesting.questline.AAAAAAAAAAAAAAAAAAAACw.desc=你需要武器和裝甲才能免於不斷死亡。 這裡還有一些實用工具，比如探險背包，以及一些基地防禦工事。
 
 # Quest: More Augmentation
 betterquesting.quest.3Hob-CoJQ-CK3jmp4EHyqQ.name=更多強化
-betterquesting.quest.3Hob-CoJQ-CK3jmp4EHyqQ.desc=新的能量核心意味著更強大的強化模組。本任務列出了所有2級強化模組。%n%n一些亮點：%n%n-牛奶注射（§d實用§r，頭盔）：持續清除負面狀態效果。%n-向量噴氣揹包（§a移動§r，胸甲）：電動噴氣揹包的升級版，擁有更好的飛行狀態和完美的飛行穩定性。%n-熱量擴散系統（§6保護§r，任意）：永久的火焰免疫。
+betterquesting.quest.3Hob-CoJQ-CK3jmp4EHyqQ.desc=新的能量核心意味著更強大的強化模組。本任務列出了所有2級強化模組。%n%n一些亮點：%n%n-牛奶注射（§d實用§r，頭盔）：持續清除負面狀態效果。%n-向量噴氣背包（§a移動§r，胸甲）：電動噴氣背包的升級版，擁有更好的飛行狀態和完美的飛行穩定性。%n-熱量擴散系統（§6保護§r，任意）：永久的火焰免疫。
 
 # Quest: Protect Your Base: Tier 4
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA0A.name=§a§l保護你的基地：第4級
@@ -6322,36 +6322,36 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAICg.name=“噢，魔法”裝甲III
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAICg.desc=騎士金屬是暮色森林裝甲的頂級金屬。它沒有自帶附魔，但具有高耐久和高護甲值。
 
 # Quest: Sometimes Life is Scary and Dark - Bring a Backpack
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQA.name=有時生活是可怕而黑暗的-帶上一個揹包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQA.desc=既然你到達了MV階段，那麼就可以製作探險揹包了。這個非常有用的揹包可以做很多事情。它可以儲存2個工具-可以快速切換；有內建儲罐以儲存液體-使用揹包軟管存取它們；一個內建工作台；以及儲存功能。%n%n當在你背上時，可以用快捷鍵開啟，預設是B。檢查你的“選項”-“控制”。%n%n當放在地上時，可以右鍵開啟，還能佈置並使用睡袋。%n%n它們也可以透過升級來新增特殊能力。想獲知比這裡介紹的更多的特殊能力，請檢視[url]https://wiki.gtnewhorizons.com/wiki/Adventure_Backpacks[/url]。%n%n[note]探險揹包和直升機揹包共用同一個槽位，所以你只能擇一裝備，或是交替使用。[/note]%n%n譯者注：死亡時探險揹包有機率消失，這個機率在有灼燒狀態時非常大，所以不要放太貴重的物品。%n%n[note]中文wiki 探險者揹包：  §1§n[url]https://gtnh.huijiwiki.com/p/78944[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQA.name=有時生活是可怕而黑暗的-帶上一個背包
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQA.desc=既然你到達了MV階段，那麼就可以製作探險背包了。這個非常有用的背包可以做很多事情。它可以儲存2個工具-可以快速切換；有內建儲罐以儲存液體-使用背包軟管存取它們；一個內建工作台；以及儲存功能。%n%n當在你背上時，可以用快捷鍵開啟，預設是B。檢查你的“選項”-“控制”。%n%n當放在地上時，可以右鍵開啟，還能佈置並使用睡袋。%n%n它們也可以透過升級來新增特殊能力。想獲知比這裡介紹的更多的特殊能力，請檢視[url]https://wiki.gtnewhorizons.com/wiki/Adventure_Backpacks[/url]。%n%n[note]探險背包和直升機背包共用同一個槽位，所以你只能擇一裝備，或是交替使用。[/note]%n%n譯者注：死亡時探險背包有機率消失，這個機率在有灼燒狀態時非常大，所以不要放太貴重的物品。%n%n[note]中文wiki 探險者背包：  §1§n[url]https://gtnh.huijiwiki.com/p/78944[/url]§r[/note]
 
 # Quest: See Like a ... Bat?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQQ.name=像蝙蝠一樣……“看”？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQQ.desc=夜視是一個很棒的揹包能力。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQQ.desc=夜視是一個很棒的背包能力。
 
 # Quest: Swim Like a ... Squid?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQg.name=像魷魚一樣……“游”？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQg.desc=如果你想深潛或者進行水下探險，這種揹包就是為你準備的。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQg.desc=如果你想深潛或者進行水下探險，這種背包就是為你準備的。
 
 # Quest: Walk Through Fire
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQw.name=赴湯蹈火
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQw.desc=殭屍豬人揹包會提供火焰保護，這讓地獄變成坦途。想要獲得它，你得想辦法在揹著豬揹包的時候被閃電擊中……  譯者注：可以試試雷神之錘或者直接去找會放閃電的精英怪。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQw.desc=殭屍豬人背包會提供火焰保護，這讓地獄變成坦途。想要獲得它，你得想辦法在揹著豬背包的時候被閃電擊中……  譯者注：可以試試雷神之錘或者直接去找會放閃電的精英怪。
 
 # Quest: Creeper Repellant
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIRA.name=驅逐苦力怕
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIRA.desc=豹貓揹包會使苦力怕遠離你。針對那些水棲苦力怕，這是很棒的保護！不要離它們太近，否則斥力小於引力，它們就會爆炸！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIRA.desc=豹貓背包會使苦力怕遠離你。針對那些水棲苦力怕，這是很棒的保護！不要離它們太近，否則斥力小於引力，它們就會爆炸！
 
 # Quest: Milk Without the Cow?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIRQ.name=不用牛獲得牛奶？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIRQ.desc=在儲存欄裡放小麥就可以讓牛揹包產生牛奶。懶人福音！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIRQ.desc=在儲存欄裡放小麥就可以讓牛背包產生牛奶。懶人福音！
 
 # Quest: Here There be Dragons
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIRg.name=化身巨龍
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIRg.desc=龍揹包給予你火焰保護、力量、夜視和生命恢復效果。%n%n[note]它的功能的確很強大，但它也會消耗一個龍蛋，所以請確定你真的需要它，或者你有把握再做個龍蛋。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIRg.desc=龍背包給予你火焰保護、力量、夜視和生命恢復效果。%n%n[note]它的功能的確很強大，但它也會消耗一個龍蛋，所以請確定你真的需要它，或者你有把握再做個龍蛋。[/note]
 
 # Quest: Oink!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIWw.name=哼哼！（Oink!）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIWw.desc=雖然豬揹包本身沒啥用，但它可以轉化成非常有用的工具，透過一些正確的……刺激……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIWw.desc=雖然豬背包本身沒啥用，但它可以轉化成非常有用的工具，透過一些正確的……刺激……
 
 # Quest: Seeing Inside Your Chests
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJhQ.name=看穿你的箱子
@@ -6399,7 +6399,7 @@ betterquesting.quest._it_6peTRhOMCDaua_QQ1g.desc=學徒闊步之靴雖好，但�
 
 # Quest: Augmentation
 betterquesting.quest.hwvNowyHS7WJOK4xDcUw0A.name=強化
-betterquesting.quest.hwvNowyHS7WJOK4xDcUw0A.desc=既然你已經有了骨架和核心，就可以開始為你的機械裝甲新增新功能了。此任務列出了所有1級強化模組。%n%n一些亮點：%n%n- 光學亮度調節器（§d實用§r，頭盔）：啟用可切換的夜視功能。%n- 防化襯層（§6防護§r，任意部件）：獲得完整的防化服功能。%n- 電動噴氣揹包（§a移動§r，胸甲）：噴氣揹包！%n- 太空裝備（§6保護§r，任意）：提供太空衣功能。
+betterquesting.quest.hwvNowyHS7WJOK4xDcUw0A.desc=既然你已經有了骨架和核心，就可以開始為你的機械裝甲新增新功能了。此任務列出了所有1級強化模組。%n%n一些亮點：%n%n- 光學亮度調節器（§d實用§r，頭盔）：啟用可切換的夜視功能。%n- 防化襯層（§6防護§r，任意部件）：獲得完整的防化服功能。%n- 電動噴氣背包（§a移動§r，胸甲）：噴氣背包！%n- 太空裝備（§6保護§r，任意）：提供太空衣功能。
 
 # Quest: Mob Repellators
 betterquesting.quest.tgH86mIERWKIh8OAleKrSw.name=怪物驅逐器
@@ -6540,7 +6540,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHqw.desc=瓷磚作坊可以將單色陶�
 
 # Quest: Glassworker
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHrQ.name=§2§l玻璃作坊
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHrQ.desc=想要定製玻璃的形狀和配置？玻璃作坊可以提供一些獨一無二的圖案然後把它們印在你的窗戶上。你需要做些玻璃配件，來把玻璃聚在一起。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHrQ.desc=想要訂製玻璃的形狀和配置？玻璃作坊可以提供一些獨一無二的圖案然後把它們印在你的窗戶上。你需要做些玻璃配件，來把玻璃聚在一起。
 
 # Quest: Mo' Hammers Mo' Problems
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHrg.name=§2§l錘子越多，麻煩越多
@@ -6560,7 +6560,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHsQ.desc=厭倦了基地裡只有火把�
 
 # Quest: Second Saw
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHsg.name=§a§l第二把鋸——手鋸
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHsg.desc=Forge小方塊（Forge Microblocks）模組對製作定製部件非常有用。手鋸有幾個等級的材質。如果你給我一把鐵手鋸，我會送你一把鑽石手鋸。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHsg.desc=Forge小方塊（Forge Microblocks）模組對製作訂製部件非常有用。手鋸有幾個等級的材質。如果你給我一把鐵手鋸，我會送你一把鑽石手鋸。
 
 # Quest: Fancy Lanterns
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHsw.name=§c§l精緻燈籠
@@ -6608,7 +6608,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHvQ.desc=EIO的電燈和無線電燈可�
 
 # Quest: What's Behind Door #3?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHvg.name=§2§l門後有什麼#3？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHvg.desc=更多門(MalisisDoors)mod可以讓你見識各種奇思妙想的定製門。%n%n用玩家探測覆蓋板開門比起用按鈕或壓力板開門好多了！%n%n或許你可以找到這臺方塊混合器的用法，它太奇怪了並且無法正確工作。%n%n還有一些可合成的更多門mod的物品，檢視NEI吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHvg.desc=更多門(MalisisDoors)mod可以讓你見識各種奇思妙想的訂製門。%n%n用玩家探測覆蓋板開門比起用按鈕或壓力板開門好多了！%n%n或許你可以找到這臺方塊混合器的用法，它太奇怪了並且無法正確工作。%n%n還有一些可合成的更多門mod的物品，檢視NEI吧。
 
 # Quest: Build it Bigger
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHvw.name=§2§l造個大傢伙
@@ -6636,7 +6636,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcA.desc=另一個自定義方塊系統�
 
 # Quest: Catwalks
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM3g.name=§c§l棧橋
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM3g.desc=棧橋Mod新增了多種裝飾性方塊來裝飾你的工廠。%n%n腳手架和施工腳手架對於你可以飛行之前的空中建造很有用。它們像梯子一樣可以攀爬，並在輕擊時立刻破壞掉落。即使在攀爬時鬆開移動鍵，也不會從腳手架上摔落。如果使用固體方塊右擊施工腳手架，腳手架將會被替換為該固體方塊。%n%n棧橋可以相互連接形成一條寬闊的通道。可以透過警示膠帶和霓虹燈裝飾棧橋，後者可以提供昏暗的照明。%n%n籠式扶梯可以讓你上下移動而不會摔落，並且比原版梯子快得多。%n%n支柱只是一個裝飾性方塊，它們可以在任意方向互相連接，並且具有梯子的功能。%n%n堅實鐵軌可以讓礦車在沒有方塊支撐的情況下透過。使用焊槍右鍵堅實鐵軌可以永久為其充能，而不需要紅石火把。如果你還沒有足夠的娛樂項目，用它們建造一個過山車吧！%n%n焊槍可以讓你透過右鍵單擊移除棧橋的欄桿或地板。用焊槍可以在棧橋欄桿上開啟一個允許你進出的通道，但不要違反“安全生產管理條例”。GT或Forge相容的扳手也有相同的功能，所以你沒有必要製作焊槍。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM3g.desc=棧橋Mod新增了多種裝飾性方塊來裝飾你的工廠。%n%n腳手架和施工腳手架對於你可以飛行之前的空中建造很有用。它們像梯子一樣可以攀爬，並在輕擊時立刻破壞掉落。即使在攀爬時鬆開移動鍵，也不會從腳手架上摔落。如果使用固體方塊右擊施工腳手架，腳手架將會被替換為該固體方塊。%n%n棧橋可以相互連接形成一條寬闊的通道。可以透過警示膠帶和霓虹燈裝飾棧橋，後者可以提供昏暗的照明。%n%n籠式扶梯可以讓你上下移動而不會摔落，並且比原版梯子快得多。%n%n支柱只是一個裝飾性方塊，它們可以在任意方向互相連接，並且具有梯子的功能。%n%n堅實鐵軌可以讓礦車在沒有方塊支撐的情況下通過。使用焊槍右鍵堅實鐵軌可以永久為其充能，而不需要紅石火把。如果你還沒有足夠的娛樂項目，用它們建造一個過山車吧！%n%n焊槍可以讓你透過右鍵單擊移除棧橋的欄桿或地板。用焊槍可以在棧橋欄桿上開啟一個允許你進出的通道，但不要違反“安全生產管理條例”。GT或Forge相容的扳手也有相同的功能，所以你沒有必要製作焊槍。
 
 # Quest: Excavation Upgrade
 betterquesting.quest.Avz75EgSTdG48xI3HPGUMA.name=§8§l挖掘升級元件
@@ -6769,7 +6769,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACQQ.desc=堅固部件幾乎是所有林�
 
 # Quest: The Carpenter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACQg.name=木工機
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACQg.desc=木工機類似一個自動化的工作台，它有一個物品輸入槽、配方儲存槽和產物輸出槽。一些配方需要一些額外的液體，比如說水、牛奶、蜂蜜或者熔融紅石。使用木工機你可以製作農場方塊、編織更好的揹包和製作蜜蜂或者樹木或者蝴蝶分析儀等。 %n%n木工機在工作的時候需要能量，你可以直接把GT的線纜或者電池箱連接到機器上，或者製造一些林業mod、鐵路mod、建築mod裡面的RF引擎。%n%n[note]PS： 是的，想要實現這玩意的自動化是很痛苦的，建議一個配方做一個。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACQg.desc=木工機類似一個自動化的工作台，它有一個物品輸入槽、配方儲存槽和產物輸出槽。一些配方需要一些額外的液體，比如說水、牛奶、蜂蜜或者熔融紅石。使用木工機你可以製作農場方塊、編織更好的背包和製作蜜蜂或者樹木或者蝴蝶分析儀等。 %n%n木工機在工作的時候需要能量，你可以直接把GT的線纜或者電池箱連接到機器上，或者製造一些林業mod、鐵路mod、建築mod裡面的RF引擎。%n%n[note]PS： 是的，想要實現這玩意的自動化是很痛苦的，建議一個配方做一個。[/note]
 
 # Quest: Thermionic Fabricator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACRA.name=熱電子加工臺
@@ -7298,7 +7298,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKzQ.desc=TFFT非常有用，只要你不
 
 # Quest: Expert MB-Construction
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL1g.name=§6§l專業多方塊搭建
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL1g.desc=在潛行時用全息投影機右擊多方塊控制器，會呼叫名為§o“生存模式自動搭建”§r的動作。如果多方塊結構佔據的區域內沒有障礙物，自動搭建就會試圖使用你物品欄中的物品搭建結構。並且，正如全息投影顯示一樣，對於支援多種等級機械方塊或者可變體積的多方塊結構，你手中拿著的全息投影機數量決定了放置的方塊等級。它會為你放置正確數量的倉室（譯者注：如無特殊要求，就是每種1個），不過一般會將倉室口朝向你自己，而不是垂直於所在面的方向。如果物品欄中沒有可用的倉室，就只會放置所需的機械方塊，除非是在某些必須放置倉室的點（如工業高爐的頂部中心點，必須放置消聲倉）%n%n生存模式自動搭建也可以從其它形式的“物品欄”，或是某些自帶/能連接儲存空間的物品中，拿取需要的方塊。 目前支援：%n- 冒險揹包（穿在身上或是放在物品欄裡都行）%n- AE2便攜元件%n- 透過任何具有存取物品功能的AE2無線終端連接ME網路。%n- 林業mod揹包%n- 終界箱的庫存（如果身上帶著Backpack-mod的終界揹包） （譯者注：終界揹包沒有合成表。不是終界袋子！） 注意：目前還不支援Backpack-mod的普通揹包。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL1g.desc=在潛行時用全息投影機右擊多方塊控制器，會呼叫名為§o“生存模式自動搭建”§r的動作。如果多方塊結構佔據的區域內沒有障礙物，自動搭建就會試圖使用你物品欄中的物品搭建結構。並且，正如全息投影顯示一樣，對於支援多種等級機械方塊或者可變體積的多方塊結構，你手中拿著的全息投影機數量決定了放置的方塊等級。它會為你放置正確數量的倉室（譯者注：如無特殊要求，就是每種1個），不過一般會將倉室口朝向你自己，而不是垂直於所在面的方向。如果物品欄中沒有可用的倉室，就只會放置所需的機械方塊，除非是在某些必須放置倉室的點（如工業高爐的頂部中心點，必須放置消聲倉）%n%n生存模式自動搭建也可以從其它形式的“物品欄”，或是某些自帶/能連接儲存空間的物品中，拿取需要的方塊。 目前支援：%n- 冒險背包（穿在身上或是放在物品欄裡都行）%n- AE2便攜元件%n- 透過任何具有存取物品功能的AE2無線終端連接ME網路。%n- 林業mod背包%n- 終界箱的庫存（如果身上帶著Backpack-mod的終界背包） （譯者注：終界背包沒有合成表。不是終界袋子！） 注意：目前還不支援Backpack-mod的普通背包。
 
 # Quest: You Are Not Prepared!!!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL1w.name=§6§l你們這是自尋死路！！
@@ -7912,7 +7912,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTQ.desc=MV燃氣輪機是苯的完美�
 
 # Quest: Diesel Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTg.name=§6§l柴油的力量
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTg.desc=MV內燃發電機燃燒輕燃油的速度比起LV版本更快，不過你可以將柴油自動化，並將其用作替代燃料，因為柴油更加強大。柴油可以說是現階段可以實現自動化並產出大量能量的最簡單且最高效的方式，而且如果你不斷對其進行升級，它還可以持續供給你更多階段的能源需求。%n%n另外，柴油可用作直升機揹包的燃料，直升機揹包是很棒的一種噴氣揹包類裝備，它可以讓你在基地內外自由移動。所以如果你有些柴油的話，強烈建議你做個直升機揹包。%n%n[note]此任務還可以解鎖“擺脫死亡，遊歷四方”章節中的任務。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTg.desc=MV內燃發電機燃燒輕燃油的速度比起LV版本更快，不過你可以將柴油自動化，並將其用作替代燃料，因為柴油更加強大。柴油可以說是現階段可以實現自動化並產出大量能量的最簡單且最高效的方式，而且如果你不斷對其進行升級，它還可以持續供給你更多階段的能源需求。%n%n另外，柴油可用作直升機背包的燃料，直升機背包是很棒的一種噴氣背包類裝備，它可以讓你在基地內外自由移動。所以如果你有些柴油的話，強烈建議你做個直升機背包。%n%n[note]此任務還可以解鎖“擺脫死亡，遊歷四方”章節中的任務。[/note]
 
 # Quest: Fluid Regulator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHZQ.name=§6§l流體校準器
@@ -8453,7 +8453,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJA.desc=接近8組LESU機械方塊，�
 
 # Quest: L.E.S.U. Upgrade - IV Tier
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJQ.name=LESU升級-IV等級
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJQ.desc=24組LESU機械方塊。你的物品欄確實能裝下它們，但把它們合成出來就是另一個問題了。%n%n[note]如果你不想事先清空揹包的話，做出足夠的數量後勾選核取方塊即可。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJQ.desc=24組LESU機械方塊。你的物品欄確實能裝下它們，但把它們合成出來就是另一個問題了。%n%n[note]如果你不想事先清空背包的話，做出足夠的數量後勾選核取方塊即可。[/note]
 
 # Quest: L.E.S.U. Upgrade - LuV Tier
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJg.name=LESU升級-LuV等級
@@ -9385,7 +9385,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFnA.desc=月球車需要燃料才能工�
 
 # Quest: Bigger Oxygen Tanks
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFnQ.name=更大的氧氣罐
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFnQ.desc=中型氧氣罐是一種儲氧罐，可容納多達2000個單位的氧氣。 它可以在沒有氧氣源的區域提供行動式氧氣源。%n%n用途：%n一次可以佩戴兩個氧氣罐。要佩戴任何類型的氧氣罐，請開啟揹包並單擊選單頂部的GalactiCraft標籤。 在這裡，你將看到各種類型裝置的可用位置。 只需將你的氧氣罐放在其中一個帶有氧氣罐灰色圖片的插槽中。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFnQ.desc=中型氧氣罐是一種儲氧罐，可容納多達2000個單位的氧氣。 它可以在沒有氧氣源的區域提供行動式氧氣源。%n%n用途：%n一次可以佩戴兩個氧氣罐。要佩戴任何類型的氧氣罐，請開啟背包並單擊選單頂部的GalactiCraft標籤。 在這裡，你將看到各種類型裝置的可用位置。 只需將你的氧氣罐放在其中一個帶有氧氣罐灰色圖片的插槽中。
 
 # Quest: Permanent Oxygen Systems
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFnw.name=永久氧氣系統
@@ -9477,7 +9477,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFuw.desc=氧氣供給器是一種用氧�
 
 # Quest: Large Oxygen Tanks
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFvA.name=重型氧氣罐
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFvA.desc=重型氧氣罐是一個儲氧罐，最多可容納4000單位空氣。 它的作用是在沒有氧氣源的區域提供行動式氧氣源。%n%n用途：%n一次可以佩戴兩個氧氣罐。 要佩戴任何類型的氧氣罐，請開啟揹包並單擊選單頂部的Galacticraft標籤。 在這裡，你將看到各種類型裝置的可用位置。 只需將你的氧氣罐放在其中一個帶有氧氣罐灰色圖片的插槽中。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFvA.desc=重型氧氣罐是一個儲氧罐，最多可容納4000單位空氣。 它的作用是在沒有氧氣源的區域提供行動式氧氣源。%n%n用途：%n一次可以佩戴兩個氧氣罐。 要佩戴任何類型的氧氣罐，請開啟背包並單擊選單頂部的Galacticraft標籤。 在這裡，你將看到各種類型裝置的可用位置。 只需將你的氧氣罐放在其中一個帶有氧氣罐灰色圖片的插槽中。
 
 # Quest: Bacterial Sludge
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFvQ.name=菌泥
@@ -9489,7 +9489,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFvg.desc=岩穴藤蔓是一種有毒植�
 
 # Quest: Slimeling
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFvw.name=黏滑怪
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFvw.desc=黏滑怪是一種實用怪物，它會在火星表面發現的黏滑怪蛋中生成。 它分享了原版狼和騾子的一些特徵：它可以被馴服並攻擊威脅其主人的怪物，並且可以配備一個特殊的箱子來運輸物品。%n%n作為一個友方怪物，黏滑怪將積極幫助並跟隨玩家--並且將試圖保護他們。 它們也可能具有中立行為，也就是說，如果被非所有者挑釁或傷害，它們就可以進行攻擊。%n%n提示：你可以使用以下方式餵養黏滑怪：%n%n船%n熟魚%n火藥%n金錠%n紅石中繼器%n木門%n%n黏滑怪的所有者可以編輯黏滑怪的揹包，運輸物品。%n%n獲取任意黏滑怪蛋即可完成此任務-注意，你可能需要一柄重鎬。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFvw.desc=黏滑怪是一種實用怪物，它會在火星表面發現的黏滑怪蛋中生成。 它分享了原版狼和騾子的一些特徵：它可以被馴服並攻擊威脅其主人的怪物，並且可以配備一個特殊的箱子來運輸物品。%n%n作為一個友方怪物，黏滑怪將積極幫助並跟隨玩家--並且將試圖保護他們。 它們也可能具有中立行為，也就是說，如果被非所有者挑釁或傷害，它們就可以進行攻擊。%n%n提示：你可以使用以下方式餵養黏滑怪：%n%n船%n熟魚%n火藥%n金錠%n紅石中繼器%n木門%n%n黏滑怪的所有者可以編輯黏滑怪的背包，運輸物品。%n%n獲取任意黏滑怪蛋即可完成此任務-注意，你可能需要一柄重鎬。
 
 # Quest: Grapple
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFwA.name=攀緣鉤爪
@@ -9537,7 +9537,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGww.desc=現在行星和衛星之間的�
 
 # Quest: EVA Equipment
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGxA.name=EVA裝備
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGxA.desc=能飛的時候誰想在表面上跋涉？ 用噴氣揹包升級你的胸甲並在金星周圍飛行。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGxA.desc=能飛的時候誰想在表面上跋涉？ 用噴氣背包升級你的胸甲並在金星周圍飛行。
 
 # Quest: Journey to the Bottom of a Molten Ocean
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGxQ.name=到熔融之海底部的旅程
@@ -9677,11 +9677,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKlg.desc=每枚火箭都需要一臺控�
 
 # Quest: Super Large Oxygen Tanks
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKow.name=超大型氧氣罐
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKow.desc=超大型氧氣罐是一個儲氧罐，最多可容納8000單位空氣。 它的作用是在沒有氧氣源的區域提供行動式氧氣源。%n%n用途：%n一次可以佩戴兩個氧氣罐。 要佩戴任何類型的氧氣罐，請開啟揹包並單擊選單頂部的Galacticraft標籤。 在這裡，你將看到各種類型裝置的可用位置。 只需將你的氧氣罐放在其中一個帶有氧氣罐灰色圖片的插槽中。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKow.desc=超大型氧氣罐是一個儲氧罐，最多可容納8000單位空氣。 它的作用是在沒有氧氣源的區域提供行動式氧氣源。%n%n用途：%n一次可以佩戴兩個氧氣罐。 要佩戴任何類型的氧氣罐，請開啟背包並單擊選單頂部的Galacticraft標籤。 在這裡，你將看到各種類型裝置的可用位置。 只需將你的氧氣罐放在其中一個帶有氧氣罐灰色圖片的插槽中。
 
 # Quest: Ultra Large Oxygen Tanks
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpA.name=極大型氧氣罐
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpA.desc=極大型氧氣罐是一個儲氧罐，最多可容納16000單位空氣。 它的作用是在沒有氧氣源的區域提供行動式氧氣源。%n%n用途：%n一次可以佩戴兩個氧氣罐。 要佩戴任何類型的氧氣罐，請開啟揹包並單擊選單頂部的Galacticraft標籤。 在這裡，你將看到各種類型裝置的可用位置。 只需將你的氧氣罐放在其中一個帶有氧氣罐灰色圖片的插槽中。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpA.desc=極大型氧氣罐是一個儲氧罐，最多可容納16000單位空氣。 它的作用是在沒有氧氣源的區域提供行動式氧氣源。%n%n用途：%n一次可以佩戴兩個氧氣罐。 要佩戴任何類型的氧氣罐，請開啟背包並單擊選單頂部的Galacticraft標籤。 在這裡，你將看到各種類型裝置的可用位置。 只需將你的氧氣罐放在其中一個帶有氧氣罐灰色圖片的插槽中。
 
 # Quest: NASA Workbench
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKuA.name=NASA工作台
@@ -9766,7 +9766,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAbg.desc=一個基礎的礦車不能容�
 
 # Quest: A Simple Cart
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAbw.name=簡單的礦車
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAbw.desc=為了組裝或定製你的礦車，你需要一個車殼來附加所需的升級。木製的可以用於非常簡單的應用，但要種植小麥或樹木，你至少需要一個鐵的。%n%n§c§l警告： §r§c不受保護的礦車可能會被雷電擊中而脫軌。用玻璃（或任何固體方塊）遮蓋該區域，以防礦車消失。%n%n另外，請確保將礦車放在一個區塊中，或使用覆蓋整個礦車工作區域的區塊載入器。載入/卸載區塊可能會導致礦車消失或重複。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAbw.desc=為了組裝或訂製你的礦車，你需要一個車殼來附加所需的升級。木製的可以用於非常簡單的應用，但要種植小麥或樹木，你至少需要一個鐵的。%n%n§c§l警告： §r§c不受保護的礦車可能會被雷電擊中而脫軌。用玻璃（或任何固體方塊）遮蓋該區域，以防礦車消失。%n%n另外，請確保將礦車放在一個區塊中，或使用覆蓋整個礦車工作區域的區塊載入器。載入/卸載區塊可能會導致礦車消失或重複。
 
 # Quest: Cart Modules: Wood Cutter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAcA.name=礦車模組：伐木
@@ -10071,7 +10071,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH4Q.desc=方塊更新檢測器使你的�
 
 # Quest: The Basics of SFM
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH4w.name=SFM基礎
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH4w.desc=變數-宣告vs標準%n宣告會建立一個包含可用方塊的變數。這使工作流更新很方便。比如，你可以有個包含兩個箱子的變數。你在一個漂亮的for-each迴圈中用到了它，之後你又新增了一個箱子。只需更新變數，for-each迴圈就可以用上這個箱子了。%n%n標準變數可以插入到工作流的中間（它有輸入/輸出），因此可以在執行中進行修改。%n%n請注意，for-each迴圈需要一個空變數。這在迴圈中列為“元素”。%n%n全域vs本地%n全域將保留在工作流中對一個變數做的更改，反之，本地保留在工作流中對這一部分所做的所有更改。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH4w.desc=變數-宣告vs標準%n宣告會建立一個包含可用方塊的變數。這使工作流更新很方便。比如，你可以有個包含兩個箱子的變數。你在一個漂亮的for-each迴圈中用到了它，之後你又新增了一個箱子。只需更新變數，for-each迴圈就可以用上這個箱子了。%n%n標準變數可以插入到工作流的中間（它有輸入/輸出），因此可以在執行中進行修改。%n%n請注意，for-each迴圈需要一個空變數。這在循環中列為“元素”。%n%n全域vs本地%n全域將保留在工作流中對一個變數做的更改，反之，本地保留在工作流中對這一部分所做的所有更改。
 
 # Quest: Machine Inventory Manager
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHxQ.name=工廠管理器
@@ -10601,7 +10601,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9A.desc=有一些AE物品不是特別�
 
 # Quest: Magical Minions
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9Q.name=魔法僕從
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9Q.desc=當傀儡在無線範圍內時，你就能透過無線傀儡揹包將此傀儡與ME網路連線。 查閱魔導手冊獲取詳細資訊。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9Q.desc=當傀儡在無線範圍內時，你就能透過無線傀儡背包將此傀儡與ME網路連線。 查閱魔導手冊獲取詳細資訊。
 
 # Quest: AE Tier 3 Item Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnw.name=3階AE儲存
@@ -11102,7 +11102,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAD4Q.desc=處理絲滑蜂窩可以得到�
 
 # Quest: Woven Silk
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD4w.name=絲綢
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD4w.desc=離心絲滑蜂膠，有60％的機率得到絲縷。用林業木工機或者格雷的組裝機將9個絲縷製成絲綢。%n%n這種編織物可以用來製作養蜂員套裝或者將你的林業揹包升級到45格。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD4w.desc=離心絲滑蜂膠，有60％的機率得到絲縷。用林業木工機或者格雷的組裝機將9個絲縷製成絲綢。%n%n這種編織物可以用來製作養蜂員套裝或者將你的林業背包升級到45格。
 
 # Quest: Apiarist's Cloth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5A.name=養蜂員套裝
@@ -11153,8 +11153,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7A.name=以湮滅培育蜜蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7A.desc=如果養蜂是一場賭博，那麼你想獲勝需要控制的最大因素就是：%n%n1. 生育能力：每回合你能擲多少次骰子。%n2. 突變率：你需要多好的一擲才能成功。%n3. 壽命：你能玩這個遊戲的頻率。%n%n湮滅框架能顯著幫助三號因素，透過將蜜蜂的壽命減少到你能夠在27.5秒的一“蜜蜂刻”內玩完繁殖骰子游戲的程度。擁有“早夭”壽命性狀的蜜蜂一輪生命是10蜜蜂刻（275秒），因此你至少可以將週期縮短整整一個數量級！%n%n你可以在要塞的圖書館中找到湮滅框架。這是你在遊戲早期進行非常激進的蜜蜂育種時獲得它的方法。之後，你可以用龍蛋製作它們。這些框架非常珍貴，你當然不會希望它們的耐用度耗盡。一種典型的修復方法是使用奧法修復臺。%n%n§o等等，為了可靠地找到要塞，我需要一些終界之眼，而那可是HV等級的化學反應釜配方！§r如果你恰巧有一臺大型化學反應釜，記住它可以無損超頻，所以你可以用一堆MV能源倉來超頻它。%n%n§n湮滅蜜蜂流派%n§r%n湮滅蜜蜂流派足以快速培育出大多數蜜蜂。你可以用它來完成整個蜜蜂繁殖任務線，不過隨後你可以透過蜂箱組和基因編輯來最佳化。這個流派需要：%n%n1. 一個蜂箱%n2. 一個湮滅框架%n3. 一種修復框架的方法（通常是奧法修復臺）%n4. 一臺蜜蜂分析儀和大量蜂蜜%n%n這是一個需要親自動手的過程。你不能自動將公主蜂和雄蜂送回去，因為你需要監視湮滅框架的耐久度。每個週期後，你都要檢查所有的後代蜜蜂，並透過蜜蜂分析儀親手挑選出接下來要嘗試的蜜蜂。%n%n你可以使用世界加速器來加速蜂箱。[warn]務必保證世界加速器及其配套裝置不會淋雨！[/warn]你可以使用玻璃或可破壞的通透玻璃，來在保護世界加速器的同時保證蜂箱露天。如果你需要使用電池，可以使用狀態單元為世界加速器輸出一個紅石脈衝，使其執行時間剛剛好等於一個加速後的週期。
 
 # Quest: Upgrade Your Forestry Backpack
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFVw.name=升級你的林業揹包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFVw.desc=使用編織絲綢，可以將你的林業揹包升級。 每個包有45個插槽。%n%n你需要準備一個木工機、你的舊揹包和一點種子油。%n%n如果沒識別到配方，請將空揹包放入合成欄中以重置它的NBT資料。 當然在這麼幹之前記得把裡頭的東西先拿出來。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFVw.name=升級你的林業背包
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFVw.desc=使用編織絲綢，可以將你的林業背包升級。 每個包有45個插槽。%n%n你需要準備一個木工機、你的舊背包和一點種子油。%n%n如果沒識別到配方，請將空背包放入合成欄中以重置它的NBT資料。 當然在這麼幹之前記得把裡頭的東西先拿出來。
 
 # Quest: Master Registry
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI7g.name=全圖鑑
@@ -11253,7 +11253,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAK0A.name=蜂漿，早餐，很好，Weir
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK0A.desc=你還要這個做什麼？
 
 # Quest: A Backpack for Bees
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKuQ.name=養蜂員揹包
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKuQ.name=養蜂員背包
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKuQ.desc=顧名思義，它非常有用。
 
 # Quest: A Chest for...Butterflies? Really?
@@ -11261,7 +11261,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKug.name=裝蝴蝶的箱子？ 真的嗎
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKug.desc=將你那毫無用處的蝴蝶存放在此。
 
 # Quest: A Bag for Butterflies, yawn
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKuw.name=鱗翅目昆蟲學家的揹包，§o哈欠§r
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKuw.name=鱗翅目昆蟲學家的背包，§o哈欠§r
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKuw.desc=我不確定這些在你的基地裡到處亂飛的蝴蝶有什麼用，不過這個包你想做就做吧。
 
 # Quest: Only the Best: Tree Breeding
@@ -12124,7 +12124,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOA.desc=這是一種火系生物群系�
 
 # Quest: Ghost Amulet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOQ.name=幽魂護符
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOQ.desc=幽魂護符（不純）這種物品的唯一獲取方式就是將一個綠寶石，一根線和一個終界粉末丟進終界黏漿中。%n%n擁有不純的幽魂護符後，你還需要進行神秘注魔，可能比較貴。或者將其製成真正的幽魂護符（或許終界概要中記載著更傳統的注魔方式）。%n%n只要將它放在揹包裡，它就可以保護玩家免受森林幽靈的傷害，從而提供一種獲取外質的方法。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOQ.desc=幽魂護符（不純）這種物品的唯一獲取方式就是將一個綠寶石，一根線和一個終界粉末丟進終界黏漿中。%n%n擁有不純的幽魂護符後，你還需要進行神秘注魔，可能比較貴。或者將其製成真正的幽魂護符（或許終界概要中記載著更傳統的注魔方式）。%n%n只要將它放在背包裡，它就可以保護玩家免受森林幽靈的傷害，從而提供一種獲取外質的方法。
 
 # Quest: Blank Gem
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOg.name=空白寶石
@@ -12585,7 +12585,7 @@ betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.desc=神秘樹苗們在早期相當�
 
 # Quest: Keeping Out the Riff-Raff
 betterquesting.quest._N4B3gVMTZOoUdf9--7aPQ.name=將烏合之眾拒之門外
-betterquesting.quest._N4B3gVMTZOoUdf9--7aPQ.desc=為了確保沒有不速之客入侵，你不得不把一切都造得像堡壘一樣，你開始厭倦了。沒錯，在這個世界上生活的本質就是這樣，每個黑暗角落都會徘徊著無盡的、不安分的亡靈。但難道要求有比門更方便的入口是一件很過分的事嗎？%n%n現在不再是這樣了。在沒有任何東西放在其上時，守衛者鋪路石將會在其上方投射出一個兩格高的隱形力場，阻止非玩家生物透過，至少阻止那些烏合之眾透過。它還有一個額外的好處，蜘蛛無法攀爬這個力場，因此也不需要懸挑結構來防止它們進入。%n%n話雖如此，由於力場無法區分你發射的箭和別人§o向你§r發射的箭，普通物體仍然可以穿過力場。此外，力場在阻擋視線方面的效果與§o隱形§r這個詞的效果完全一樣。%n%n當然，你並不需要擔心這一點。能夠在敵人無法接近你的情況下用十字弓射擊東西，對§o你§r完全是有利的。
+betterquesting.quest._N4B3gVMTZOoUdf9--7aPQ.desc=為了確保沒有不速之客入侵，你不得不把一切都造得像堡壘一樣，你開始厭倦了。沒錯，在這個世界上生活的本質就是這樣，每個黑暗角落都會徘徊著無盡的、不安分的亡靈。但難道要求有比門更方便的入口是一件很過分的事嗎？%n%n現在不再是這樣了。在沒有任何東西放在其上時，守衛者鋪路石將會在其上方投射出一個兩格高的隱形力場，阻止非玩家生物通過，至少阻止那些烏合之眾通過。它還有一個額外的好處，蜘蛛無法攀爬這個力場，因此也不需要懸挑結構來防止它們進入。%n%n話雖如此，由於力場無法區分你發射的箭和別人§o向你§r發射的箭，普通物體仍然可以穿過力場。此外，力場在阻擋視線方面的效果與§o隱形§r這個詞的效果完全一樣。%n%n當然，你並不需要擔心這一點。能夠在敵人無法接近你的情況下用十字弓射擊東西，對§o你§r完全是有利的。
 
 # Quest: Pushing Back the Taint
 betterquesting.quest.aWvML-AaSIyjyNj5ElS4VQ.name=趕走腐化
@@ -12593,7 +12593,7 @@ betterquesting.quest.aWvML-AaSIyjyNj5ElS4VQ.desc=那麼，如何才能真正摧�
 
 # Quest: Adding More Functions
 betterquesting.quest.ad_fPxg-ThqyyuppTrG1gQ.name=新增更多功能
-betterquesting.quest.ad_fPxg-ThqyyuppTrG1gQ.desc=其中一種改進就是鈍化紅晶。%n%n鈍化紅晶允許你用法杖右擊設定一個閾值，這能控制多強的紅石訊號才能透過。這對檢測儲罐儲量或者電力快取多少很有幫助。%n%n[note]紅石專家需要注意一點： 鈍化紅晶會檢查所在方塊的訊號強度，而不是像比較器那樣檢查前一個方塊的訊號強度。[/note]
+betterquesting.quest.ad_fPxg-ThqyyuppTrG1gQ.desc=其中一種改進就是鈍化紅晶。%n%n鈍化紅晶允許你用法杖右擊設定一個閾值，這能控制多強的紅石訊號才能通過。這對檢測儲罐儲量或者電力快取多少很有幫助。%n%n[note]紅石專家需要注意一點： 鈍化紅晶會檢查所在方塊的訊號強度，而不是像比較器那樣檢查前一個方塊的訊號強度。[/note]
 
 # Quest: Understanding Wand Progression
 betterquesting.quest.bfrxXr1iSpGQS8iV95nJeA.name=理解法杖進階
@@ -13168,7 +13168,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.desc=法杖核心：守護，可以�
 
 # Quest: Keep it Away from Bags of Holding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.name=遠離次元袋
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.desc=法杖核心：行動式洞穴，可在目標方塊上建立一個臨時的3x3x32通道。有些方塊無法透過，比如基岩或者被法杖核心：守護所保護的方塊。%n%n[note]這個法杖核心可以在核心鑲飾臺中附加以下升級：[/note]%n§5樸素§r：每級降低10%%vis消耗%n§5增廣§r：每級將通道延長8個方塊%n§5固本§r：每級將通道持續時間延長3s%n%n譯者注：次元袋（Bag of Holding）出自遊戲《龍與地下城》，在其設定中，如果將另一個異次元空間物品（如另一個次元袋或類似物品）放入其中，會導致兩個物品同時被摧毀，並開啟一個通往星界位面的門。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.desc=法杖核心：行動式洞穴，可在目標方塊上建立一個臨時的3x3x32通道。有些方塊無法通過，比如基岩或者被法杖核心：守護所保護的方塊。%n%n[note]這個法杖核心可以在核心鑲飾臺中附加以下升級：[/note]%n§5樸素§r：每級降低10%%vis消耗%n§5增廣§r：每級將通道延長8個方塊%n§5固本§r：每級將通道持續時間延長3s%n%n譯者注：次元袋（Bag of Holding）出自遊戲《龍與地下城》，在其設定中，如果將另一個異次元空間物品（如另一個次元袋或類似物品）放入其中，會導致兩個物品同時被摧毀，並開啟一個通往星界位面的門。
 
 # Quest: Plague Inc.
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.name=瘟疫公司
@@ -13199,7 +13199,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbA.name=彈射物保護 V
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbA.desc=持續按住右鍵使用法杖核心：扭曲時可以保護施法者免受那些“普通”彈射物，比如箭矢、雪球以及藥水。%n%n[note]這個法杖核心可以在核心鑲飾臺中附加以下升級：[/note]%n§5樸素§r：每級降低10％vis消耗%n§5增廣§r（偶數等級）：每級使彈射物偏轉範圍各方向擴展1格
 
 # Quest: Ender Backpack
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbQ.name=終界揹包
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbQ.name=終界背包
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbQ.desc=法杖核心：終界裂痕在右鍵使用時可以開啟原版終界箱子。Shift右擊終界箱子將核心設定為它的顏色，或shift右擊黑曜石塊設定為原版的終界箱。%n%n[note]這個法杖核心可以在核心鑲飾臺中附加以下升級：[/note]%n§5樸素§r：每級降低10%%vis消耗
 
 # Quest: It Can't Bend Spoons
@@ -13594,7 +13594,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKA.desc=將夜魘之織夢者放在靠�
 
 # Quest: Wake Me Up Later
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKQ.name=晚點叫醒我
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKQ.desc=在美夢世界你可以找到一些纖細棉花，這是進一步發展所需要的。美夢中也沒有怪物會來打擾你。%n%n纖細棉花可以被收集並重新種植，但只有在精神世界中，且在水心池旁邊的泥土或草地上才會蔓延繁殖。%n%n夜魘之織夢者附近放置纖細棉花將進一步減少噩夢的機率（每株減少10%%，最多2株）。%n%n當從精神世界返回時，纖細棉花將保留在玩家揹包中。 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKQ.desc=在美夢世界你可以找到一些纖細棉花，這是進一步發展所需要的。美夢中也沒有怪物會來打擾你。%n%n纖細棉花可以被收集並重新種植，但只有在精神世界中，且在水心池旁邊的泥土或草地上才會蔓延繁殖。%n%n夜魘之織夢者附近放置纖細棉花將進一步減少噩夢的機率（每株減少10%%，最多2株）。%n%n當從精神世界返回時，纖細棉花將保留在玩家背包中。 
 
 # Quest: Fanciful Thread
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKg.name=夢中幻想線團
@@ -13602,7 +13602,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKg.desc=使用轉輪從纖細棉花中�
 
 # Quest: Better Nightmare Protection
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKw.name=更好的夢魘防護
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKw.desc=奇思妙想咒符是保護自己免受噩夢給你帶來的一些debuff的唯一方法。 它需要在玩家的揹包中才能運作。%n%n奇思妙想咒符是用木棍和幻想線團製作的。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKw.desc=奇思妙想咒符是保護自己免受噩夢給你帶來的一些debuff的唯一方法。 它需要在玩家的背包中才能運作。%n%n奇思妙想咒符是用木棍和幻想線團製作的。
 
 # Quest: Digging Faster!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGLA.name=挖得更快！
@@ -14042,8 +14042,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFLQ.name=獻祭刀
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFLQ.desc=是時候得到更多的血液了。 怪物是更多血液的良好來源。 在你的二階祭壇上將你的犧牲匕首變成一把獻祭刀。
 
 # Quest: Blood Letters Pack
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkw.name=血液揹包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkw.desc=血液揹包會每次扣除半顆心並轉化為100LP儲存，直到半血為止（額外生命上限也計算在內），揹包的儲存上限為10,000LP。 當血之祭壇沒有正在合成的物品時，你可以手持揹包右鍵祭壇，將其儲存的LP注入祭壇中。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkw.name=血液背包
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkw.desc=血液背包會每次扣除半顆心並轉化為100LP儲存，直到半血為止（額外生命上限也計算在內），背包的儲存上限為10,000LP。 當血之祭壇沒有正在合成的物品時，你可以手持背包右鍵祭壇，將其儲存的LP注入祭壇中。
 
 # Quest: Glass Sacrificial Dagger
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlA.name=玻璃犧牲匕首
@@ -14591,11 +14591,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACYQ.desc=使用合金爐/攪拌機混合
 
 # Quest: Advanced Nano Chestplate
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACjg.name=進階奈米重力胸甲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACjg.desc=將進階電力噴氣揹包及奈米護甲組合，會得到進階奈米重力胸甲。就可以擁有胸甲的防護能力，並可使用噴氣揹包自由的移動。%n%n[note]用起來跟進階電力噴氣揹包一樣。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACjg.desc=將進階電力噴氣背包及奈米護甲組合，會得到進階奈米重力胸甲。就可以擁有胸甲的防護能力，並可使用噴氣背包自由的移動。%n%n[note]用起來跟進階電力噴氣背包一樣。[/note]
 
 # Quest: Gravi Suit
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACjw.name=重力胸甲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACjw.desc=重力胸甲是整合了高能噴氣揹包的終極量子胸甲。它有不少值得注意的功能：%n%n- 30M EU容量%n- 太空衣功能%n- 防化服功能%n- 重力引擎（創造模式飛行）%n- 懸停模式%n- 量子護盾（無敵，需要全套量子護甲）%n%n[note]按鍵綁定：%nHUD：Gravi HUD Key%n重力引擎：Gravi Fly Key%n懸停模式：空格+IC2 Mode Switch Key%n量子護盾：潛行+IC2 Mode Switch Key[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACjw.desc=重力胸甲是整合了高能噴氣背包的終極量子胸甲。它有不少值得注意的功能：%n%n- 30M EU容量%n- 太空衣功能%n- 防化服功能%n- 重力引擎（創造模式飛行）%n- 懸停模式%n- 量子護盾（無敵，需要全套量子護甲）%n%n[note]按鍵綁定：%nHUD：Gravi HUD Key%n重力引擎：Gravi Fly Key%n懸停模式：空格+IC2 Mode Switch Key%n量子護盾：潛行+IC2 Mode Switch Key[/note]
 
 # Quest: A Green Revolution
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACzg.name=綠色革命
@@ -14619,7 +14619,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADJw.desc=你需要一些量子水晶才�
 
 # Quest: Your First Bow
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADXg.name=§a§l你的第一把弓
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADXg.desc=鑑於原版弓只能在組裝機裡合成，而且怪物也很少掉落，你最好還是做一把匠魂弓。%n%n目前來說，木頭是最好的材料。用木頭來製作弓臂，用線來製作弓弦。最好用骨頭來做箭桿，這樣耐久最高。匠魂箭比原版箭矢更輕，但稍脆一些。建議搭配燧石箭頭，這樣就能用燧石來修了。%n%n弓的修復方式和其他所有匠魂工具一樣。至於箭矢，可以透過在工具臺修補恢復彈藥量，射出後也可以直接從地上撿。不過，如果你想把射在地上的箭撿回來，揹包裡必須已經放有同種的箭矢才行。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADXg.desc=鑑於原版弓只能在組裝機裡合成，而且怪物也很少掉落，你最好還是做一把匠魂弓。%n%n目前來說，木頭是最好的材料。用木頭來製作弓臂，用線來製作弓弦。最好用骨頭來做箭桿，這樣耐久最高。匠魂箭比原版箭矢更輕，但稍脆一些。建議搭配燧石箭頭，這樣就能用燧石來修了。%n%n弓的修復方式和其他所有匠魂工具一樣。至於箭矢，可以透過在工具臺修補恢復彈藥量，射出後也可以直接從地上撿。不過，如果你想把射在地上的箭撿回來，背包裡必須已經放有同種的箭矢才行。
 
 # Quest: Bronze Javelin
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADXw.name=§a§l青銅標槍
@@ -14711,7 +14711,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEgg.desc=鎂鋁合金弩箭比你以前�
 
 # Quest: Wooden Bolts
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhA.name=§c§l木質弩箭
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhA.desc=光有弩還不夠，我們還需要一些彈藥。我們先做一些木質弩箭吧。現在你可以用冶煉爐熔鍊鐵、鋅曜鋼或者鋼，做成箭頭。更高階的弩箭和箭頭製造需要用到流體固化器，你需要將金屬灌入流體固化器，並放入對應的工具手柄。%n%n[warn]升級[/warn]：%n§l地獄（賽特斯）石英§r - 提高傷害%n§l苔蘚球§r - 自我修復（在魔導手冊GTNH欄解鎖）%n%n[note]你可以把這些存放在飾品欄位中，以節省揹包空間！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhA.desc=光有弩還不夠，我們還需要一些彈藥。我們先做一些木質弩箭吧。現在你可以用冶煉爐熔鍊鐵、鋅曜鋼或者鋼，做成箭頭。更高階的弩箭和箭頭製造需要用到流體固化器，你需要將金屬灌入流體固化器，並放入對應的工具手柄。%n%n[warn]升級[/warn]：%n§l地獄（賽特斯）石英§r - 提高傷害%n§l苔蘚球§r - 自我修復（在魔導手冊GTNH欄解鎖）%n%n[note]你可以把這些存放在飾品欄位中，以節省背包空間！[/note]
 
 # Quest: Making Power With Your Plasma
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEsA.name=§d§l利用電漿發電
@@ -14747,7 +14747,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF3w.desc=……對吧？所以，在搭�
 
 # Quest: Not Enough Items - Now with Bookmarks and Recent History!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4Q.name=§a§lNot enough items（NEI）現已支援書籤和歷史記錄！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4Q.desc=比起物品不足（not enough items），倒不如說是太多了（too many items）吧！以下是關於NEI使用的幾條小貼士。%n%n當你開啟物品欄時，可以在底部文字欄中輸入搜尋詞。請確保GUI大小設定妥當，否則會看不到它。雙擊該欄可以高亮顯示揹包或者當前檢視容器中所有匹配搜尋結果的物品。這在尋找特定礦石時非常有用，因為它們長得都一個樣！%n%n更妙的是，對物品按T可以在附近的容器中搜尋它，存有該物品的容器會放出粒子效果。%n%n萬一你忘記進階電路組裝機放在哪裡了，我們還提供了用Y鍵來搜尋世界中（即方塊形式的）機器的功能。%n%n現在，我們還有超酷的書籤功能！預設按鍵是A，在NEI設定介面可以修改。書籤顯示在物品欄的左側，你可以像正常的NEI物品一樣檢視書籤物品的配方或用途。要移動書籤，按住Shift+左鍵拖動即可。你甚至可以用Shift+A標記整個配方，或者使用Ctrl+Shift+A標記附帶數量的配方。%n%n按O可以隱藏NEI，這在截圖時很有用。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4Q.desc=比起物品不足（not enough items），倒不如說是太多了（too many items）吧！以下是關於NEI使用的幾條小貼士。%n%n當你開啟物品欄時，可以在底部文字欄中輸入搜尋詞。請確保GUI大小設定妥當，否則會看不到它。雙擊該欄可以高亮顯示背包或者當前檢視容器中所有匹配搜尋結果的物品。這在尋找特定礦石時非常有用，因為它們長得都一個樣！%n%n更妙的是，對物品按T可以在附近的容器中搜尋它，存有該物品的容器會放出粒子效果。%n%n萬一你忘記進階電路組裝機放在哪裡了，我們還提供了用Y鍵來搜尋世界中（即方塊形式的）機器的功能。%n%n現在，我們還有超酷的書籤功能！預設按鍵是A，在NEI設定介面可以修改。書籤顯示在物品欄的左側，你可以像正常的NEI物品一樣檢視書籤物品的配方或用途。要移動書籤，按住Shift+左鍵拖動即可。你甚至可以用Shift+A標記整個配方，或者使用Ctrl+Shift+A標記附帶數量的配方。%n%n按O可以隱藏NEI，這在截圖時很有用。
 
 # Quest: NEI is More Powerful Than You Imagine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4g.name=§a§lNEI比你想像的更強大
@@ -14811,7 +14811,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHPQ.desc=歡迎閱讀最新一期傻瓜�
 
 # Quest: Circuit Programming
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_w.name=§2§l電路程式設計
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_w.desc=一些機器有超多配方。為了避免衝突，很多配方包含了程式設計電路，以確保機器執行正確的配方。程式設計電路在加工中不會被消耗。%n%n在本整合包中，所有單方塊GT機器的GUI右下角都有一個“虛擬電路板”圖示。用左右鍵或滾輪選擇你需要的電路編號（譯者注：快捷鍵詳見GUI內tooltip）。使用虛擬電路板後，你就不需要放入物品形式的程式設計電路了。這將是所有單方塊機器的主要工作模式。多方塊機器的輸入匯流排——很久之後你會用到它們——也支援虛擬電路板。%n%n少數情況下，你仍需使用物品形式的程式設計電路。將LV電路板放入合成欄，可以將其變為程式設計電路，然後可用以下幾種方式為其程式設計：%n%n1）在NEI中找到相應的（包含螺絲刀的）配方，照著合成。%n%n2）手持程式設計電路，右鍵開啟再程式設計介面。但你揹包裡至少得放一把螺絲刀，否則沒法操作。後期你還可以做一把電動螺絲刀。%n%n3）使用Bartworks的電路程式設計器。要等到MV才能獲取它，但它沒有耐久限制，只消耗電能。%n%n4）使用GT++的電路程式設計器。它不便攜，而且也要等到MV才能獲取，但可以實現自動化。%n%n本任務的目標只用於展示程式設計電路的類型。只要你理解了程式設計電路的運作方式，就可以直接勾選核取方塊完成任務。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_w.desc=一些機器有超多配方。為了避免衝突，很多配方包含了程式設計電路，以確保機器執行正確的配方。程式設計電路在加工中不會被消耗。%n%n在本整合包中，所有單方塊GT機器的GUI右下角都有一個“虛擬電路板”圖示。用左右鍵或滾輪選擇你需要的電路編號（譯者注：快捷鍵詳見GUI內tooltip）。使用虛擬電路板後，你就不需要放入物品形式的程式設計電路了。這將是所有單方塊機器的主要工作模式。多方塊機器的輸入匯流排——很久之後你會用到它們——也支援虛擬電路板。%n%n少數情況下，你仍需使用物品形式的程式設計電路。將LV電路板放入合成欄，可以將其變為程式設計電路，然後可用以下幾種方式為其程式設計：%n%n1）在NEI中找到相應的（包含螺絲刀的）配方，照著合成。%n%n2）手持程式設計電路，右鍵開啟再程式設計介面。但你背包裡至少得放一把螺絲刀，否則沒法操作。後期你還可以做一把電動螺絲刀。%n%n3）使用Bartworks的電路程式設計器。要等到MV才能獲取它，但它沒有耐久限制，只消耗電能。%n%n4）使用GT++的電路程式設計器。它不便攜，而且也要等到MV才能獲取，但可以實現自動化。%n%n本任務的目標只用於展示程式設計電路的類型。只要你理解了程式設計電路的運作方式，就可以直接勾選核取方塊完成任務。
 
 # Quest: Double the Fun
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHaw.name=§8§l二聯燃料棒，雙倍的快樂（double the fun（fuel））
@@ -14883,15 +14883,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJZg.desc=角落裡那一堆數字是什�
 
 # Quest: Controlling Your Drawers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaA.name=§5§l掌控你的抽屜
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaA.desc=現在你有了MV電路板和不鏽鋼，可以製造便捷的抽屜管理器了。此方塊可以與半徑4格內（包括Y軸）、總共最多50個相鄰的抽屜構成一個整體，並對範圍內的有效抽屜執行儲存或取出操作（並透過正確的設定進行檢索）。這將使你更輕鬆地將採礦之旅的收穫轉儲到儲存系統中：只需對準抽屜管理器正面按住右鍵1-2秒，然後所有可與抽屜匹配的物品都將被存入，而你的工具之類的將被保留在原處。記住，最後放置抽屜管理器，這樣所有抽屜都將被註冊。%n%n你可以使用任何類型的物品管道、漏斗將其物品放入管理器（透過它可以放進其餘的抽屜）中。如果用於混合農場或怪物屠宰場的儲存系統，請先標記儲存於抽屜中的物品，並用抽屜鑰匙鎖定，這樣你的抽屜儲存系統就能有序地儲存物品了。要是沒有事先標記的話，抽屜管理器就會從最近的抽屜開始填充。如果你希望將某種物品保留一個以上的抽屜的話，在遠離抽屜管理器的抽屜中放入虛空升級，這樣抽屜管理器就會先填充較近的那個抽屜，再填充較遠的那個並銷毀過量的物品。%n%n如果你想讓抽屜牆轉彎又不想看不到轉角處的抽屜，使用橋接方塊即可。如果想要有第二物品輸入點，使用附屬管理器（每個抽屜系統限一個，只可用於自動化）。請注意，對抽屜管理器使用鑰匙可對所有抽屜生效。%n%n當你擁有ME網路之後，在抽屜管理器上放置儲存匯流排即可將抽屜系統接入你的ME網路（儲存、檢索、取出）。記得此儲存匯流排的優先順序最好大於ME驅動器的優先順序。要是你忘了鎖定這些抽屜，你將會看到它們很快就被ME網路中的物品塞得亂七八糟。%n%n[warn]在抽屜管理器上使用大量的輸入/輸出裝置將會嚴重影響TPS！ 如果你在公共伺服器上，請勿使用抽屜陣列，否則你的抽屜陣列可能會被刪除，而你會被封禁。%n%n另外，官方伺服器上的所有非揹包互動都可能是禁用的。 祝賀你，抽屜陣列，你們把大家的樂趣都毀了。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaA.desc=現在你有了MV電路板和不鏽鋼，可以製造便捷的抽屜管理器了。此方塊可以與半徑4格內（包括Y軸）、總共最多50個相鄰的抽屜構成一個整體，並對範圍內的有效抽屜執行儲存或取出操作（並透過正確的設定進行檢索）。這將使你更輕鬆地將採礦之旅的收穫轉儲到儲存系統中：只需對準抽屜管理器正面按住右鍵1-2秒，然後所有可與抽屜匹配的物品都將被存入，而你的工具之類的將被保留在原處。記住，最後放置抽屜管理器，這樣所有抽屜都將被註冊。%n%n你可以使用任何類型的物品管道、漏斗將其物品放入管理器（透過它可以放進其餘的抽屜）中。如果用於混合農場或怪物屠宰場的儲存系統，請先標記儲存於抽屜中的物品，並用抽屜鑰匙鎖定，這樣你的抽屜儲存系統就能有序地儲存物品了。要是沒有事先標記的話，抽屜管理器就會從最近的抽屜開始填充。如果你希望將某種物品保留一個以上的抽屜的話，在遠離抽屜管理器的抽屜中放入虛空升級，這樣抽屜管理器就會先填充較近的那個抽屜，再填充較遠的那個並銷毀過量的物品。%n%n如果你想讓抽屜牆轉彎又不想看不到轉角處的抽屜，使用橋接方塊即可。如果想要有第二物品輸入點，使用附屬管理器（每個抽屜系統限一個，只可用於自動化）。請注意，對抽屜管理器使用鑰匙可對所有抽屜生效。%n%n當你擁有ME網路之後，在抽屜管理器上放置儲存匯流排即可將抽屜系統接入你的ME網路（儲存、檢索、取出）。記得此儲存匯流排的優先順序最好大於ME驅動器的優先順序。要是你忘了鎖定這些抽屜，你將會看到它們很快就被ME網路中的物品塞得亂七八糟。%n%n[warn]在抽屜管理器上使用大量的輸入/輸出裝置將會嚴重影響TPS！ 如果你在公共伺服器上，請勿使用抽屜陣列，否則你的抽屜陣列可能會被刪除，而你會被封禁。%n%n另外，官方伺服器上的所有非背包互動都可能是禁用的。 祝賀你，抽屜陣列，你們把大家的樂趣都毀了。[/warn]
 
 # Quest: Bringing the Biome to You
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbw.name=我不去就山，讓山來就我
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbw.desc=你也許找不到適合你的農作物或蜜蜂的沼澤或熱帶森林，也有可能是離得太遠很不方便，你的基地還可能位於較冷的氣候下，不得不經常面對狼群。 別急著打包所有東西，搬到其他地方，何不試試改變生物群系呢？ 在這個整合包中有幾種不同的方法可以做到：%n%n§§§r§l使用巫師寶具（Witching-Gadgets）中的奧術群系轉化器§r%n-需要EV電路板、鎢鋼、三階火箭%n-還需要注魔、虛空金屬（足夠的扭曲）、提供CV的充能節點、大量源質%n-半徑16格%n-只能把生物群系更改為幾種特定原版或神秘的生物群系%n-有點慢%n%n§l使用血魔法（Blood-Magic）的蓋亞儀式（Ritual-of-Gaia's-Transformation）§r%n-需要虛空金屬、注魔、鎢鋼%n-需要深入研究血魔法（以及隨之而來的扭曲）%n-需要1,000,000 LP、導師氣血寶珠、4階祭壇和［覺醒］啟用水晶%n-半徑10格，可用血石磚（任意類型）精確指定%n-無法指定生物群系，你只能在0.0到2.0的範圍內修改溫度/濕度，然後聽天由命%n-由於範圍有限以及範圍重疊等問題，某些生物群系無法出現%n-透過主儀式石周圍8個基座上的物品來調節溫度/濕度%n-需要重新登入才能看到改變%n-文字與解釋都很少%n-速度快%n%n§l使用巫術（Witchery）的季節變遷藥水§r%n-小範圍，範圍與藥水等級有關（強度等級而不是噴濺等級）%n-可以明確指定生物群系%n-需使用複雜的定製釀造系統製作%n-可以新增不同的成分以改變藥水的範圍%n-最小修改一個方塊%n-最大為半徑3格的圓%n-立即生效（你使用後）%n%n§l使用巫術的季節變遷儀式§r%n-需要不鏽鋼、宏偉之木權杖或更好的法杖來製造巫術的蒸餾器%n-你必須搓一堆巫術配套裝置%n-只要完成一次，以後就簡單了%n-超大範圍，16/32/48格半徑的圓%n-可以明確指定生物群系%n-有時在特定的區塊中會失敗%n-速度很快%n%n如果你想知道巫術的相關教程，請檢視“替代魔法”分頁。%n%n注意：IC2和星系（Galacticraft）的地形轉換（改造）機只能改變地表，無法改變生物群系。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbw.desc=你也許找不到適合你的農作物或蜜蜂的沼澤或熱帶森林，也有可能是離得太遠很不方便，你的基地還可能位於較冷的氣候下，不得不經常面對狼群。 別急著打包所有東西，搬到其他地方，何不試試改變生物群系呢？ 在這個整合包中有幾種不同的方法可以做到：%n%n§§§r§l使用巫師寶具（Witching-Gadgets）中的奧術群系轉化器§r%n-需要EV電路板、鎢鋼、三階火箭%n-還需要注魔、虛空金屬（足夠的扭曲）、提供CV的充能節點、大量源質%n-半徑16格%n-只能把生物群系更改為幾種特定原版或神秘的生物群系%n-有點慢%n%n§l使用血魔法（Blood-Magic）的蓋亞儀式（Ritual-of-Gaia's-Transformation）§r%n-需要虛空金屬、注魔、鎢鋼%n-需要深入研究血魔法（以及隨之而來的扭曲）%n-需要1,000,000 LP、導師氣血寶珠、4階祭壇和［覺醒］啟用水晶%n-半徑10格，可用血石磚（任意類型）精確指定%n-無法指定生物群系，你只能在0.0到2.0的範圍內修改溫度/濕度，然後聽天由命%n-由於範圍有限以及範圍重疊等問題，某些生物群系無法出現%n-透過主儀式石周圍8個基座上的物品來調節溫度/濕度%n-需要重新登入才能看到改變%n-文字與解釋都很少%n-速度快%n%n§l使用巫術（Witchery）的季節變遷藥水§r%n-小範圍，範圍與藥水等級有關（強度等級而不是噴濺等級）%n-可以明確指定生物群系%n-需使用複雜的訂製釀造系統製作%n-可以新增不同的成分以改變藥水的範圍%n-最小修改一個方塊%n-最大為半徑3格的圓%n-立即生效（你使用後）%n%n§l使用巫術的季節變遷儀式§r%n-需要不鏽鋼、宏偉之木權杖或更好的法杖來製造巫術的蒸餾器%n-你必須搓一堆巫術配套裝置%n-只要完成一次，以後就簡單了%n-超大範圍，16/32/48格半徑的圓%n-可以明確指定生物群系%n-有時在特定的區塊中會失敗%n-速度很快%n%n如果你想知道巫術的相關教程，請檢視“替代魔法”分頁。%n%n注意：IC2和星系（Galacticraft）的地形轉換（改造）機只能改變地表，無法改變生物群系。
 
 # Quest: Unlimited LP
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlw.name=§4§l§n無限的LP
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlw.desc=這個終極氣血寶珠，可以承載（幾乎）無限的LP。放在揹包裡或者有血液的祭壇中時它會不斷的，§o無消耗的§r充滿自己。 但你仍然需要血液來進行合成，不是嗎？ （檢視§o永魂之泣§r（Cry-of-the-Eternal-soul）儀式）%n%n[note]譯者注： 此寶珠LP上限為10億，但注意需要手持此寶珠才能補充靈魂網路中的LP，機制類似的還有創造法杖或中子法杖。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlw.desc=這個終極氣血寶珠，可以承載（幾乎）無限的LP。放在背包裡或者有血液的祭壇中時它會不斷的，§o無消耗的§r充滿自己。 但你仍然需要血液來進行合成，不是嗎？ （檢視§o永魂之泣§r（Cry-of-the-Eternal-soul）儀式）%n%n[note]譯者注： 此寶珠LP上限為10億，但注意需要手持此寶珠才能補充靈魂網路中的LP，機制類似的還有創造法杖或中子法杖。[/note]
 
 # Quest: Infinity Chest
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKEQ.name=§5§l§n無盡箱子
@@ -15015,7 +15015,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMzw.desc=一定有種方式可以讓奈�
 
 # Quest: Prototype Matter Manipulator
 betterquesting.quest.AVth34rQQ3iuYeQaKrsSQg.name=§5§l原型物質操縱者
-betterquesting.quest.AVth34rQQ3iuYeQaKrsSQg.desc=§1§l物質操縱者§r是一件極其強大的工具，你在整個遊戲進程中皆可使用。它本質上是一個為了GTNH玩家的便利，量身定製的、生存模式下的World-Edit。%n%n如你所料，§1§l原型物質操縱者§r是其功能最少、最為基礎的版本，僅能使用§5§l幾何模式§r來建立和修改用於建造的形狀。在安裝EV階段解鎖的升級模組前，你[warn]無法[/warn]§r移除方塊。%n%n開發者提供的詳盡資訊可見：[url]https://github.com/GTNewHorizons/MatterManipulator/blob/master/README.md[/url]%n%n不過學習它的最佳方式就是使用它！請嘗試擺弄它的UI並熟悉它的工作原理。%n%n[note]完整的操縱者任務線請查閱“基地建設”分頁。[/note]
+betterquesting.quest.AVth34rQQ3iuYeQaKrsSQg.desc=§1§l物質操縱者§r是一件極其強大的工具，你在整個遊戲進程中皆可使用。它本質上是一個為了GTNH玩家的便利，量身訂製的、生存模式下的World-Edit。%n%n如你所料，§1§l原型物質操縱者§r是其功能最少、最為基礎的版本，僅能使用§5§l幾何模式§r來建立和修改用於建造的形狀。在安裝EV階段解鎖的升級模組前，你[warn]無法[/warn]§r移除方塊。%n%n開發者提供的詳盡資訊可見：[url]https://github.com/GTNewHorizons/MatterManipulator/blob/master/README.md[/url]%n%n不過學習它的最佳方式就是使用它！請嘗試擺弄它的UI並熟悉它的工作原理。%n%n[note]完整的操縱者任務線請查閱“基地建設”分頁。[/note]
 
 # Quest: Matter Manipulator MKII
 betterquesting.quest.D6AFvlXcQbqDncL9y2HXEw.name=§d§l物質操縱者 MK-II
@@ -15246,7 +15246,7 @@ betterquesting.quest.8_u1r5cyR92lkZZTVvPRag.desc=沒有描述。
 
 # Quest: Trigger: LoC
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABww.name=觸發：灰燼燒燈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABww.desc=觸發你揹包裡的“灰燼燒燈”。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABww.desc=觸發你背包裡的“灰燼燒燈”。
 
 # Quest: Trigger: Singularity
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABxA.name=觸發：奇點

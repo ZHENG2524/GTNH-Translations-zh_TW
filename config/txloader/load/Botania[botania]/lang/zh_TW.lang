@@ -2484,7 +2484,7 @@ botania.tagline.lexicon=你在讀什麼玩意,蠢貨
 botania.page.lexicon0=&1植物魔法辭典&0是所有植物學相關的知識庫。但你可能已經瞭解了。<br>如你所預料的，所有的資訊都記載在了這裡。為了方便，如果某方塊在書裡有一個條目，可以手持&1植物魔法辭典&0shift右擊以開啟那個條目。
 botania.page.lexicon3=任何以&o斜體&r書寫的條目均為&4基礎&0條目，包含了玩植物魔法所需的最基礎的知識。建議優先閱讀，大多數章節包含一個或多個，所以最好仔細看看。
 botania.page.lexicon1=合成&1植物魔法辭典&0。
-botania.page.lexicon2=&1植物魔法辭典&0標題也可以定製。將它放入&1鐵砧&0重新命名，你不僅可以改變封面，而且可以改變標題。<br>辭典顯示的版本相當於你所執行的&4植物魔法&0版本，不，我不關心植物魔法與現實的界限。
+botania.page.lexicon2=&1植物魔法辭典&0標題也可以訂製。將它放入&1鐵砧&0重新命名，你不僅可以改變封面，而且可以改變標題。<br>辭典顯示的版本相當於你所執行的&4植物魔法&0版本，不，我不關心植物魔法與現實的界限。
 
 # -- MYSTICAL FLOWERS
 botania.entry.flowers=神秘花
@@ -2512,7 +2512,7 @@ botania.page.apothecary2=給該方塊放置並新增一些水（使用&1水桶&0
 botania.page.apothecary3=使用這種方法可以做出相當多的植物，更多資訊請閱讀本辭典&4功能類植物&0和&4產能類植物&0的部分。<br>最後一點，空手shift右擊&1花葯&0&1臺&0會取出上一次投入的物品。
 botania.page.apothecary4=除了&1水&0，你也可以將&1岩漿&0放入其中，那樣的話，它就成為了一個火盆或是焚化爐，會破壞一切碰到它的物品。<br>最後，投入&1藤蔓&0也會給它加上藤蔓覆蓋的視覺效果。
 botania.page.apothecary7=&1紅石比較器&0能檢測其中是否有水。<br>因為&1花葯臺&0能夠用&1水桶&0裝滿水，且&1發射器&0也能裝水，那麼製造一個自動花葯臺自動填水系統應該不是太困難。
-botania.page.apothecary6=對於想要挖掘出每一個方塊潛力的人，這裡有一個小提示，在花葯臺合成一朵花之後20s內空手右擊，就會將上一次合成所用的原料從揹包送入其中，以便進行快速大量的合成。前提是花葯臺裡有水。
+botania.page.apothecary6=對於想要挖掘出每一個方塊潛力的人，這裡有一個小提示，在花葯臺合成一朵花之後20s內空手右擊，就會將上一次合成所用的原料從背包送入其中，以便進行快速大量的合成。前提是花葯臺裡有水。
 botania.page.apothecary5=合成&1花葯臺&0。
 
 # -- PURE DAISY
@@ -3387,7 +3387,7 @@ botania.page.terraformRod3=這就是審判
 botania.entry.manaGear=魔力鋼裝備
 botania.tagline.manaGear=用魔力自我維護的鐵製工具
 botania.page.manaGear0=&1魔力鋼&0，和其他金屬一樣，能做成類似的工具和護甲。<br>這種金屬製作的工具和護甲會保有&1鐵&0的效能，但附魔能力和耐久度優越。當&1魔力鋼&0製品受損時，如果物品欄中有可用的&4魔力&0（比如&1魔力石板&0），就會優先消耗魔力。
-botania.page.manaGear10=部分工具在右擊時有特殊功能。&1鎬子&0會將揹包中的火把放置下來，&1斧子&0則會以同樣的方式種下樹苗，&1鏟子&0會像鋤頭一樣耕地。<br>要注意的是不同於鐵剪刀，魔力材料製作的&1剪刀&0會觸發絆線。
+botania.page.manaGear10=部分工具在右擊時有特殊功能。&1鎬子&0會將背包中的火把放置下來，&1斧子&0則會以同樣的方式種下樹苗，&1鏟子&0會像鋤頭一樣耕地。<br>要注意的是不同於鐵剪刀，魔力材料製作的&1剪刀&0會觸發絆線。
 botania.page.manaGear1=&1魔鋼鎬&0
 botania.page.manaGear2=&1魔鋼鏟&0
 botania.page.manaGear3=&1魔鋼斧&0
@@ -3557,7 +3557,7 @@ botania.page.missileRod1=死ね死ね死ね死ね死ね
 botania.entry.craftingHalo=合成環
 botania.tagline.craftingHalo=快捷合成,附帶網格哦
 botania.page.craftingHalo0=帶著&1工作台&0到處跑太麻煩了。&1合成環&0不僅僅是一個便攜的&1工作台&0更是一個快捷的合成工具。手持它時就會顯示出一"圈"的配方。<br>直接右擊&1工作台&0的圖示就會開啟一個合成介面。
-botania.page.craftingHalo1=只要物品還在揹包裡它就會儲存最近一次合成的配方。<br>右擊環上的空位即可新增最近一次的配方。右擊配方則會使用揹包中的物品進行合成。Shift左擊就能移除配方。
+botania.page.craftingHalo1=只要物品還在背包裡它就會儲存最近一次合成的配方。<br>右擊環上的空位即可新增最近一次的配方。右擊配方則會使用背包中的物品進行合成。Shift左擊就能移除配方。
 botania.page.craftingHalo2=只會遵循選單的料理是無味的
 
 # -- LENS CLIP
@@ -3624,7 +3624,7 @@ botania.page.crystalBow1=精靈在漫遊
 # -- STONE OF TEMPERANCE
 botania.entry.temperanceStone=節制之石
 botania.tagline.temperanceStone=限制泰拉粉碎者力量的石頭
-botania.page.temperanceStone0=&1泰拉粉碎者&0在能量充足時能破壞大片的土地，然而有時這並不是使用者想要的。有些情況下3x3的挖掘或許會更好。在揹包中放入一個啟用的&1節&0&1制之石&0就可以讓泰拉粉碎者的破壞範圍限制在3x3以內。這也會影響到&1泰拉斷裂者&0。這個石頭可以透過shift右擊切換。
+botania.page.temperanceStone0=&1泰拉粉碎者&0在能量充足時能破壞大片的土地，然而有時這並不是使用者想要的。有些情況下3x3的挖掘或許會更好。在背包中放入一個啟用的&1節&0&1制之石&0就可以讓泰拉粉碎者的破壞範圍限制在3x3以內。這也會影響到&1泰拉斷裂者&0。這個石頭可以透過shift右擊切換。
 botania.page.temperanceStone1=別浪費
 
 # -- TERRA TRUNCATOR
@@ -3648,8 +3648,8 @@ botania.page.slimeBottle1=跳娃娃
 # -- ROD OF THE SHIFTING CRUST
 botania.entry.exchangeRod=移殼桿
 botania.tagline.exchangeRod=改變方塊的法杖
-botania.page.exchangeRod0=&1移殼桿&0是一個能快速更替方塊的神奇裝置。為了做到這個，你必須先選擇一個目標方塊，潛行右擊放在地上的方塊即可。<br>選擇完以後，左擊另一個你想要替換的方塊，當然你的揹包必須有目標方塊。
-botania.page.exchangeRod1=右擊這個方塊會將你點選的方塊替換成你選擇的目標方塊。很顯然，這些方塊來自你的揹包。只有完整的方塊才能夠更替。花是不行的，火把及其他奇怪東西也是。使用這種力量自然需要揹包裡有&4魔力&0
+botania.page.exchangeRod0=&1移殼桿&0是一個能快速更替方塊的神奇裝置。為了做到這個，你必須先選擇一個目標方塊，潛行右擊放在地上的方塊即可。<br>選擇完以後，左擊另一個你想要替換的方塊，當然你的背包必須有目標方塊。
+botania.page.exchangeRod1=右擊這個方塊會將你點選的方塊替換成你選擇的目標方塊。很顯然，這些方塊來自你的背包。只有完整的方塊才能夠更替。花是不行的，火把及其他奇怪東西也是。使用這種力量自然需要背包裡有&4魔力&0
 botania.page.exchangeRod2=其他一些裝置或法杖也能給&1移殼桿&0提供額外的能力。<br>例如&1大地法杖&0能給&1移殼桿&0無限的&1泥土&0，前提是你有供&1大地法杖&0消耗的額外&4魔力&0。
 botania.page.exchangeRod3=私自公平貿易
 
@@ -3657,7 +3657,7 @@ botania.page.exchangeRod3=私自公平貿易
 botania.entry.manaweave=魔源法袍
 botania.tagline.manaweave=法袍能夠生成魔力並提高法 杖的效果
 botania.page.manaweave0=&1魔源法袍&0是一種包含&4魔力&0的有著元始能量的服裝。<br>這身裝備可用&1魔源布匹&0製作，它們在效能和強度上並不算優秀，但這種長袍有著強大的套裝效果來彌補這種缺陷，有著很高的&4魔力&0減免，並使得魔力脈衝槍更強大
-botania.page.manaweave1=穿齊一套&1魔源法袍&0能顯著提升法杖的效率，增加其作用範圍/強度。或僅僅是消耗，對於那些傻瓜裝置。<br>&1魔源法袍&0能夠使用揹包的&4魔力&自我修復，正如&1魔力鋼裝備&0，但因為它們有著更高的魔力親和力，消耗的魔力也更小
+botania.page.manaweave1=穿齊一套&1魔源法袍&0能顯著提升法杖的效率，增加其作用範圍/強度。或僅僅是消耗，對於那些傻瓜裝置。<br>&1魔源法袍&0能夠使用背包的&4魔力&自我修復，正如&1魔力鋼裝備&0，但因為它們有著更高的魔力親和力，消耗的魔力也更小
 botania.page.manaweave2=利用蘊魔絲線
 botania.page.manaweave3=製作斗篷
 botania.page.manaweave4=製作長袍
@@ -3701,7 +3701,7 @@ botania.entry.enderHand=終界之手
 botania.tagline.enderHand=隨時隨地的終界箱
 botania.page.enderHand0=&1終界之手&0讓使用者能跨維度觸及末界，換言之就是&1終界箱&0的物品欄。無論何地只需用這個手右擊並消耗一些&4魔力&0。<br>若對其他玩家使用則會相應開啟&o他們的&r終界物品欄，消耗更多的&4魔力&0。
 botania.page.enderHand0a=&1終界之手&0讓使用者能跨維度觸及末界，換言之就是&1終界箱&0的物品欄。無論何地只需用這個手右擊並消耗一些&4魔力&0。
-botania.page.enderHand2=不僅如此，若玩家的揹包中有&1終界之手&0，那麼&1移殼桿&0就能使用玩家&1終界箱&0裡的方塊，這比起平時使用，要消耗更多的&4魔力&0。
+botania.page.enderHand2=不僅如此，若玩家的背包中有&1終界之手&0，那麼&1移殼桿&0就能使用玩家&1終界箱&0裡的方塊，這比起平時使用，要消耗更多的&4魔力&0。
 botania.page.enderHand1=Zezima討厭他!
 botania.page.enderHand1a=就像是4G版的終界箱
 
@@ -3771,7 +3771,7 @@ botania.page.corporeaIndex2=輸入“鐵...”將搜尋任何名稱包 括"鐵"�
 botania.page.corporeaIndex3=物品名稱的複數形式只能在常規名詞涉及到複數（以"-s"，"-es"或"-ies"為字尾）時使用，當前版本同樣適用於多個物品請求，例如"10蘋果"。<br>"10ofthis"搜尋10個等同於玩家手持物品的物品。
 botania.page.corporeaIndex4=複數請求的例子包括 "10 apples" , "a stack of apples" , "2 stacks of apples" , "2 stacks and 20 apples" , "half a stack of apples" , "a dozen apples"，等等。<br>索引可以識別或多或少的搜尋的繁瑣形式，所以： "2x stacks and 20x of apples" 等同於 "2 stack 2 apple" 或 "2 stacks + 2 apples"。
 botania.page.corporeaIndex5=搜尋“all”或“every”會提供網路內符合條件的全部物品，所以“all 蘋果”將提供網路內所有蘋果。<br>另外，搜尋"count" , "show" , "tell"或"display"不會抽取任何物品， 但會顯示物品庫存。
-botania.page.corporeaIndex8=當靠近一個&1多媒體索引&0時，如果你安裝了&4NEI&0，在揹包內物品（或NEI面板）上按下"C"即可要求一個相應物品。<br>如果按下"C"同時按下"SHIFT"即可要求一組，如果按下"CTRL"即可要求半組，而如果按下的是"SHIFT+CTRL"即可要求四分之一組。
+botania.page.corporeaIndex8=當靠近一個&1多媒體索引&0時，如果你安裝了&4NEI&0，在背包內物品（或NEI面板）上按下"C"即可要求一個相應物品。<br>如果按下"C"同時按下"SHIFT"即可要求一組，如果按下"CTRL"即可要求半組，而如果按下的是"SHIFT+CTRL"即可要求四分之一組。
 botania.page.corporeaIndex6=最後，當靠近一個&1多媒體索引&0時，在聊天欄寫下一個物品名的一部分然後按下TAB即可自動補全。
 botania.page.corporeaIndex7=一個真正的魔法物品。
 
@@ -4048,7 +4048,7 @@ botania.page.speedUpBelt1=漫步的你是平原旅者
 # -- BAUBLE CASE
 botania.entry.baubleBox=飾品盒子
 botania.tagline.baubleBox=隨身攜帶的飾品儲存
-botania.page.baubleBox0=有時候攜帶太多的&4飾品&0是一件麻煩事，揹包空間是有限的。於是更好的辦法是將它們都放在&1飾品盒子&0裡，一個隨手攜帶&4飾品&0的箱子。<br>盒子的特殊設計允許你快速切換佩戴飾品。它同時能放一些&4魔力&0容器如&1魔力石板&0。
+botania.page.baubleBox0=有時候攜帶太多的&4飾品&0是一件麻煩事，背包空間是有限的。於是更好的辦法是將它們都放在&1飾品盒子&0裡，一個隨手攜帶&4飾品&0的箱子。<br>盒子的特殊設計允許你快速切換佩戴飾品。它同時能放一些&4魔力&0容器如&1魔力石板&0。
 botania.page.baubleBox1=它甚至能當船使!
 
 # - ALFHOMANCY
@@ -4061,7 +4061,7 @@ botania.page.aIntro2=製作&1精靈門核心&0
 botania.page.aIntro3=合成&1自然水晶&0
 botania.page.aIntro4=加上&1微光活木&0
 botania.page.aIntro5=要開啟傳送門，只需用&1森林法&0&1杖&0右擊核心。<br>門需要兩個池子中大量的&4魔&0&4力&0來開啟，之後就只會緩慢抽取微量保持自身供能。如果&4魔&0&4力&0耗盡了，連結就會被破壞。
-botania.page.aIntro6=開啟門所需的&4魔力&0量遠多於維持所需的，因此關閉傳送門想節省&4魔力&0的做法是下下策。<br>此外，它的連接不足以強到能讓生物透過，但&4物品&0似乎可以。
+botania.page.aIntro6=開啟門所需的&4魔力&0量遠多於維持所需的，因此關閉傳送門想節省&4魔力&0的做法是下下策。<br>此外，它的連接不足以強到能讓生物通過，但&4物品&0似乎可以。
 botania.page.aIntro7=這本書裡關於&1亞爾夫海姆&0的情報也只有這麼多了，或許你&4讓精靈看看這本書&0能獲得更多情報。<br>他們也許還會回報大量關於其神秘構造的知識。
 
 # -- A MESSAGE FROM ELVEN GARDE
@@ -4122,7 +4122,7 @@ botania.page.relicInfo1=根據記載，相同的遺物不會授予同一個人�
 # -- THE FRUIT OF GRISAIA   
 botania.entry.infiniteFruit=禁忌之果
 botania.tagline.infiniteFruit=無窮無盡的營養供應
-botania.page.infiniteFruit0=被稱為&1禁忌之果&0的遺物賦予那些得到它的勇敢靈魂永垂不朽的營養。它可以像普通的食物一樣食用，但不像一般食物那樣消耗自身，它利用揹包裡的魔力填滿你的飢餓度。<br>希望你喜歡蘋果的味道...
+botania.page.infiniteFruit0=被稱為&1禁忌之果&0的遺物賦予那些得到它的勇敢靈魂永垂不朽的營養。它可以像普通的食物一樣食用，但不像一般食物那樣消耗自身，它利用背包裡的魔力填滿你的飢餓度。<br>希望你喜歡蘋果的味道...
 
 # -- KEY OF THE KING'S LAW
 botania.entry.kingKey=王之寶鑰
@@ -4146,7 +4146,7 @@ botania.tagline.lokiRing=力量來自這邊,那邊,以及彼岸
 botania.page.lokiRing0=&4亞瑟王&0所持有的三神戒之一，&1洛基之戒&0讓穿戴者能像惡作劇之神&4洛基&0一樣一次放置多個方塊。<br>要設定這項能力，首先最重要的是要空手操作。戴著&1洛基之戒&0並空手潛行右擊一個方塊開始使用它。
 botania.page.lokiRing1=一旦選定初始方塊，潛行右擊另一些方塊會記錄初始方塊的相對位置——利用戒指的力量。為了完成選擇，你需要潛行右擊一開始的方塊。<br>潛行右擊一個已經選中的方塊能夠取消選中它。要重置做好的選擇，只需潛行右擊地面兩次。
 botania.page.lokiRing2=在你完成選擇後，你會發現你看向的方塊所選相對位置有框架標記。當你潛行放置一個方塊時，框架標記的方塊會模仿你的動作放下相同的方塊，這讓你能夠一次性放置大量的方塊。這個能力同樣會影響到&1泰拉粉碎者&0以及&1泰拉斷裂者&0（挖掘時標記點會模仿你的挖掘，啟用時也會）。
-botania.page.lokiRing3=當然這麼強大的力量肯定不是免費的。每放置一個方塊都會消耗穿戴者揹包裡的&4魔力&0。要注意你選擇的方塊越多，&4每一個放置方塊&0消耗魔力越多。<br>最後，這枚戒指能夠與另外兩枚&4亞瑟王&0的戒指結合形成一個最強的戒指。
+botania.page.lokiRing3=當然這麼強大的力量肯定不是免費的。每放置一個方塊都會消耗穿戴者背包裡的&4魔力&0。要注意你選擇的方塊越多，&4每一個放置方塊&0消耗魔力越多。<br>最後，這枚戒指能夠與另外兩枚&4亞瑟王&0的戒指結合形成一個最強的戒指。
 
 # -- RING OF ODIN
 botania.entry.odinRing=奧丁之戒

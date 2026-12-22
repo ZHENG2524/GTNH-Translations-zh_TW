@@ -409,7 +409,7 @@ item.HeavyDutyPlate6.name=重型板
 item.HeavyDutyPlate7.name=重型板
 item.HeavyDutyPlate8.name=重型板
 
-item.JetPack.name=電動噴氣揹包
+item.JetPack.name=電動噴氣背包
 item.lead_helmet.name=鉛盔
 item.lead_plate.name=鉛鎧
 item.lead_leg.name=鉛護腿
@@ -430,7 +430,7 @@ item.spacesuit_leg.name=太空褲
 item.spacesuit_boots.name=太空靴
 
 item.spacesuit_helmetglasses.name=太空衣感測器眼鏡
-item.spacesuit_jetplate.name=太空衣噴氣揹包
+item.spacesuit_jetplate.name=太空衣噴氣背包
 item.spacesuit_gravityboots.name=太空衣重力靴子
 
 item.Ingots.name=金屬錠
@@ -540,7 +540,7 @@ gui.thermal2.desc1=2階
 gui.thermal2.desc2=保護你遠離恆星的輻射。
 gui.spacesuit.desc=高強度的套裝。 可以穩定氣壓。此外，頭盔使你可在水下待更長時間。
 gui.ssglasses.desc=太空衣感測器眼鏡讓你在山洞裡能看到礦石。
-gui.ssjetplate.desc=整合的噴氣揹包讓你在星球上快速移動。
+gui.ssjetplate.desc=整合的噴氣背包讓你在星球上快速移動。
 gui.ssboots.desc=附加的緻密鎂板能增加你的重量。
 
 gui.module.desc=火箭模組

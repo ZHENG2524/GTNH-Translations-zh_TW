@@ -197,7 +197,7 @@ emt.text.Electric Magic Tools=誰說魔法和科技不能共同工作?我們的�
 
 emt.rsname.Energy Ball Focus=法杖核心:能量球
 emt.tag.Energy Ball Focus=這可不是玩具
-emt.text.Energy Ball Focus=要使用此法杖核心必須裝備電池揹包或奈米/量子胸甲.每製造一個能量球需要消耗5120EU.請勿在密閉空間內使用此法杖核心!
+emt.text.Energy Ball Focus=要使用此法杖核心必須裝備電池背包或奈米/量子胸甲.每製造一個能量球需要消耗5120EU.請勿在密閉空間內使用此法杖核心!
 
 emt.rsname.Electric Cloud=雷雲之光
 emt.tag.Electric Cloud=閃耀之光?
@@ -373,7 +373,7 @@ emt.tag.Air Infused Solar Panels=高度不是問題
 emt.text.Air Infused Solar Panels=你的大膽的想法和在高空存在的大量的風使得這些太陽能在Y=160層以上能提供更多的電力.
 
 emt.rsname.Earth Infused Solar Panels=地注魔太陽能
-emt.tag.Earth Infused Solar Panels=非幽閉症患者定製
+emt.tag.Earth Infused Solar Panels=非幽閉症患者訂製
 emt.text.Earth Infused Solar Panels=你已決定向地心更進一步.這些太陽能在Y=10層以下的地方工作,但是記住它們仍需要在太陽的沐浴下才能工作.
 
 emt.rsname.UU-Matter Infusion=UU物質注魔
@@ -428,4 +428,4 @@ emt.text.Quantum Wings=在探索完奈米科技所有的可能性後,你決定�
 
 emt.rsname.Infused Quantum Armor=注魔量子胸甲
 emt.tag.Infused Quantum Armor=最後的一步...
-emt.text.Infused Quantum Armor=你已經無事可做,於是你決定做一些有用的東西.你的腦海中浮現出一個想法,在製作盔甲時可以把羽翼或者揹包系在一起以保證你自己在飛行時的安全.持有羽翼或者揹包時在潛行狀態下右擊可以將它們系在盔甲上.要將它們拿下來時只需要按住Shift + [卸下裝備]鍵(詳見[選項]-[控制]).
+emt.text.Infused Quantum Armor=你已經無事可做,於是你決定做一些有用的東西.你的腦海中浮現出一個想法,在製作盔甲時可以把羽翼或者背包系在一起以保證你自己在飛行時的安全.持有羽翼或者背包時在潛行狀態下右擊可以將它們系在盔甲上.要將它們拿下來時只需要按住Shift + [卸下裝備]鍵(詳見[選項]-[控制]).

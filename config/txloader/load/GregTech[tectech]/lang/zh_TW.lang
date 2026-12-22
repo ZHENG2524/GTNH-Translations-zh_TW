@@ -1897,7 +1897,7 @@ tt.gui.text.debug_pollutor.status.produce=汙染中
 tt.gui.text.debug_pollutor.status.consume=清理中
 
 tt.gui.text.hatch.uncertainty.status.ok=狀態：正常
-tt.gui.text.hatch.uncertainty.status.ng=狀態：未透過
+tt.gui.text.hatch.uncertainty.status.ng=狀態：未通過
 
 tt.gui.text.hatch.status=機器狀態：%s
 tt.gui.text.hatch.status.active=工作中

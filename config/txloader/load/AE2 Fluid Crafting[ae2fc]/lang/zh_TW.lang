@@ -121,7 +121,7 @@ ae2fc.tooltip.fluid_storage.void=無為有處有還無
 ae2fc.tooltip.quantum_bridge_card.desc=允許無線終端連接到量子橋，實現無限距離的使用。
 ae2fc.tooltip.energy_card.desc=為無線終端提供無限的能源
 
-ae2fc.tooltip.cell_portable=右鍵來開啟其介面.它的工作原理與揹包一樣,但你在使用前要給它充電.
+ae2fc.tooltip.cell_portable=右鍵來開啟其介面.它的工作原理與背包一樣,但你在使用前要給它充電.
 ae2fc.tooltip.fluid_terminal=啊哈，所以我們不再需要 更多儲存單元2(Extra Cells 2)了吧？
 ae2fc.tooltip.level_terminal=嗯..
 ae2fc.tooltip.invalid_fluid=無效流體！

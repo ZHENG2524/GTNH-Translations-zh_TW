@@ -341,11 +341,11 @@ item.openblocks.paintbrush.description=顏料刷可以讓你在方塊上塗刷�
 item.openblocks.unprepared_stencil.name=空白模板
 item.openblocks.unprepared_stencil.description="我在地牢箱子中找到了這些無聊的模板,它們能幹什麼?"這些模板能放上方塊,配合顏料刷來對其進行塗色,空手右鍵模板可以旋轉.\n透過將一塊空白模板放入繪圖桌內,能製作出不同圖案的模板.
 
-item.openblocks.crane_backpack.name=起重機揹包
-item.openblocks.crane_backpack.description=在Minecraft的世界裡,磁鐵是一個只在遠古時代才存在的詞彙.\n這件十分有用的裝備能讓你拾取並搬運生物,玩家,物品或是方塊.\n揹包由起重機控制器的控制.
+item.openblocks.crane_backpack.name=起重機背包
+item.openblocks.crane_backpack.description=在Minecraft的世界裡,磁鐵是一個只在遠古時代才存在的詞彙.\n這件十分有用的裝備能讓你拾取並搬運生物,玩家,物品或是方塊.\n背包由起重機控制器的控制.
 
 item.openblocks.crane_control.name=起重機控制器
-item.openblocks.crane_control.description=這個高科技的無線遙控工具,能用來控制起重機揹包.\n右鍵升起,Shift+右鍵降低,左鍵拾取/釋放.\n當有光在閃爍時,表示物體正受到磁力影響.
+item.openblocks.crane_control.description=這個高科技的無線遙控工具,能用來控制起重機背包.\n右鍵升起,Shift+右鍵降低,左鍵拾取/釋放.\n當有光在閃爍時,表示物體正受到磁力影響.
 
 item.openblocks.wrench.name=大金屬棒
 item.openblocks.wrench.description=這是用於對具有八面體對稱性物件進行轉換的，非常複雜的工具。\n\n\n或者只是個粗大且笨重的金屬棒，能夠用來旋轉一些方塊。\n\n好吧，這就是個扳手。我只是想搞些原創的東西，OK？

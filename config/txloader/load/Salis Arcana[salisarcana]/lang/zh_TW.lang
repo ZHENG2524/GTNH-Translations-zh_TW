@@ -138,7 +138,7 @@ tc.research_name.CAP_iron=基礎神秘學
 tc.research_name.ROD_wood=基礎神秘學
 
 salisarcana:tcinventoryscan.scanning=掃描中
-salisarcana:tcinventoryscan.thaumometerTooltip=揹包(箱子)掃描可用
+salisarcana:tcinventoryscan.thaumometerTooltip=背包(箱子)掃描可用
 salisarcana:tcinventoryscan.thaumometerTooltipMore=將魔導透鏡懸停在\n物品之上以掃描它.
 
 tc.research_name.salisarcana:REPLACEWANDCAPS=杖端替換

@@ -2,7 +2,7 @@
 
 languagefile {
     S:"Book.How to: Modular Baubles.Name"=模組化飾品手冊
-    S:"Book.How to: Modular Baubles.Page00"=構想: 這個想法來自靈活性的需求.<BR>第一步,建造一個模組化工作台作為量身定製飾品的開端.<BR> 建造完成後,你就可以結合本書中列出的升級來提高飾品的等級/100.
+    S:"Book.How to: Modular Baubles.Page00"=構想: 這個想法來自靈活性的需求.<BR>第一步,建造一個模組化工作台作為量身訂製飾品的開端.<BR> 建造完成後,你就可以結合本書中列出的升級來提高飾品的等級/100.
     S:"Book.How to: Modular Baubles.Page01"=防禦:<BR>可透過新增金屬板來升級防禦.<BR> | +1 | 鋁 <BR> | +2 | 不鏽鋼 <BR> | +3 | 鎢 <BR> | +4 | 鎢鋼 <BR> | +5 | 矽岩 <BR>
     S:"Book.How to: Modular Baubles.Page02"=曾經有一棵悲傷而孤獨的橡樹.<BR>
     S:"Book.How to: Modular Baubles.Page03"=曾經有一棵悲傷而孤獨的橡樹.<BR>
@@ -68,7 +68,7 @@ languagefile {
     S:"Book.Thermal Boiler Manual.Page03"=現在將剩餘的3個倉室放置在剩餘的3個側面的中心處.在第二層剩下的四個角放置熱抑制機械方塊.立方體中間只應空出一格.
     S:"Book.Thermal Boiler Manual.Page04"=最後,在頂層放置3x3的熱抑制機械方塊,同樣在中心處放置最後一個倉室.
     S:"Book.Thermal Boiler Manual.Page05"=現在存取鍋爐主方塊時,它應該不再告訴你結構不完整了(最下面一行).現在帶上一堆工具(鍛造錘、軟錘、螺絲刀、扳手電烙鐵和撬棍)去維護倉吧.
-    S:"Book.Thermal Boiler Manual.Page06"=在維護倉GUI介面中,依次手持這六種工具右鍵.注意,你需要在揹包內攜帶錫或者鉛才能使用電烙鐵.
+    S:"Book.Thermal Boiler Manual.Page06"=在維護倉GUI介面中,依次手持這六種工具右鍵.注意,你需要在背包內攜帶錫或者鉛才能使用電烙鐵.
     S:"Book.Thermal Boiler Manual.Page07"=維護完成後,主方塊應該會告訴你需要用軟錘右鍵它,來啟動或重啟此多方塊機器.軟錘可以啟動或關閉機器.而機器在遇到一些嚴重故障時也會自己停止執行.
     S:"Book.Thermal Boiler Manual.Page08"=如果需要用岩漿來供給此裝置的話，你還需要新增一個岩漿濾網來從其中提取其他資源。濾網損壞後，鍋爐不會像渦輪機一樣爆炸。而要是你用的是太陽能鹽的話，就用不著濾網了。
     S:"Book.Thermal Boiler Manual.Page09"=處理岩漿時你會得到黑曜石,但如果用了過濾器的話,你獲得的將是黑曜石錠而不是黑曜石塊.使用太陽能鹽時,你可以重新獲得(冷卻的)鹽.
@@ -217,7 +217,7 @@ languagefile {
     S:Interaction_DESCRIPTION_Index_194=  掃描等級： 
     S:Interaction_DESCRIPTION_Index_195=環境 —— 養分： 
     S:Interaction_DESCRIPTION_Index_196=  濕度：
-    S:Interaction_DESCRIPTION_Index_197=  空氣質量：
+    S:Interaction_DESCRIPTION_Index_197=  空氣品質：
     S:Interaction_DESCRIPTION_Index_198=屬性：
     S:Interaction_DESCRIPTION_Index_199=發現者：
     S:Interaction_DESCRIPTION_Index_200=自動整理模式：

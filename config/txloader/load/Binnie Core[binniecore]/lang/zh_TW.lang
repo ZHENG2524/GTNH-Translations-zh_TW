@@ -444,7 +444,7 @@ binniecore.gui.slot.serum.active=活化血清
 binniecore.gui.slot.yeast=酵母
 binniecore.gui.slot.breedableIndividual=可雜交個體
 binniecore.gui.slot.pickupOnly=輸出格
-binniecore.gui.slot.playerInventory=玩家揹包
+binniecore.gui.slot.playerInventory=玩家背包
 binniecore.gui.slot.anyItem=任意物品
 binniecore.gui.slot.accepts=可接受：%s
 

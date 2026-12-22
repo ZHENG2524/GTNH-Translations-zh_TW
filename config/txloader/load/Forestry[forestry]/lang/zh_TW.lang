@@ -588,15 +588,15 @@ for.trigger.noFrames=缺乏框架
 
 for.yes=是
 
-item.for.adventurerBag.name=冒險家揹包
-item.for.adventurerBagT2.name=冒險家編織揹包
+item.for.adventurerBag.name=冒險家背包
+item.for.adventurerBagT2.name=冒險家編織背包
 item.for.ambrosia.name=仙饌密酒
 item.for.apatite.name=磷灰石
 
-item.for.coinBag.name=守財奴揹包
-item.for.coinBagT2.name=守財奴編織揹包
+item.for.coinBag.name=守財奴背包
+item.for.coinBagT2.name=守財奴編織背包
 
-item.for.apiaristBag.name=養蜂員揹包
+item.for.apiaristBag.name=養蜂員背包
 item.for.apiaristBoots.name=養蜂員靴子
 item.for.apiaristChest.name=養蜂員襯衣
 item.for.apiaristHelmet.name=養蜂員帽子
@@ -642,8 +642,8 @@ item.for.brokenBronzePickaxe.name=損壞的鎬
 item.for.brokenBronzeShovel.name=損壞的鏟
 item.for.bronzePickaxe.name=倖存者之鎬
 item.for.bronzeShovel.name=倖存者之鏟
-item.for.builderBag.name=建築師揹包
-item.for.builderBagT2.name=建築師編織揹包
+item.for.builderBag.name=建築師背包
+item.for.builderBagT2.name=建築師編織背包
 
 item.for.bucketEthanol.name=乙醇桶
 item.for.bucketBiomass.name=生物質桶
@@ -686,13 +686,13 @@ item.for.craftingMaterial.wovenSilk.name=絲綢
 
 item.for.crate.name=板條箱
 item.for.decayingWheat.name=腐爛小麥
-item.for.diggerBag.name=挖掘者揹包
-item.for.diggerBagT2.name=挖掘者編織揹包
+item.for.diggerBag.name=挖掘者背包
+item.for.diggerBagT2.name=挖掘者編織背包
 
 item.for.fertilizerBio.name=堆肥
 item.for.fertilizerCompound.name=稀釋肥料
-item.for.foresterBag.name=林業員揹包
-item.for.foresterBagT2.name=林業員編織揹包
+item.for.foresterBag.name=林業員背包
+item.for.foresterBagT2.name=林業員編織背包
 
 item.for.frameImpregnated.name=浸漬框架
 item.for.frameProven.name=標定框架
@@ -730,8 +730,8 @@ item.for.honeyDrop.omega.name=終結蜂蜜滴
 item.for.honeyedSlice.name=蜂蜜麵包
 
 item.for.honeyPot.name=蜜罐
-item.for.hunterBag.name=狩獵者揹包
-item.for.hunterBagT2.name=狩獵者編織揹包
+item.for.hunterBag.name=狩獵者背包
+item.for.hunterBagT2.name=狩獵者編織背包
 
 item.for.impregnatedCasing.name=浸漬部件
 item.for.imprinter.name=染色體變換儀
@@ -746,8 +746,8 @@ item.for.kitPickaxe.name=鎬子應急袋
 item.for.kitShovel.name=鏟子應急袋
 item.for.letters.name=信件
 
-item.for.minerBag.name=採礦者揹包
-item.for.minerBagT2.name=採礦者編織揹包
+item.for.minerBag.name=採礦者背包
+item.for.minerBagT2.name=採礦者編織背包
 
 item.for.mouldyWheat.name=發黴小麥
 item.for.mulch.name=覆蓋物
@@ -1646,7 +1646,7 @@ for.lepidopterology.effect.none=無
 
 item.for.butterfly.name=蝴蝶
 item.for.flutterlyzer.name=蝴蝶分析儀
-item.for.lepidopteristBag.name=鱗翅目昆蟲學家揹包
+item.for.lepidopteristBag.name=鱗翅目昆蟲學家背包
 item.for.moth.name=飛蛾
 tile.for.lepidopterology.name=鱗翅目昆蟲學家箱子
 tile.for.lepidopterology.0.name=鱗翅目昆蟲學家箱子
@@ -1715,7 +1715,7 @@ for.plugin.farming.description=新增了自動化農場和收穫裝置的元件�
 for.plugin.food.description=新增食物的元件。
 for.plugin.lepidopterology.description=蝴蝶元件。璀璨奪目。
 for.plugin.mail.description=新增林業交易和郵寄系統的元件。
-for.plugin.storage.description=新增揹包和板條箱的元件。
+for.plugin.storage.description=新增背包和板條箱的元件。
 
 for.plugin.buildcraft6.description=BC6相容元件。
 for.plugin.pipes.description=如果同時安裝了BC6且養蜂元件已啟用，則新增養蜂員管道的元件。
@@ -1728,7 +1728,7 @@ for.plugin.biomesoplenty.description=更多生物群系(Biomes O' Plenty)相容�
 for.plugin.extrautilities.description=更多實用裝置(Extra Utilities)相容元件。啟用後農場能夠支援終界百合。
 for.plugin.harvestcraft.description=潘馬斯的豐收(HarvestCraft)相容元件。啟用後農場能夠支援HarvestCraft的植物和樹苗。
 for.plugin.magicalcrops.description=魔法作物(Magical Crops)相容元件。
-for.plugin.chisel.description=鑿子(Chisel)相容元件。新增揹包對其方塊的支援。
+for.plugin.chisel.description=鑿子(Chisel)相容元件。新增背包對其方塊的支援。
 for.plugin.plantmegapack.description=Plant Mega Pack相容元件。
 for.plugin.witchery.description=巫術(Witchery)相容元件。
 for.plugin.agricraft.description=農業工藝(AgriCraft)相容元件。
@@ -1747,8 +1747,8 @@ for.plugin.etfuturum.description=EtFuturumRequiem相容性外掛
 for.config.performance=效能
 for.config.performance.particleFX=粒子效果
 for.config.performance.particleFX.comment=開啟粒子效果。注意調低原版設定也會影響到林業新增例子效果。
-for.config.performance.backpacks.resupply=揹包自動填補
-for.config.performance.backpacks.resupply.comment=開啟揹包自動填補。在繁忙的伺服器中你可能不會希望開啟該功能。
+for.config.performance.backpacks.resupply=背包自動填補
+for.config.performance.backpacks.resupply.comment=開啟背包自動填補。在繁忙的伺服器中你可能不會希望開啟該功能。
 
 for.config.world.generate=世界生成設定
 
@@ -1782,7 +1782,7 @@ for.config.crafting.stamps.disabled.comment=禁止某種郵票的合成表。
 
 for.config.tweaks=調整
 
-for.config.tweaks.gui.showBackpackDurability=顯示揹包的耐久度條，以提示其填充的程度。
+for.config.tweaks.gui.showBackpackDurability=顯示背包的耐久度條，以提示其填充的程度。
 for.config.tweaks.gui.mail.alert.enabled=信箱提醒
 for.config.tweaks.gui.mail.alert.enabled.comment=啟用新郵件提醒盒子
 for.config.tweaks.gui.mail.alert.xPosition=水平位置
@@ -1865,8 +1865,8 @@ for.config.butterfly.entities.pollination.comment=允許蝴蝶為樹木授粉。
 for.config.butterfly.entities.disable.leaf.spawns=禁止蝴蝶在樹葉處生成
 for.config.butterfly.entities.disable.leaf.spawns.comment=禁止從林業樹葉中隨機自主生成蝴蝶.
 
-for.config.backpacks.item.stacks.format=在此新增%s的揹包對物品的支援，格式為'modid:name:meta'，也可以使用忽略附加值的通配格式'modid:name'。
-for.config.backpacks.ore.dict.format=在此新增%s的揹包對礦物字典的支援，格式為'oreDictName'。
+for.config.backpacks.item.stacks.format=在此新增%s的背包對物品的支援，格式為'modid:name:meta'，也可以使用忽略附加值的通配格式'modid:name'。
+for.config.backpacks.ore.dict.format=在此新增%s的背包對礦物字典的支援，格式為'oreDictName'。
 
 for.config.gamemode=遊戲模式
 

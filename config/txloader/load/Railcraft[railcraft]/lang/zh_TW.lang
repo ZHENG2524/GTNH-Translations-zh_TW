@@ -76,7 +76,7 @@ death.railcraft.train.2=%s在軌道上玩耍
 death.railcraft.train.3=%s在軌道上和列車單挑，列車贏了。
 death.railcraft.train.4=%s上錯車了
 death.railcraft.train.5=%s買了一張通向來生的單程票
-death.railcraft.train.6=%s應該穿上揹帶褲
+death.railcraft.train.6=%s應該穿上吊帶褲
 
 enchantment.railcraft.crowbar.destruction=拆除
 enchantment.railcraft.crowbar.implosion=防爆
@@ -120,20 +120,20 @@ item.minecartTnt.name=TNT車
 item.minecartHopper.name=漏斗車
 
 item.railcraft.armor.goggles.name=鐵路工護目鏡
-item.railcraft.armor.overalls.name=工程師揹帶褲
+item.railcraft.armor.overalls.name=工程師吊帶褲
 item.railcraft.armor.overalls.tip=能夠防護軌道工作中\n可能遇到的傷害
 item.railcraft.armor.steel.boots.name=鋼靴子
 item.railcraft.armor.steel.helmet.name=鋼頭盔
 item.railcraft.armor.steel.legs.name=鋼護腿
 item.railcraft.armor.steel.plate.name=鋼胸甲
 
-item.railcraft.backpack.apothecary.t1.name=藥劑師揹包
-item.railcraft.backpack.apothecary.t2.name=藥劑師編織揹包
-item.railcraft.backpack.iceman.t1.name=冰原旅者揹包
-item.railcraft.backpack.iceman.t2.name=冰原旅者編織揹包
+item.railcraft.backpack.apothecary.t1.name=藥劑師背包
+item.railcraft.backpack.apothecary.t2.name=藥劑師編織背包
+item.railcraft.backpack.iceman.t1.name=冰原旅者背包
+item.railcraft.backpack.iceman.t2.name=冰原旅者編織背包
 item.railcraft.backpack.tip=Railcraft.Inc出品,必屬精品.
-item.railcraft.backpack.trackman.t1.name=鐵路工揹包
-item.railcraft.backpack.trackman.t2.name=鐵路工編織揹包
+item.railcraft.backpack.trackman.t1.name=鐵路工背包
+item.railcraft.backpack.trackman.t2.name=鐵路工編織背包
 
 item.railcraft.borehead.diamond.name=鑽石鑽頭
 item.railcraft.borehead.iron.name=鐵鑽頭
@@ -986,7 +986,7 @@ tile.railcraft.signal.box.capacitor.tip=傳送訊號至接收盒\n§o§9無線�
 tile.railcraft.signal.box.controller.name=訊號控制盒
 tile.railcraft.signal.box.controller.tip=傳送訊號至接收盒\n§o§9無線聯動: 1x控制盒\n§o§9相鄰聯動: 接收\n§o§9紅石聯動: 接收\n§o§c相關工具:\n§o§c- 訊號調諧器
 tile.railcraft.signal.box.interlock.name=訊號互鎖盒
-tile.railcraft.signal.box.interlock.tip=只允許單個訊號透過\n§o§9無線聯動:\n§o§9- 1x控制盒\n§o§9- 1x接收盒\n§o§9相鄰聯動:\n§o§9- 互鎖盒\n§o§9- 接收 (限制輸出)\n§o§c相關工具:\n§o§c- 訊號調諧器
+tile.railcraft.signal.box.interlock.tip=只允許單個訊號通過\n§o§9無線聯動:\n§o§9- 1x控制盒\n§o§9- 1x接收盒\n§o§9相鄰聯動:\n§o§9- 互鎖盒\n§o§9- 接收 (限制輸出)\n§o§c相關工具:\n§o§c- 訊號調諧器
 tile.railcraft.signal.box.receiver.name=訊號接收盒
 tile.railcraft.signal.box.receiver.tip=監聽控制盒訊號\n§o§9無線聯動: 1x接收盒\n§o§9相鄰聯動: 發射\n§o§9紅石聯動: 發射\n§o§c相關工具:\n§o§c- 訊號調諧器
 tile.railcraft.signal.box.sequencer.name=訊號同步盒

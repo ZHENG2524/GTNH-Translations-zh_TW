@@ -219,9 +219,9 @@ moon.new=新月
 #moon.alt.new=
 
 #Backpack
-item.backpack.thaumaturgeT1.name=神秘使揹包
-item.backpack.thaumaturgeT2.name=神秘使編織揹包
-backpack.thaumaturge=神秘使揹包
+item.backpack.thaumaturgeT1.name=神秘使背包
+item.backpack.thaumaturgeT2.name=神秘使編織背包
+backpack.thaumaturge=神秘使背包
 
 #Itemgroups
 itemGroup.magicBees=魔法蜜蜂

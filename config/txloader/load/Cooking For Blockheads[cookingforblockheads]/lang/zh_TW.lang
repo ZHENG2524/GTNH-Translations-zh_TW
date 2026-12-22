@@ -42,10 +42,10 @@ cookingforblockheads:recipebook_tier0.tooltip=#無過濾版
 cookingforblockheads:recipebook_tier0.tooltipDesc=顯示所有的食譜.
 
 cookingforblockheads:recipebook_tier1.tooltip=食譜
-cookingforblockheads:recipebook_tier1.tooltipDesc=顯示你揹包食材能夠烹飪的食物.
+cookingforblockheads:recipebook_tier1.tooltipDesc=顯示你背包食材能夠烹飪的食物.
 
 cookingforblockheads:recipebook_tier2.tooltip=合成書
-cookingforblockheads:recipebook_tier2.tooltipDesc=能夠使用揹包食材合成食物.
+cookingforblockheads:recipebook_tier2.tooltipDesc=能夠使用背包食材合成食物.
 
 cookingforblockheads:multiblockKitchen=多方塊廚房
 cookingforblockheads:dyeable=可染色

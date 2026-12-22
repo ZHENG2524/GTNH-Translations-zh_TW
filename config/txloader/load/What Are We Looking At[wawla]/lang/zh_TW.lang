@@ -234,7 +234,7 @@ description.enchantment.NaturalAbsorption.absorb=護甲附魔，穿戴此護甲�
 
 #Simple Flight Enchantment Descriptions
 description.enchantment.fly_longer=增加簡易飛行裝置的總拍翼次數。
-description.enchantment.fly_faster=縮短簡易飛行裝置兩次拍翼之間的間隔。對噴射揹包與噴射滑翔翼無效。
+description.enchantment.fly_faster=縮短簡易飛行裝置兩次拍翼之間的間隔。對噴射背包與噴射滑翔翼無效。
 
 #More Swords Mod Enchantment Descriptions
 description.msm.unused=注意：此物品／方塊是為了與其他模組相容而新增的。目前它們沒有任何作用，也不屬於本模組的一般內容。不會新增任何新礦石或工具，這僅僅是為了模組相容性。
@@ -324,13 +324,13 @@ description.enchantment.tainted=攻擊時會造成額外的咒波傷害.
 description.enchantment.vaporising=擊殺怪物時有一定機率掉落對應類型的晶化源質.
 
 #Misc. Enchantments
-description.enchant.cofh.holding=提升保險箱或揹包的容量(每級8-9格).
+description.enchant.cofh.holding=提升保險箱或背包的容量(每級8-9格).
 description.enchant.cofh.multishot=讓弓可以只消耗一支箭,射出多個箭頭.
 description.enchantment.draconicevolution.reaperEnchant=擊殺怪物時有機率掉落相應的怪物靈魂.此增益可與龍研武器自帶的增益疊加.
 description.enchantment.damage.endermen=對終界生物造成更多傷害並阻止其瞬移.
 description.enchantment.damage.radioactivity=為你的武器或護甲施加輻射,讓你的敵人或玩家痛苦不堪.
 description.gadomancy.enchantment.revealer=頭盔附魔.可以看到靈氣節點,類似神秘時代的揭示之護目鏡.
-description.enchantment.projectred.expansion.fuel_efficiency=使噴氣揹包具有更高的燃料效率.
+description.enchantment.projectred.expansion.fuel_efficiency=使噴氣背包具有更高的燃料效率.
 description.villager.profession.farmer=農民
 description.villager.profession.librarian=圖書管理員
 description.villager.profession.priest=牧師

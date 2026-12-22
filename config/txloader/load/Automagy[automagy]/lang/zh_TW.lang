@@ -298,7 +298,7 @@ Automagy.research_page.FINICALMAW.1=透過在饕餮之口的基礎上做些改�
 
 Automagy.research_name.AUTOHANDMIRROR=饕餮手鏡
 Automagy.research_text.AUTOHANDMIRROR=圓石饕客
-Automagy.research_page.AUTOHANDMIRROR.1=透過將深究之口與魔法手鏡相結合，你創造出了一個能自動將你拾取的物品傳入魔鏡網路的工具。<BR>手持鏡子右擊就能將物品手動放入其中，或者裝入符文名單來配置自動的行為。手鏡最多可以裝入兩張名單。<BR>只有被名單指定的物品才能自動傳輸（即便黑名單也是如此）。黑名單需要指定數量。這種情況下，手鏡會保留揹包中指定量的物品
+Automagy.research_page.AUTOHANDMIRROR.1=透過將深究之口與魔法手鏡相結合，你創造出了一個能自動將你拾取的物品傳入魔鏡網路的工具。<BR>手持鏡子右擊就能將物品手動放入其中，或者裝入符文名單來配置自動的行為。手鏡最多可以裝入兩張名單。<BR>只有被名單指定的物品才能自動傳輸（即便黑名單也是如此）。黑名單需要指定數量。這種情況下，手鏡會保留背包中指定量的物品
 Automagy.research_page.AUTOHANDMIRROR.2=（超出的部分則會取走）。<BR>饕餮手鏡應與一面魔鏡相連，就像普通魔法手鏡所做的那樣。一旦連接完成，符文名單就不能放入了。
 
 Automagy.research_name.CRYSTALBRAIN=水晶之腦
@@ -472,7 +472,7 @@ Automagy.research_page.FOCUSCRAFTING.STAFF=§l        §n魔杖§r<BR>儘管這�
 
 Automagy.research_name.FOCUSCRAFTING_UPGRADE=核心升級
 Automagy.research_text.FOCUSCRAFTING_UPGRADE=如此方便
-Automagy.research_page.FOCUSCRAFTING_UPGRADE.1=有了核心鑲飾臺，現在你能拓展合成核心的能力了。<BR>§l無償：§r 這項升級使得核心的基本執行不消耗Vis。（開啟合成欄以及合成物品時都不會消耗額外的魔力。）<BR>§l儲存：§r 在使用這種升級的核心合成之後，合成欄內留下的任何物品都會被儲存在與核心相連的異次元中。<BR>§l置換：§r 有此項升級的核心在使用者需要時會自動裝上法杖。無論核心是在揹包還是手袋中都可以生效。
+Automagy.research_page.FOCUSCRAFTING_UPGRADE.1=有了核心鑲飾臺，現在你能拓展合成核心的能力了。<BR>§l無償：§r 這項升級使得核心的基本執行不消耗Vis。（開啟合成欄以及合成物品時都不會消耗額外的魔力。）<BR>§l儲存：§r 在使用這種升級的核心合成之後，合成欄內留下的任何物品都會被儲存在與核心相連的異次元中。<BR>§l置換：§r 有此項升級的核心在使用者需要時會自動裝上法杖。無論核心是在背包還是手袋中都可以生效。
 Automagy.research_page.FOCUSCRAFTING_UPGRADE.2=（只要按下核心所對應的鍵位就可以自動安裝。）
 
 Automagy.research_name.VISHROOMSOUP=毒菇湯
@@ -647,7 +647,7 @@ Automagy.gui.filter.textFilterTooltip=用於過濾左側設定的物品\n你可�
 Automagy.gui.eagerChest.give=給
 Automagy.gui.eagerChest.take=取
 Automagy.gui.eagerChest.trade=開啟時與我交換
-Automagy.gui.eagerChest.quantityResult.giveWhitelist.1=填充存取者揹包至
+Automagy.gui.eagerChest.quantityResult.giveWhitelist.1=填充存取者背包至
 Automagy.gui.eagerChest.quantityResult.giveWhitelist.2=指定數量
 Automagy.gui.eagerChest.quantityResult.giveBlacklist.1=保留數量
 Automagy.gui.eagerChest.quantityResult.giveBlacklist.2=在箱內
@@ -707,7 +707,7 @@ Automagy.focus.upgrade.gratis.text=該升級使核心的基礎操作不消耗Vis
 Automagy.focus.upgrade.storage.name=儲存
 Automagy.focus.upgrade.storage.text=使用該升級的核心合成後,留在合成欄內的一切物品都會被儲存在與核心相連的異次元之中.
 Automagy.focus.upgrade.transposing.name=置換
-Automagy.focus.upgrade.transposing.text=有此項升級的核心在使用者需要時會自動裝上法杖.無論核心是在揹包還是手袋中都可以生效.(只要按下核心所對應的鍵位就可以自動安裝.)
+Automagy.focus.upgrade.transposing.text=有此項升級的核心在使用者需要時會自動裝上法杖.無論核心是在背包還是手袋中都可以生效.(只要按下核心所對應的鍵位就可以自動安裝.)
 
 # Key bindings
 Automagy.key.focusCrafting=法杖核心:合成

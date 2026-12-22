@@ -159,7 +159,7 @@ item.PipeItemsFirewall=物流防火牆管道
 item.PipeItemsFirewall.name=物流防火牆管道
 item.PipeItemsFirewall.tip1=類型：請求過濾器
 item.PipeItemsFirewall.tip2= - 只允許連接'敵對的'網路
-item.PipeItemsFirewall.tip3=   同時只允許特定物品透過
+item.PipeItemsFirewall.tip3=   同時只允許特定物品通過
 
 item.PipeItemsFluidSupplier=物流流體容器補給管道
 item.PipeItemsFluidSupplier.name=物流流體容器補給管道

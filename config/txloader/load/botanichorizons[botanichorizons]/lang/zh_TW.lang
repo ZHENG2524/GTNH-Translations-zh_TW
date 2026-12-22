@@ -17,7 +17,7 @@ tc.research_text.BH_TERRASTEEL=綠色環保
 tc.research_name.BH_ALFHEIM=精靈傳送門
 tc.research_text.BH_ALFHEIM=請注意：非私有維度
 tc.research_name.BH_ALCHEMY_CATALYST=鍊金催化器
-tc.research_text.BH_ALCHEMY_CATALYST=潮人專屬定製
+tc.research_text.BH_ALCHEMY_CATALYST=潮人專屬訂製
 tc.research_name.BH_CONJURATION_CATALYST=煉造催化器
 tc.research_text.BH_CONJURATION_CATALYST=能量=mana*顏色²
 tc.research_name.BH_MANA_PYLON=魔法水晶
@@ -114,7 +114,7 @@ botanichorizons.lexicon.text.multiblockInfo.1=你是否曾覺得&4植物魔法&0
 botanichorizons.lexicon.entry.automatedAlfPortal=人造精靈門
 botanichorizons.lexicon.tagline.automatedAlfPortal=傳送它!
 botanichorizons.lexicon.preview.automatedAlfPortal=構建裝置
-botanichorizons.lexicon.text.automatedAlfPortal.1=&1人造精靈傳送門&0採用先進的工程技術以及神奇的精靈材料，使通往&4亞爾夫海姆&0的連接比你的第一個&1精靈傳送門&0更加穩固。儘管連接仍然太弱，無法讓生物透過，但可以一次傳送多個物品。這也是雙向的，因為&4愛爾文·加爾得&0每次也能送回多達一組物品！
+botanichorizons.lexicon.text.automatedAlfPortal.1=&1人造精靈傳送門&0採用先進的工程技術以及神奇的精靈材料，使通往&4亞爾夫海姆&0的連接比你的第一個&1精靈傳送門&0更加穩固。儘管連接仍然太弱，無法讓生物通過，但可以一次傳送多個物品。這也是雙向的，因為&4愛爾文·加爾得&0每次也能送回多達一組物品！
 botanichorizons.lexicon.text.automatedAlfPortal.2=然而，這種額外速度是有代價的。以這種方式強化連結需要消耗更多&4魔力&0來維持開啟狀態，並且交換物品還會產生額外的&4魔力&0消耗。&4魔力&0和物品將直接被輸送至控制器。
 
 botanichorizons.lexicon.entry.automatedManaPool=魔力噴泉

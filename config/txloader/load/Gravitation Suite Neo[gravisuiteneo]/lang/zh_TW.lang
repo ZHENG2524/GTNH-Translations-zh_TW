@@ -1,4 +1,4 @@
-item.epiclappack.name=史詩電池揹包
+item.epiclappack.name=史詩電池背包
 item.advDDrill.name=高階鑽頭（MK-I）
 item.advDDrill_level2.name=精英鑽頭（MK-II）
 item.advDDrill_level3.name=世界破碎機（MK-III）
@@ -65,7 +65,7 @@ achievement.gravisuite.powerdrill_craft.desc=製造一把高階電鑽
 achievement.gravisuite.powerdrill_markIII=誰還會需要採石場?
 achievement.gravisuite.powerdrill_markIII.desc=將您的鑽頭一直升級到Tier III
 achievement.gravisuite.epic_lappack=夠用數天的電
-achievement.gravisuite.epic_lappack.desc=使用史詩電池揹包充能你的物品
+achievement.gravisuite.epic_lappack.desc=使用史詩電池背包充能你的物品
 achievement.gravisuite.craft_plasma=終於，武德充盈
 achievement.gravisuite.craft_plasma.desc=製作一門電漿加農炮
 achievement.gravisuite.itsover9000=戰鬥力超過9000！

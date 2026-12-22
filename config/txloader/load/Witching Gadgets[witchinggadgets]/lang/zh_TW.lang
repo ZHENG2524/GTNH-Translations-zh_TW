@@ -431,7 +431,7 @@ witchinggadgets_research_page.ROSEVINE.1=這些帶刺的植物來自某位研究
 witchinggadgets_research_name.SCANCAMERA=神秘相機
 witchinggadgets_research_text.SCANCAMERA=[WG]裡面並沒有小淘氣！
 witchinggadgets_research_page.SCANCAMERA.1=鏡面玻璃的研究顯示，在特定情況下它不會對映影像而是儲存它們。利用這一原理，你就能將旅途中所見之物的掃描資訊存入玻璃板中。之後，再將這些資訊轉移到紙上，就能與其他神秘使分享了。
-witchinggadgets_research_page.SCANCAMERA.2=§l神秘相機§r的用法和魔導透鏡類似。你可以用它來掃描物體，消耗揹包中的§l鏡面玻璃§r以獲取§l成像底片§r。即便是先前掃描過的物體也能再次成像，但只有使用§l成像洗片§r才能獲取研究點數。透過這種方式獲取的點數會受到和透鏡掃描相同的限制。增加所用的紙墨數量可以製作更多的成像副本。
+witchinggadgets_research_page.SCANCAMERA.2=§l神秘相機§r的用法和魔導透鏡類似。你可以用它來掃描物體，消耗背包中的§l鏡面玻璃§r以獲取§l成像底片§r。即便是先前掃描過的物體也能再次成像，但只有使用§l成像洗片§r才能獲取研究點數。透過這種方式獲取的點數會受到和透鏡掃描相同的限制。增加所用的紙墨數量可以製作更多的成像副本。
 #
 #SAUNASTOVE
 witchinggadgets_research_name.SAUNASTOVE=神秘桑拿爐
@@ -510,7 +510,7 @@ witchinggadgets_research_page.GEMCUT_OVAL.1=<IMG>witchinggadgets:textures/gui/re
 #-----------------------#
 witchinggadgets_research_name.WGELDRITCHBASE=邪術研究
 witchinggadgets_research_text.WGELDRITCHBASE=[WG]凝視虛空
-witchinggadgets_research_page.WGELDRITCHBASE.1=你的研究表明虛空金屬是製作工具的絕佳選擇，但它們也能作出強有力的屏障，使得除所有者以外的任何人都無法透過。
+witchinggadgets_research_page.WGELDRITCHBASE.1=你的研究表明虛空金屬是製作工具的絕佳選擇，但它們也能作出強有力的屏障，使得除所有者以外的任何人都無法通過。
 
 #PRIMORDIALGLOVE
 witchinggadgets_research_name.PRIMORDIALGLOVE=元始手套
