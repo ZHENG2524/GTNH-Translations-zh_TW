@@ -1,0 +1,14 @@
+由{aqua:動能}驅動的原始研磨機
+一次研磨最多{color_parallel:16}個物品
+並行數由{color_name:風速}決定
+並行數決定每個配方處理的物品數量
+無論並行數多少，處理時間相同
+使用{color_name:{item:bartworks:BW_SimpleWindMeter}}來測量{color_name:風速}
+轉子可放入{color_name:{item:bartworks:BWRotorBlock}}
+無風或風力過強則無法工作
+{color_speed:12.5%}速度
+{hr}
+{color_parallel:2}並行：{white:低}
+{color_parallel:4}並行：{white:普通}
+{color_parallel:8}並行：{white:較強}
+{color_parallel:16}並行：{white:非常強}

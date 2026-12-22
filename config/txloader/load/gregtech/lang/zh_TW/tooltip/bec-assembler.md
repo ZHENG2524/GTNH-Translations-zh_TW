@@ -1,0 +1,10 @@
+為{gold:{item:gregtech:gt.blockmachines:15757}}提供奈米蜂群、能量和凝聚態物質。
+奈米蜂群必須儲存在{gold:{item:gregtech:gt.blockmachines:9415}}中。
+不同類型的奈米蜂群可以混合使用，但有效等級將以所有提供的奈米蜂群中的{underline:最低等級}為準。
+一次最多只能提供{gold:{var:max-nanites}}個奈米蜂群，多餘的奈米蜂群將被忽略。
+{dark_gray:{hr}}
+若{gold:{item:gregtech:gt.blockmachines:15757}}請求的能量超出觀測陣列的供應上限，其運作將會中斷。
+配方的凝聚態物質可在製作過程中的任何時間提供。
+若製作結束時仍未提供凝聚態物質，配方將執行失敗。
+若網路中存在配方未請求的凝聚態物質，則製作速度將會降低。
+傳送節點執行時，若網路中存在超過{red:3}種未被請求的凝聚態物質，製作將{red:{underline:立即失敗}}。

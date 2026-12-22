@@ -1,0 +1,13 @@
+有兩種模式：{color_mode:精密}與{color_mode:常規}
+{hr}
+{color_mode:精密模式}下解鎖組裝精密元件的能力
+{color_name:機械方塊等級}決定最大配方等級
+{hr}
+{color_mode:常規模式}支援標準的組裝配方
+{color_name:精密機械方塊}的等級決定了{color_parallel:並行}的數量
+{green:不精密}/{blue:Mk-I}/{light_purple:Mk-II}/{gold:Mk-III}/{red:Mk-IV}->{green:16}/{blue:32}/{light_purple:64}/{gold:128}/{red:256}並行
+{lang-eval:GT5U.MBTT.Speed.Base:{var:speed}}
+{hr}
+{color_name:機械方塊}等級限制了機器工作的{color_name:電壓}，{dark_red:{underline:UHV}}級機械方塊解鎖所有等級
+使用{color_name:螺絲刀}切換模式
+{blue:誤差不超過7nm}

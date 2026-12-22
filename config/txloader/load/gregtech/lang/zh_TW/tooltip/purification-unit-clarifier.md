@@ -1,0 +1,9 @@
+{aqua:{bold:淨水等級：}}{color_tier:{var:tier}}
+需要用{color_name:{item:gregtech:gt.metaitem.01:32708}}將其連接到淨水廠才能進行工作
+{hr}
+輸入匯流排中必須放入{color_key:{var:filter}}才能工作
+每次工作有{color_misc:{var:filter_chance}%}的機率損壞過濾器
+{hr}
+{aqua:{italic:獲得淨化水的第一步是使用大規模物理過濾來濾除宏觀汙染物。}}
+{aqua:{italic:隨著被濾除的汙染物增加，濾網的功效將會下降。}}
+{aqua:{italic:所以要保證澄清器的高效工作，必須持續更換濾網。}}
