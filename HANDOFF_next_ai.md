@@ -5,7 +5,8 @@
 
 ## 目前現況
 
-- **語言檔基準**：GTNH **2.9.0**／GregTech **5.09.54.265**，共 303 個 `.lang` 檔、約 17.2 萬條與 `config/InGameInfoXML/InGameInfo_zh_TW.xml`（含 2.9.0 新增字串及 GTNH Planner／GTNH Customizer／VeinMiner 覆蓋）。另有 188 份機器提示（`load/gregtech/lang/zh_TW/tooltip/`）與 370 頁指南（`load/<modid>/guidenh/_zh_tw/`）。
+- **語言檔基準**：GTNH **2.9.0**／GregTech **5.09.54.265**，共 303 個 `.lang` 檔、約 17.2 萬條與 `config/InGameInfoXML/InGameInfo_zh_TW.xml`（含 2.9.0 新增字串及 GTNH Planner／GTNH Customizer／VeinMiner 覆蓋）。
+- **Markdown 檔**：188 份機器提示（`load/gregtech/lang/zh_TW/tooltip/`）與 370 頁指南（`load/<modid>/guidenh/_zh_tw/`）。
 - **2.9.0 讀取來源**：GregTech 多數文字改讀模組語言檔，`GregTech_zh_TW.lang` 只剩少數 key 有作用；多行機器提示改讀 Markdown。
 - **工具鏈狀態**：已於 2026-11-29 重構為版本無關的統一 CLI（`tools/gtnh_tw.py`）與資料驅動規則集（`tools/rules/terms.json`），零外部相依，可直接對接 GTNH 2.9.0 及後續版本。
 - **已完成範圍**：
