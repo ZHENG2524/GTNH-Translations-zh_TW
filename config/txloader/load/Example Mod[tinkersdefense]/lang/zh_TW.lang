@@ -12,7 +12,7 @@ material.queensgold=女王之金
 item.DogbeariumIngot.name=多格比合金錠
 tile.DogbeariumBlock.name=多格比合金塊
 tile.MoltenDogbearium.name=熔融多格比合金
-material.dogbearium=多格比合金
+material.dogbearium=多格比合金錠
 material.dogbearium.ability=鋸齒
 
 tile.CrestMount.name=紋章坐騎

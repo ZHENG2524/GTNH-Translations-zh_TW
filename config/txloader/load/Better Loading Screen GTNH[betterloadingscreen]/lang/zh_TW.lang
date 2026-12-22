@@ -10,7 +10,7 @@ betterloadingscreen.loading=載入中
 
 alexiillib.gui.contributors=參與者
 alexiillib.gui.commits=歷史變更日誌
-alexiillib.gui.connectExternallyDisabled=外部連線已禁用，因此無法獲取參與者列表和變更日誌。
+alexiillib.gui.connectExternallyDisabled=外部連接已禁用，因此無法獲取參與者列表和變更日誌。
 
 alexiillib.config.title=主配置檔案
 alexiillib.config.button=編輯主要配置

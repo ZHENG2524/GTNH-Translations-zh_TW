@@ -70,7 +70,7 @@ option.wawla.pets.cooldown=是否顯示產仔冷卻時間
 option.wawla.pets.age=是否顯示成年時間
 option.wawla.pets.sitting=是否顯示寵物待命
 option.wawla.showMobArmor=是否顯示顯示怪物護甲值
-option.wawla.harvest.showProgress=是否顯示方塊破壞程序
+option.wawla.harvest.showProgress=是否顯示方塊破壞進度
 option.wawla.tnt.fuse=是否顯示TNT爆炸時間
 option.wawla.showProfession=是否顯示村民職業
 option.wawla.bed.sleepable=是否顯示床狀態
@@ -289,7 +289,7 @@ description.enchantment.wg.gemstoneBrittle=為切割出的寶石注入脆性.
 description.enchantment.wg.gemstonePotency=為切割出的寶石注入更多效力.
 description.enchantment.wg.invisibleGear=此附魔的第一級可在玩家隱身時讓裝備隱形,而第二級可以讓裝備永久隱形.
 description.enchantment.wg.rideProtect=當有東西跳到你頭上的時候移動會變得困難.將此附魔賦予你的頭盔就能解決這個問題.每個試圖跳到你頭上的傢伙都會被甩下來並受到傷害.
-description.enchantment.wg.soulbound=附魔有靈魂繫結的物品/工具/裝備在玩家死亡後仍然留在物品欄中,不會掉落.
+description.enchantment.wg.soulbound=附魔有靈魂綁定的物品/工具/裝備在玩家死亡後仍然留在物品欄中,不會掉落.
 description.enchantment.wg.stealth=將此附魔賦予你的靴子或護腿,在蹲下時有機率不被發現.這個機率每級提升10%,但如果你在目標的視野內,此機率會減少10%.一旦被發現,將通知半徑5格內的所有敵人.
 description.enchantment.wg.unveiling=此附魔可賦予揭示之護目鏡或其他具有相同功能的頭部裝備. 裝備帶有揭示附魔的物品時,你可以看到處於隱身狀態的生物.此外,可使他人的幻影附魔無效,而幽靈斗篷的使用者會更加顯眼.
 
@@ -301,7 +301,7 @@ description.enchantment.nightVision=裝備有夜視附魔的物品時,可獲得�
 #EnderIO Enchantments
 description.enchantment.autosmelt=使用帶有此附魔的物品開採方塊時,會直接掉落該方塊的熔爐產物.
 description.enchantment.xpboost=此附魔可按比例提升殺怪/玩家或開採方塊掉落的經驗. 
-description.enchantment.enderio.soulBound=附魔有靈魂繫結的物品/工具/裝備在玩家死亡後仍然留在物品欄中,不會掉落.
+description.enchantment.enderio.soulBound=附魔有靈魂綁定的物品/工具/裝備在玩家死亡後仍然留在物品欄中,不會掉落.
 
 #EnderZoo Enchantments
 description.enchantment.enderzoo.witherArrow=擊中後施加5秒凋零效果.

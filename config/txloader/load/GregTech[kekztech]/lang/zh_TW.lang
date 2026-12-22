@@ -78,7 +78,7 @@ tc.research_name.THAUMIUMREINFORCEDJAR=神秘源質罐子
 tc.research_text.THAUMIUMREINFORCEDJAR=略好的罐子
 # Lore text for the research pages
 kekztech.research_page.THAUMIUMREINFORCEDJAR.0=你曾聽你的神秘使夥伴談起過數字化源質儲存的便利。<BR><BR>為高階注魔儲存足夠的源質，你現在面臨著同樣的問題。但是這些源質罐子實在太討人喜歡了，你甚至沒有考慮用某種更緊湊的技術結構來代替它們。<BR><BR>隨著研究的深入，你發現有了一層厚厚的神秘錠內襯，罐子的容量可以變為原來的4倍。要是有充足的時間，你相信還有更好的解決方式。
-kekztech.research_page.THAUMIUMREINFORCEDJAR.1=在如此狹小的空間中壓縮這麼多的源質會導致一些不穩定性。所以撿起這種加強罐子可能是個糟糕的主意……<BR><BR>可以想象，如果有某種材料比鑽石，或比目前為止你所見過的任何其他神秘金屬更堅硬的話，以此製成的源質罐子一定能給你驚喜。
+kekztech.research_page.THAUMIUMREINFORCEDJAR.1=在如此狹小的空間中壓縮這麼多的源質會導致一些不穩定性。所以撿起這種加強罐子可能是個糟糕的主意……<BR><BR>可以想像，如果有某種材料比鑽石，或比目前為止你所見過的任何其他神秘金屬更堅硬的話，以此製成的源質罐子一定能給你驚喜。
 
 # -------- Ichor Jar: Block
 tile.kekztech_ichorjar_block.name=靈液源質罐子
@@ -138,7 +138,7 @@ tooltip.kekztech.tfft.power_draw=能量消耗：§9%d§7 EU/t
 tooltip.kekztech.wrong=提醒：KekzTech配方僅在GTNH中測試有效！\n若出現錯誤，此物品作為佔位符使用。\n若在GTNH中發現此物品，可提交至：\nhttps://github.com/kekzdealer/KekzTech
 
 # -------- InfoData
-kekztech.infodata.operational_data=§e運算元據:§r
+kekztech.infodata.operational_data=§e運作資料:§r
 kekztech.infodata.multi.maintenance_status=維護狀態：%s
 kekztech.infodata.multi.maintenance_status.ok=維護狀態：§a工作正常§r
 kekztech.infodata.multi.maintenance_status.bad=維護狀態：§c存在故障§r

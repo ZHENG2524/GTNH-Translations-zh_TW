@@ -142,7 +142,7 @@ gt.blockcasings.ig.2.desc0=強化太空電梯的結構
 gt.blockcasings.ig.2.desc1=外觀看上去也不錯!
 tile.SpaceElevatorCable.name=太空電梯線纜
 gt.blockcasings.ig.cable.name=太空電梯線纜
-gt.blockcasings.ig.cable.desc0=連線配重與基座
+gt.blockcasings.ig.cable.desc0=連接配重與基座
 gt.blockcasings.ig.cable.desc1=希望這東西不會斷
 gt.blockcasingsSEMotor.name=太空電梯加速軌道
 gt.blockcasings.ig.motor.t1.name=太空電梯加速軌道 Mk-I
@@ -188,7 +188,7 @@ ig.text.noproject=請選擇專案
 ig.text.finishedproject=專案已完成,請選擇一項升級.
 ig.text.nolocation=請選擇位置
 ig.button.travel=啟程
-ig.button.extension=擴充套件
+ig.button.extension=擴充
 ig.button.projects=專案
 
 # Planetary Gas Siphon
@@ -234,7 +234,7 @@ gt.blockmachines.multimachine.ig.elevator.gui.ready=準備執行.
 gt.blockmachines.multimachine.ig.elevator.gui.noRecipe=未執行.
 gt.blockmachines.multimachine.ig.elevator.gui.recipe=執行中.
 gt.blockmachines.multimachine.ig.elevator.gui.config=配置：
-gt.blockmachines.multimachine.ig.elevator.gui.notConnected=未連線到太空電梯。
+gt.blockmachines.multimachine.ig.elevator.gui.notConnected=未連接到太空電梯。
 
 # Module Base
 gt.blockmachines.module.name=太空電梯模組
@@ -329,12 +329,12 @@ ig.siphon.structure.ReboltedRhodiumPalladiumCasing=強化鍍銠鈀機械方塊
 ig.elevator.structure.ProjectModule=專案模組
 ig.elevator.structure.Motor=太空電梯加速軌道
 ig.elevator.structure.FrameNeutronium=中子框架
-ig.elevator.structure.Parametrizer=引數儀
+ig.elevator.structure.Parametrizer=參數儀
 ig.elevator.structure.DataInputHatch=光學接收介面
 ig.elevator.structure.AnyBaseCasingWithHintNumber1=任意帶有提示方塊[1]的太空電梯基座機械方塊
 ig.elevator.structure.AnyBaseCasingWithHintNumber2=任意帶有提示方塊[2]的太空電梯基座機械方塊
 ig.elevator.structure.AnyBaseCasingWithHintNumber3=任意帶有提示方塊[3]的太空電梯基座機械方塊
-ig.elevator.structure.SwitchToExtended=啟用控制器中的結構擴充套件
+ig.elevator.structure.SwitchToExtended=啟用控制器中的結構擴充
 ig.elevator.structure.SharedPower=從基座接收能量
 ig.elevator.structure.SharedResources=從基座接收能量，電漿和算力
 ig.structure.contributors=貢獻者
@@ -435,7 +435,7 @@ gt.blockcasingsSEMotor.3.name=太空電梯加速軌道 Mk-IV
 gt.blockcasingsSEMotor.4.name=太空電梯加速軌道 Mk-V
 
 # info data
-ig.infodata.hdr.operational_data=§5運算元據：§r
+ig.infodata.hdr.operational_data=§5運作資料：§r
 ig.infodata.maintenance.ok=維護狀態：§a工作正常§r
 ig.infodata.maintenance.problems=維護狀態：§c存在故障§r
 ig.infodata.dyson_swarm.modules.fmt=模組：§e%s§r
@@ -453,7 +453,7 @@ gt.blockmachines.planetarygassiphon.name=行星氣體鑽機
 gt.blockmachines.projectmoduleassemblert1.name=太空組裝模組 Mk-I
 gt.blockmachines.projectmoduleassemblert2.name=太空組裝模組 Mk-II
 gt.blockmachines.projectmoduleassemblert3.name=太空組裝模組 Mk-III
-gt.blockmachines.projectmodulemanager.name=太空組裝模組 Mk-I
+gt.blockmachines.projectmodulemanager.name=太空專案管理器
 gt.blockmachines.projectmoduleminert1.name=太空採礦模組 Mk-I
 gt.blockmachines.projectmoduleminert2.name=太空採礦模組 Mk-II
 gt.blockmachines.projectmoduleminert3.name=太空採礦模組 Mk-III

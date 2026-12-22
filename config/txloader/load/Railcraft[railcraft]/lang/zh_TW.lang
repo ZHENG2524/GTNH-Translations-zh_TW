@@ -46,7 +46,7 @@ death.railcraft.bore.2=%s試圖螳臂當車
 death.railcraft.bore.3=%s被碾碎了
 death.railcraft.bore.4=%s認為自己比約翰·亨利還厲害
 death.railcraft.bore.5=%s陷入了進退維谷的境地
-death.railcraft.bore.6=%s擋在了時代的程序上
+death.railcraft.bore.6=%s擋在了時代的進程上
 
 death.railcraft.crusher.1=%s在重型機械邊失足
 death.railcraft.crusher.2=%s並非鋼鐵之軀，他和我們其他人一樣被碾碎了
@@ -128,12 +128,12 @@ item.railcraft.armor.steel.legs.name=鋼護腿
 item.railcraft.armor.steel.plate.name=鋼胸甲
 
 item.railcraft.backpack.apothecary.t1.name=藥劑師揹包
-item.railcraft.backpack.apothecary.t2.name=編織的藥劑師揹包
+item.railcraft.backpack.apothecary.t2.name=藥劑師編織揹包
 item.railcraft.backpack.iceman.t1.name=冰原旅者揹包
-item.railcraft.backpack.iceman.t2.name=編織的冰原旅者揹包
+item.railcraft.backpack.iceman.t2.name=冰原旅者編織揹包
 item.railcraft.backpack.tip=Railcraft.Inc出品,必屬精品.
 item.railcraft.backpack.trackman.t1.name=鐵路工揹包
-item.railcraft.backpack.trackman.t2.name=編織的鐵路工揹包
+item.railcraft.backpack.trackman.t2.name=鐵路工編織揹包
 
 item.railcraft.borehead.diamond.name=鑽石鑽頭
 item.railcraft.borehead.iron.name=鐵鑽頭
@@ -276,7 +276,7 @@ item.railcraft.tool.notepad.tip=§o右擊以貼上，Shift+右擊以複製\n§oS
 item.railcraft.tool.signal.label.name=訊號標籤
 item.railcraft.tool.signal.label.tip=§9- 在鐵砧中重新命名 -\n§oShift+右擊\n§o以命名訊號或訊號盒
 item.railcraft.tool.signal.tuner.name=訊號調諧器
-item.railcraft.tool.signal.tuner.tip=用於連線控制器與接收器
+item.railcraft.tool.signal.tuner.tip=用於連接控制器與接收器
 item.railcraft.tool.steel.axe.name=鋼斧
 item.railcraft.tool.steel.hoe.name=鋼鋤
 item.railcraft.tool.steel.pickaxe.name=鋼鎬
@@ -284,7 +284,7 @@ item.railcraft.tool.steel.shears.name=鋼剪刀
 item.railcraft.tool.steel.shovel.name=鋼鏟
 item.railcraft.tool.steel.sword.name=鋼劍
 item.railcraft.tool.surveyor.name=訊號域監測儀
-item.railcraft.tool.surveyor.tip=用於連線訊號方塊
+item.railcraft.tool.surveyor.tip=用於連接訊號方塊
 item.railcraft.tool.whistle.tuner.name=鳴笛調諧器
 
 
@@ -481,7 +481,7 @@ railcraft.gui.liquid.loader.immediate.tip=如果沒有液體被移動\n則發出
 railcraft.gui.liquid.loader.immediate=空載發車
 railcraft.gui.liquid.loader.manual.tip=從不發出紅石
 railcraft.gui.liquid.loader.manual=手動
-railcraft.gui.liquid.unloader.empty.tip=駐車，直到\n完全解除安裝
+railcraft.gui.liquid.unloader.empty.tip=駐車，直到\n完全卸載
 railcraft.gui.liquid.unloader.empty=空
 railcraft.gui.liquid.unloader.immediate.tip=如果沒有液體被移動\n則發出紅石訊號
 railcraft.gui.liquid.unloader.immediate=直接發車
@@ -496,9 +496,9 @@ railcraft.gui.locomotive.electric.tip.button.mode.shutdown=關閉電車.
 railcraft.gui.locomotive.steam.tip.button.mode.idle=機車會持續消耗燃料\n來保持熱量.\n如果列車停駐於軌道上,\n它將處於空閒狀態.
 railcraft.gui.locomotive.steam.tip.button.mode.running=執行列車.
 railcraft.gui.locomotive.steam.tip.button.mode.shutdown=關閉機車.\n 暫停一切運動,且\n開始進行冷卻.\n這個過程會花一點時間.
-railcraft.gui.locomotive.tip.button.locked=該車已經被\n{owner}繫結,\n 它只接受op或者繫結人的\n車票.
+railcraft.gui.locomotive.tip.button.locked=該車已經被\n{owner}綁定,\n 它只接受op或者綁定人的\n車票.
 railcraft.gui.locomotive.tip.button.private=該車為{owner}私人所有.\n 僅受op或它的主人控制.
-railcraft.gui.locomotive.tip.button.unlocked=點選來繫結列車.\n繫結後,它只接受op或者\n你的車票.
+railcraft.gui.locomotive.tip.button.unlocked=點選來綁定列車.\n綁定後,它只接受op或者\n你的車票.
 railcraft.gui.locomotive.tip.item.emblem=§o徽章:§r @s
 railcraft.gui.locomotive.tip.item.model.default=預設模板
 railcraft.gui.locomotive.tip.item.model=§o模板:§r @s
@@ -523,8 +523,8 @@ railcraft.gui.routing.logic.unrecognized.keyword=未識別關鍵字
 railcraft.gui.routing.slot.label=路由表
 railcraft.gui.routing.table.editor=由@s最後編輯
 railcraft.gui.routing.table.manual.numPages=11
-railcraft.gui.routing.table.manual.page1=列車時刻表，在放入路由探測器或轉轍器中時，定義了一組匹配過往機車的規則。你可以用一套簡單的邏輯語法定義出任意複雜度的控制規則。這套語法使用字首表示式——運算子需要放在運算物件之前。每行限使用一個關鍵字。若沒有指定運算子，則預設使用OR。在工作台放置多個列車時刻表可以複製其內容。
-railcraft.gui.routing.table.manual.page2=運算子關鍵字：\n   AND - 二元運算子，要求兩個運算物件均為真。\n   OR - 二元運算子，要求至少一個運算物件為真。\n   NOT - 一元運算子，反轉運算物件的真值。
+railcraft.gui.routing.table.manual.page1=列車時刻表，在放入路由探測器或轉轍器中時，定義了一組匹配過往機車的規則。你可以用一套簡單的邏輯語法定義出任意複雜度的控制規則。這套語法使用字首表示式——運算子需要放在運算對象之前。每行限使用一個關鍵字。若沒有指定運算子，則預設使用OR。在工作台放置多個列車時刻表可以複製其內容。
+railcraft.gui.routing.table.manual.page2=運算子關鍵字：\n   AND - 二元運算子，要求兩個運算對象均為真。\n   OR - 二元運算子，要求至少一個運算對象為真。\n   NOT - 一元運算子，反轉運算對象的真值。
 railcraft.gui.routing.table.manual.page3=條件關鍵字：\n   Dest=<字串>\n      若機車的目的地字串以這條字串開頭，\n      則條件為真。\n      “Dest=null”將匹配沒有目的地的礦車。\n   Owner=<使用者名稱>\n      若機車屬於該名稱的玩家，則條件為真。
 railcraft.gui.routing.table.manual.page4=條件關鍵字：\n   Name=<實體名>\n      若礦車的名稱與此相同，則條件為真。\n      “Name=null”將匹配沒有自定義名稱的礦車。\n   Type=<modid:物品名稱>\n      若與礦車物品名稱相同，則條件為真。
 railcraft.gui.routing.table.manual.page5=條件關鍵字：\n   Riding=<乘客名>\n      若列車被此玩家乘坐，則條件為真。\n   Ridden=<true/false>\n      若列車被玩家乘坐，則條件為真。
@@ -532,7 +532,7 @@ railcraft.gui.routing.table.manual.page6=條件關鍵字：\n   Color=<車身色
 railcraft.gui.routing.table.manual.page7=條件關鍵字：\n   Redstone=<true/false>\n      若路由方塊被紅石充能，則條件為真。
 railcraft.gui.routing.table.manual.page8=條件關鍵字：\n   Loco=<類型>\n      若機車類型與其相符，則條件為真。\n      可用類型（請鍵入英文）：\n         electric[電力]、steam[蒸汽]、none[無]\n      使用“none”時，條件僅在沒有機車時為真。
 railcraft.gui.routing.table.manual.page9=指令碼範例：\n   Dest=TheFarLands\n   Color=Black,Red\n   AND\n   NOT\n   Owner=RichardG\n   Dest=SecretHideout/OceanEntrance
-railcraft.gui.routing.table.manual.page10=執行結果：\n   上一頁的示例會匹配\n      以“TheFarLands/Milliways”為目的地\n   或\n      車身色為黑、底盤色為紅\n   或\n      以“SecretHideout/OceanEntrance”\n      為目的地，且擁有者不是RichardG\n   的機車。
+railcraft.gui.routing.table.manual.page10=執行結果：\n   上一頁的範例會匹配\n      以“TheFarLands/Milliways”為目的地\n   或\n      車身色為黑、底盤色為紅\n   或\n      以“SecretHideout/OceanEntrance”\n      為目的地，且擁有者不是RichardG\n   的機車。
 railcraft.gui.routing.table.manual.page11=正規表示式：\n   某些條件關鍵字支援正規表示式。\n   要使用正規表示式，需要在“=”前新增一個“?”。\n   語法參同標準的java正規表示式語法。\n支援正規表示式的條件關鍵字：\n   Dest、Name\n範例：\n   Dest?=.*Hill
 railcraft.gui.routing.table.manual.title=路由手冊
 railcraft.gui.routing.table.name=名稱
@@ -573,9 +573,9 @@ railcraft.gui.tank.water=集水器
 
 railcraft.gui.ticks=刻
 
-railcraft.gui.tip.button.lock.locked=該裝置被\n{owner}繫結,\n它只接受其擁有者或op的操作.
+railcraft.gui.tip.button.lock.locked=該裝置被\n{owner}綁定,\n它只接受其擁有者或op的操作.
 railcraft.gui.tip.button.lock.notowner=你不是這臺裝置\n的主人.它屬於{owner}.
-railcraft.gui.tip.button.lock.unlocked=點選來繫結裝置.\n繫結後,它只接受你或者op的操作. 
+railcraft.gui.tip.button.lock.unlocked=點選來綁定裝置.\n綁定後,它只接受你或者op的操作. 
 
 railcraft.gui.track.embarking.radius=半徑
 railcraft.gui.track.mode.change=切換為@s模式
@@ -759,7 +759,7 @@ tile.railcraft.machine.alpha.anchor.world.name=世界錨
 tile.railcraft.machine.alpha.blast.furnace.name=高階焦爐磚塊
 tile.railcraft.machine.alpha.blast.furnace.tip=多方塊結構：3x4x3（中空）
 tile.railcraft.machine.alpha.coke.oven.name=焦爐磚塊
-tile.railcraft.machine.alpha.coke.oven.tip=多方塊結構：3x3x3（中空）
+tile.railcraft.machine.alpha.coke.oven.tip=§c已棄用 - 將在下一個主要更新中移除§r\n多方塊結構：3x3x3（中空）
 tile.railcraft.machine.alpha.feed.station.name=飼育站
 tile.railcraft.machine.alpha.rock.crusher.name=碎石機
 tile.railcraft.machine.alpha.rock.crusher.tip=多方塊結構：3x2x2
@@ -804,13 +804,13 @@ tile.railcraft.machine.beta.tank.iron.wall.tip=多方塊結構：可變尺寸，
 tile.railcraft.machine.beta.tank.steel.gauge.name=鋼質蓄水器量計
 tile.railcraft.machine.beta.tank.steel.gauge.tip=多方塊結構：中空，尺寸可變\n可用高度：4、5、6、7、8\n可用長寬：3、5、7、9\n每方塊容量為32桶
 tile.railcraft.machine.beta.tank.steel.valve.name=鋼質蓄水器閥門
-tile.railcraft.machine.beta.tank.steel.valve.tip=多方塊結構：位於底部兩層時才能輸出液體.\n每方塊容量為32桶
+tile.railcraft.machine.beta.tank.steel.valve.tip=多方塊結構：位於底部兩層時才能輸出液體。\n每方塊容量為32桶\n從底面自動輸出\n自動輸出速率為1000L/t
 tile.railcraft.machine.beta.tank.steel.wall.name=鋼質蓄水器壁板
 tile.railcraft.machine.beta.tank.steel.wall.tip=多方塊結構：中空，尺寸可變\n可用高度：4、5、6、7、8\n可用長寬：3、5、7、9\n每方塊容量為32桶
 
 tile.railcraft.machine.delta.name=電力分路線纜
 tile.railcraft.machine.delta.wire.name=電力分路線纜
-tile.railcraft.machine.delta.wire.tip=跨距連線電軌\n配合線纜支撐框架可放置於軌道下方
+tile.railcraft.machine.delta.wire.tip=跨距連接電軌\n配合線纜支撐框架可放置於軌道下方
 
 tile.railcraft.machine.epsilon.name=機器
 tile.railcraft.machine.epsilon.admin.steam.producer.name=管理員蒸汽供給單元
@@ -840,16 +840,16 @@ tile.railcraft.machine.gamma.loader.item.name=物品裝載機
 tile.railcraft.machine.gamma.loader.item.tip=為礦車裝載物品\n§o§c- 需要放置在軌道上方 -
 tile.railcraft.machine.gamma.loader.liquid.name=流體裝載機
 tile.railcraft.machine.gamma.loader.liquid.tip=為礦車裝載流體\n§o§c- 需要放置在軌道上方1-2格 -
-tile.railcraft.machine.gamma.unloader.energy.name=能量解除安裝機
-tile.railcraft.machine.gamma.unloader.energy.tip=為IC2能量運輸礦車解除安裝電力\n§o§9- 用撬棍敲擊以切換方向 -\n§o§c- 僅限IC2電力
-tile.railcraft.machine.gamma.unloader.rf.name=RF能量解除安裝機
-tile.railcraft.machine.gamma.unloader.rf.tip=從RF儲能車解除安裝能量\n§o§9- 用撬棍敲擊以切換方向 -\n§o§c- 只輸出RF能量
-tile.railcraft.machine.gamma.unloader.item.advanced.name=高階物品解除安裝機
-tile.railcraft.machine.gamma.unloader.item.advanced.tip=為礦車解除安裝物品\n§o§9- 用撬棍敲擊以切換方向 -
-tile.railcraft.machine.gamma.unloader.item.name=物品解除安裝機
-tile.railcraft.machine.gamma.unloader.item.tip=為礦車解除安裝物品\n§o§c- 需要放置在軌道下方 -
-tile.railcraft.machine.gamma.unloader.liquid.name=流體解除安裝機
-tile.railcraft.machine.gamma.unloader.liquid.tip=為礦車解除安裝流體\n§o§c- 需要放置在軌道下方 -
+tile.railcraft.machine.gamma.unloader.energy.name=能量卸載機
+tile.railcraft.machine.gamma.unloader.energy.tip=為IC2能量運輸礦車卸載電力\n§o§9- 用撬棍敲擊以切換方向 -\n§o§c- 僅限IC2電力
+tile.railcraft.machine.gamma.unloader.rf.name=RF能量卸載機
+tile.railcraft.machine.gamma.unloader.rf.tip=從RF儲能車卸載能量\n§o§9- 用撬棍敲擊以切換方向 -\n§o§c- 只輸出RF能量
+tile.railcraft.machine.gamma.unloader.item.advanced.name=高階物品卸載機
+tile.railcraft.machine.gamma.unloader.item.advanced.tip=為礦車卸載物品\n§o§9- 用撬棍敲擊以切換方向 -
+tile.railcraft.machine.gamma.unloader.item.name=物品卸載機
+tile.railcraft.machine.gamma.unloader.item.tip=為礦車卸載物品\n§o§c- 需要放置在軌道下方 -
+tile.railcraft.machine.gamma.unloader.liquid.name=流體卸載機
+tile.railcraft.machine.gamma.unloader.liquid.tip=為礦車卸載流體\n§o§c- 需要放置在軌道下方 -
 
 railcraft.gui.tank.aluminium=鋁質蓄水器
 railcraft.gui.tank.stainless=不鏽鋼蓄水器
@@ -974,7 +974,7 @@ tile.railcraft.residual.heat.name=殘餘熱量
 
 tile.railcraft.signal.name=訊號
 tile.railcraft.signal.block.signal.dual.name=雙頭訊號盒
-tile.railcraft.signal.block.signal.dual.tip=檢測訊號盒中的機車\n顯示連線的控制盒的訊號域\n§o§9無線聯動:\n§o§9- 1x訊號盒\n§o§9- 1x控制盒\n§o§9- 1x接收盒\n§o§c相關工具:\n§o§c- 訊號調諧器\n§o§c- 訊號域監測儀
+tile.railcraft.signal.block.signal.dual.tip=檢測訊號盒中的機車\n顯示連接的控制盒的訊號域\n§o§9無線聯動:\n§o§9- 1x訊號盒\n§o§9- 1x控制盒\n§o§9- 1x接收盒\n§o§c相關工具:\n§o§c- 訊號調諧器\n§o§c- 訊號域監測儀
 tile.railcraft.signal.block.signal.name=訊號盒
 tile.railcraft.signal.block.signal.tip=檢測訊號盒中的機車\n§o§9無線聯動:\n§o§9- 1x訊號盒\n§o§9- 1x控制盒\n§o§c相關工具:\n§o§c- 訊號域監測儀
 tile.railcraft.signal.box.analog.name=模擬訊號控制盒
@@ -990,11 +990,11 @@ tile.railcraft.signal.box.interlock.tip=只允許單個訊號透過\n§o§9無�
 tile.railcraft.signal.box.receiver.name=訊號接收盒
 tile.railcraft.signal.box.receiver.tip=監聽控制盒訊號\n§o§9無線聯動: 1x接收盒\n§o§9相鄰聯動: 發射\n§o§9紅石聯動: 發射\n§o§c相關工具:\n§o§c- 訊號調諧器
 tile.railcraft.signal.box.sequencer.name=訊號同步盒
-tile.railcraft.signal.box.sequencer.tip=迴圈透過相鄰方塊\n§o§9相鄰聯動:\n§o§9- 同步盒\n§o§9- 接收 (時鐘)\n§o§9- 發射\n§o§9紅石聯動:\n§o§9- 接收中繼盒 (時鐘)\n§o§9- 發射
+tile.railcraft.signal.box.sequencer.tip=循環透過相鄰方塊\n§o§9相鄰聯動:\n§o§9- 同步盒\n§o§9- 接收 (時鐘)\n§o§9- 發射\n§o§9紅石聯動:\n§o§9- 接收中繼盒 (時鐘)\n§o§9- 發射
 tile.railcraft.signal.distant.dual.name=雙頭遠端訊號
-tile.railcraft.signal.distant.dual.tip=顯示連線的控制盒的訊號域\n§o§9無線聯動: 2x接收盒\n§o§c相關工具:\n§o§c- 訊號調諧器
+tile.railcraft.signal.distant.dual.tip=顯示連接的控制盒的訊號域\n§o§9無線聯動: 2x接收盒\n§o§c相關工具:\n§o§c- 訊號調諧器
 tile.railcraft.signal.distant.name=遠端訊號
-tile.railcraft.signal.distant.tip=顯示連線的控制盒的訊號域\n§o§9無線聯動: 1x接收盒\n§o§c相關工具:\n§o§c- 訊號調諧器
+tile.railcraft.signal.distant.tip=顯示連接的控制盒的訊號域\n§o§9無線聯動: 1x接收盒\n§o§c相關工具:\n§o§c- 訊號調諧器
 tile.railcraft.signal.switch.lever.name=轉轍拉桿
 tile.railcraft.signal.switch.lever.tip=控制相鄰的轉換軌道\n§o§9人工操作
 tile.railcraft.signal.switch.motor.name=轉轍馬達
@@ -1124,7 +1124,7 @@ tile.railcraft.track.buffer.stop.tip=用於軌道盡頭\n§o§9- 透過撬棍敲
 tile.railcraft.track.control.name=控制軌道
 tile.railcraft.track.control.tip=提供輕微的多向加速.\n§o§9- 透過撬棍敲擊來變向 -\n§o§c- 通入紅石訊號亦可變向 -
 tile.railcraft.track.coupler.name=耦合軌道
-tile.railcraft.track.coupler.tip=將經過的車廂連線/分離\n§o§9- 透過撬棍敲擊來切換模式 -\n§o§c- 使用紅石訊號啟用 -
+tile.railcraft.track.coupler.tip=將經過的車廂連接/分離\n§o§9- 透過撬棍敲擊來切換模式 -\n§o§c- 使用紅石訊號啟用 -
 tile.railcraft.track.decoupler.name=去耦軌道
 tile.railcraft.track.detector.direction.name=方向感應軌道
 tile.railcraft.track.detector.direction.tip=車輛經過指定方向時\n發出紅石訊號.\n§o§9- 透過撬棍敲擊來變向 -

@@ -79,7 +79,7 @@ thaumicenergistics.tooltip.button.reset.aspect.description=將左側表格重置
 thaumicenergistics.tooltip.advanced.infusion.provider.working.on=工作模式
 thaumicenergistics.tooltip.advanced.infusion.provider.normal=普通供應器
 thaumicenergistics.tooltip.advanced.infusion.provider.advanced=高階供應器
-thaumicenergistics.tooltip.advanced.infusion.provider.totalbind=共繫結%d個矩陣
+thaumicenergistics.tooltip.advanced.infusion.provider.totalbind=共綁定%d個矩陣
 
 #GUI
 thaumicenergistics.gui.arcane.assembler.title=奧術裝配室
@@ -135,7 +135,7 @@ thaumicenergistics.research_page.TEARCANETERM.1=你已發現將初始源質注�
 # Research Essentia Provider
 tc.research_name.thaumicenergistics.TEESSPROV=源質供應器
 tc.research_text.thaumicenergistics.TEESSPROV=應汝所呼
-thaumicenergistics.research_page.TEESSPROV.1=儘管輸入和輸出匯流排適用於許多工作，它們還缺乏與複雜鍊金裝置相接的靈活性。為了突破這個限制你做出了一個使得這些裝置能直接的從網路中獲取源質的裝置。<BR>使用§l源質供應器§r時就成了項輕鬆的工作。只要將它連線網路和裝置，它就會完成剩下所有的事。<BR>和源質緩衝器相似，它也有少量吸力(8)。
+thaumicenergistics.research_page.TEESSPROV.1=儘管輸入和輸出匯流排適用於許多工作，它們還缺乏與複雜鍊金裝置相接的靈活性。為了突破這個限制你做出了一個使得這些裝置能直接的從網路中獲取源質的裝置。<BR>使用§l源質供應器§r時就成了項輕鬆的工作。只要將它連接網路和裝置，它就會完成剩下所有的事。<BR>和源質緩衝器相似，它也有少量吸力(8)。
 
 # Research Infusion Provider
 tc.research_name.thaumicenergistics.TEINFPROV=注魔供應器
@@ -146,14 +146,14 @@ thaumicenergistics.research_page.TEINFPROV.1=透過研究源質注魔的過程�
 # Research Advanced Infusion Provider
 tc.research_name.thaumicenergistics.TEADVINFPROV=高階注魔供應器
 tc.research_text.thaumicenergistics.TEADVINFPROV=極簡注魔
-thaumicenergistics.research_page.TEADVINFPROV.1=不斷最佳化網路合成自動化時，注魔配方的緩慢速度肯定讓你頭疼了無數次。<BR>§l高階注魔供應器§r能瞬間將所有所需源質注入啟用的注魔祭壇，<BR>並自動按精確數量下單任何缺失的源質。<BR>它可以繫結任意數量的注魔矩陣，水平最遠12格，垂直最遠5格。
+thaumicenergistics.research_page.TEADVINFPROV.1=不斷最佳化網路合成自動化時，注魔配方的緩慢速度肯定讓你頭疼了無數次。<BR>§l高階注魔供應器§r能瞬間將所有所需源質注入啟用的注魔祭壇，<BR>並自動按精確數量下單任何缺失的源質。<BR>它可以綁定任意數量的注魔矩陣，水平最遠12格，垂直最遠5格。
 
 # Research Vis Interface
 tc.research_name.thaumicenergistics.TEVISINT=Vis中繼介面
 tc.research_text.thaumicenergistics.TEVISINT=數位化使用源質魔力
 thaumicenergistics.research_page.TEVISINT.1=發現源質能量網之後，你開始研究將其與數字網路連線的方法。<BR>在細緻觀察要源質在§l源質中繼§r網路中的流動後，你確信自己也能做出一個有著相似功能的數字化裝置。利用數字網路的點對點能力你就可以匯入，傳導源質，併為數字裝置所用，但要儲存源質你還需要進行更深入的研究。
-thaumicenergistics.research_page.TEVISINT.2=要使用§lVis中繼介面§r，只需將其接入數字網路並在其上放置一個Vis中繼器。中繼器的底端必須附在介面上。<BR>若要將其他裝置連線到介面則需§l記憶體卡§r。<BR>用記憶體卡shift右擊介面，之後右擊一個裝置來建立連線。
-thaumicenergistics.research_page.TEVISINT.3=§l連線§r<LINE>§lVis中繼介面§r。構建一個VisP2P通道。<BR>§l奧術合成終端§r。在A.C.T（奧術合成終端）中給法杖充能。<BR>§l奧術裝配室§r。儲存Vis，並用於合成。
+thaumicenergistics.research_page.TEVISINT.2=要使用§lVis中繼介面§r，只需將其接入數字網路並在其上放置一個Vis中繼器。中繼器的底端必須附在介面上。<BR>若要將其他裝置連接到介面則需§l記憶體卡§r。<BR>用記憶體卡shift右擊介面，之後右擊一個裝置來建立連接。
+thaumicenergistics.research_page.TEVISINT.3=§l連接§r<LINE>§lVis中繼介面§r。構建一個VisP2P通道。<BR>§l奧術合成終端§r。在A.C.T（奧術合成終端）中給法杖充能。<BR>§l奧術裝配室§r。儲存Vis，並用於合成。
 
 # Research Iron Gear Box
 tc.research_name.thaumicenergistics.TEIRONGEARBOX=鐵齒輪箱
@@ -174,7 +174,7 @@ thaumicenergistics.research_page.TECERTUSDUPE.1=你現在能用鍊金術複製§
 # Research Knowledge Inscriber + Core
 tc.research_name.thaumicenergistics.TEKNOWLEDGEINSCRIBER=知識記錄儀
 tc.research_text.thaumicenergistics.TEKNOWLEDGEINSCRIBER=魔力模板
-thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.1=做出了§l奧術裝配室§r，你需要告訴它該裝配什麼。你發明瞭一個可儲存有限的奧術配方的裝置。§l知識核心§r就可以儲存這些配方的模板，將其放入裝配室來協助它組裝物品。<BR>為了將配方模板寫入核心，你就需要用到§l知識記錄儀§r。
+thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.1=做出了§l奧術裝配室§r，你需要告訴它該裝配什麼。你發明了一個可儲存有限的奧術配方的裝置。§l知識核心§r就可以儲存這些配方的模板，將其放入裝配室來協助它組裝物品。<BR>為了將配方模板寫入核心，你就需要用到§l知識記錄儀§r。
 thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.2=使用知識記錄儀<BR>首先在右上角的槽放入一個§l知識核心§r。接下來，用合成欄來設定物品的合成配方。如果你有配方所需的知識（研究），就會顯示出可合成的物品。再按下儲存按鈕就會將配方寫入核心。製作的成品會顯示在模板儲存區。<BR>若要從核心移除一個配方，先在模板儲存區選擇一個模板。選擇的配方模板就會顯示在合成區。最後，點選刪除按鈕就會移除模板。
 
 # Research Arcane Assembler
@@ -217,7 +217,7 @@ thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.ADVANCEDGOLEM=§n高階傀�
 # Research Cell Microscope
 tc.research_name.thaumicenergistics.TECELLMICROSCOPE=元件顯微學
 tc.research_text.thaumicenergistics.TECELLMICROSCOPE=風夸克與地夸克
-thaumicenergistics.research_page.TECELLMICROSCOPE.1=經過仔細的研究與實驗，你發明瞭一種顯微掃描裝置，可以生成儲存元件中所包含能量的詳細影象。 這個過程十分複雜，在此過程中元件需要處於地面上。<LINE>元件中包含的所有物品都將被掃描，就像使用§l魔導透鏡§r掃描一樣。
+thaumicenergistics.research_page.TECELLMICROSCOPE.1=經過仔細的研究與實驗，你發明了一種顯微掃描裝置，可以生成儲存元件中所包含能量的詳細影像。 這個過程十分複雜，在此過程中元件需要處於地面上。<LINE>元件中包含的所有物品都將被掃描，就像使用§l魔導透鏡§r掃描一樣。
 thaumicenergistics.fluid.gaseous=超臨界流體
 thaumicenergistics.block.essentia.cell.workbench.name=源質元件工作台
 thaumicenergistics.aeparts.essentia.levelemitter.name=源質發信器

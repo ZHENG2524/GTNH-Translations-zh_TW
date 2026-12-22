@@ -1,10 +1,10 @@
-sharewhereiam.command.savewaypoint.usage=用法: /savewaypoint <導航點程式碼> [需要開啟編輯器嗎? 預設: true]
+sharewhereiam.command.savewaypoint.usage=用法: /savewaypoint <導航點代碼> [需要開啟編輯器嗎? 預設: true]
 sharewhereiam.command.savewaypoint.save.success=導航點已儲存
 sharewhereiam.command.savewaypoint.save.exists=導航點已存在，無法儲存
 sharewhereiam.command.sharewhereiam.usage=用法: /sharewhereiam
-sharewhereiam.command.toggletempbeacon.usage=用法: /toggletempbeacon [導航點程式碼]
+sharewhereiam.command.toggletempbeacon.usage=用法: /toggletempbeacon [導航點代碼]
 
-sharewhereiam.commanderror.invalidcode=無效導航點程式碼
+sharewhereiam.commanderror.invalidcode=無效導航點代碼
 
 sharewhereiam.chat.share=分享了一個路徑點：
 sharewhereiam.chat.save=儲存

@@ -27,7 +27,7 @@ jm.advanced.port.tooltip=被用於在你的瀏覽器中呈現網頁地圖的預�
 jm.advanced.recordcachestats=快取統計資料記錄
 jm.advanced.recordcachestats.tooltip=是否啟用快取來記錄它們的統計資料。如果被開啟則可能會輕微地影響效能。除非你是beta版測試人員或者已被告知需要這麼做，否則請不要理會該項。
 jm.advanced.tile_render_type=地圖的分塊渲染類型
-jm.advanced.tile_render_type.tooltip=如果地圖變得模糊不清，請為你的顯示卡最佳化用於地圖的分塊渲染類型。使用對應數字以調整 紋理過濾類型 + 迴圈類型：1=線性+翻轉；2=線性+邊緣拉伸；3=最近+翻轉；4=最近+邊緣拉伸。
+jm.advanced.tile_render_type.tooltip=如果地圖變得模糊不清，請為你的顯示卡最佳化用於地圖的分塊渲染類型。使用對應數字以調整 紋理過濾類型 + 循環類型：1=線性+翻轉；2=線性+邊緣拉伸；3=最近+翻轉；4=最近+邊緣拉伸。
 jm.colorpalette.basic_colors=基本顏色
 jm.colorpalette.biome_colors=生物群系顏色
 jm.colorpalette.file_error=調色盤檔案發生錯誤無法被使用：%1$s
@@ -245,7 +245,7 @@ jm.common.webserver_only_ready=開啟瀏覽器並轉到網址§b§n http://local
 jm.config.category.advanced=高階選項
 jm.config.category.advanced.tooltip=注意！改變其中的某些值可能會導致嚴重的問題 進而/或者 直接崩潰。
 jm.config.category.cartography=繪圖方法
-jm.config.category.cartography.tooltip=配置地圖影象的繪製方式
+jm.config.category.cartography.tooltip=配置地圖影像的繪製方式
 jm.config.category.fullmap=全屏地圖
 jm.config.category.fullmap.tooltip=配置全屏地圖外觀
 jm.config.category.minimap=小地圖預設樣式 1

@@ -75,7 +75,7 @@ item.projectred.core.datacard.name=資料卡
 
 
 
-itemGroup.expansion=紅石計劃:擴充套件
+itemGroup.expansion=紅石計劃:擴充
 
 item.projectred.expansion.emptybattery.name=空電池
 item.projectred.expansion.battery.name=電池
@@ -124,7 +124,7 @@ item.projectred.transportation.routingchip|4.name=物品抽取晶片
 item.projectred.transportation.routingchip|5.name=物品廣播晶片
 item.projectred.transportation.routingchip|6.name=物品堆疊維護晶片
 item.projectred.transportation.routingchip|7.name=物品合成晶片
-item.projectred.transportation.routingchip|8.name=物品合成擴充套件晶片
+item.projectred.transportation.routingchip|8.name=物品合成擴充晶片
 item.projectred.transportation.routerutil.name=路由器工具
 item.projectred.transportation.pipe.name=管道
 item.projectred.transportation.pipe|0.name=物品運輸管道
@@ -132,7 +132,7 @@ item.projectred.transportation.pipe|1.name=路由交錯管道
 item.projectred.transportation.pipe|2.name=路由介面管道
 item.projectred.transportation.pipe|3.name=路由合成管道
 item.projectred.transportation.pipe|4.name=路由需求管道
-item.projectred.transportation.pipe|5.name=路由擴充套件管道
+item.projectred.transportation.pipe|5.name=路由擴充管道
 item.projectred.transportation.pipe|6.name=路由防火牆管道
 item.projectred.transportation.pipe|7.name=壓力管道
 item.projectred.transportation.pipe|8.name=抗壓管道

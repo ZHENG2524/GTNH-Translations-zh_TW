@@ -11,7 +11,7 @@ render.arrow.bow=渲染拉弓動畫
 render.sheathed=強制渲染玩家覆蓋貼圖 : %s
 render.hud.forced=強制渲染抬頭顯示HUD
 gui.open.fake=開啟介面定製功能
-gui.fake.help1=點選拖拽來移動螢幕部件
+gui.fake.help1=點選拖曳來移動螢幕部件
 gui.fake.help2=箭袋格子
 gui.fake.help3=護盾耐久條
 gui.fake.help4=副手格子
@@ -138,7 +138,7 @@ lore.base.arrow.ender=這隻終界之眼看來正陷入痛苦...
 lore.base.arrow.flame=燧石?不需要了.
 lore.base.arrow.piercing=非比尋常的切割能力
 lore.base.arrow.poison=很貴吧,啊哈?
-lore.base.arrow.mystery=人人都愛曲奇餅!
+lore.base.arrow.mystery=人人都愛餅乾餅!
 lore.base.arrow.leech=讓你感到虛弱和悲傷.
 
 lore.advanced.arrow.holy=在落點處插上火把
@@ -154,7 +154,7 @@ lore.advanced.arrow.leech=擁有吸血鬼之觸.
 tooltip.armour.points=護甲
 
 commands.weaponwield.usage=/weaponwield current <hand> [玩家名] [用途] 或 /weaponwield name <hand> <物品名稱> [用途] 或 /weaponwield sensitivity <add|remove|get> <ore|type|id|damage|nbt>
-commands.weaponwield.set=已成功設定該物品可裝備至護盾格
+commands.weaponwield.set=已成功將%1$s設定為可裝備至護盾格的武器
 commands.weaponwield.sensitivity=武器比較器有以下靈敏度: %1$s
 commands.weaponwield.sensitivity.added=武器比較器靈敏度已增加: %1$s
 commands.weaponwield.sensitivity.removed=武器比較器靈敏度已減少: %1$s

@@ -8,7 +8,7 @@ magicbees.versioning.newVersion=有新版魔法蜜蜂可用：%s
 magicbees.versioning.critical=魔法蜜蜂緊急更新: %s -請儘快更新!
 magicbees.versioning.clickDownload=點選開啟下載頁面。將滑鼠指標懸停在連結上以顯示更新內容。
 magicbees.config.category.general=普通
-magicbees.config.category.general.tooltip=全域性MOD設定
+magicbees.config.category.general.tooltip=全域MOD設定
 magicbees.config.category.debug=除錯
 magicbees.config.category.debug.tooltip=可在此開啟除錯模式和(或)額外資訊提示
 magicbees.config.category.modules=模組
@@ -40,7 +40,7 @@ tile.magicApiary.name=魔法蜂箱
 tile.visAuraProvider.name=靈氣蜂箱增幅器
 tile.apimancersDrainer.name=Apimancer的瀝水器
 tile.manaAuraProvider.name=魔力蜂箱增幅器
-tile.hive.name=蜂巢
+tile.hive.name=蜂窩塊
 tile.hive.curious.name=好奇蜂巢
 tile.hive.unusual.name=非凡蜂巢
 tile.hive.deep.name=深度蜂巢
@@ -220,7 +220,7 @@ moon.new=新月
 
 #Backpack
 item.backpack.thaumaturgeT1.name=神秘使揹包
-item.backpack.thaumaturgeT2.name=神秘使揹包
+item.backpack.thaumaturgeT2.name=神秘使編織揹包
 backpack.thaumaturge=神秘使揹包
 
 #Itemgroups
@@ -654,7 +654,7 @@ tc.research_category.MAGICBEES=神秘養蜂學
 tc.research_name.MB_Root=神秘養蜂學
 tc.research_text.MB_Root=[MB] 向蜂群中加一點活力。
 tc.research_page.MB_Root.1=歡迎來到神秘養蜂學的世界！作為一個飼養魔法蜜蜂的新人，在跳進這個大坑前還是要了解些注意事項。正如你的神秘養蜂使修行學園錄取通知書所提到的那樣， 有幾種新的可用工具在等待你的發現。這些工具包括一些林業工具的增強版，每種工具都有其特別的性質，此外還有幾種新的蜂箱框架。<LINE> 你或許會發現還有一些新的可用蜜蜂等待你的發現---如果你能哄它們在特定環境下定居的話。林業的寫字檯會幫你找出那些蜜蜂，然後你就成為了
-tc.research_page.MB_Root.2=你的前輩羨慕嫉妒恨的物件，準確的說，那些不會使用魔法的同行羨慕嫉妒恨的物件。另外別忘了給野外出現的新蜜蜂品種記筆記：這些筆記將會幫助你發現這些小蜜蜂的新的血統。
+tc.research_page.MB_Root.2=你的前輩羨慕嫉妒恨的對象，準確的說，那些不會使用魔法的同行羨慕嫉妒恨的對象。另外別忘了給野外出現的新蜜蜂品種記筆記：這些筆記將會幫助你發現這些小蜜蜂的新的血統。
 
 tc.research_name.MB_LoreFragment=知識碎片
 tc.research_text.MB_LoreFragment=[MB] 研究？不如說是搜尋蜜蜂！
@@ -694,7 +694,7 @@ tc.research_page.MB_EssenceTime.1=時間，無常物也。它來，它去，但�
 
 tc.research_name.MB_DimensionalSingularity=奇異維度
 tc.research_text.MB_DimensionalSingularity=[MB] 量子之變幻，予汝以無盡之可能
-tc.research_page.MB_DimensionalSingularity.1=雖然它表現出了和行動式洞穴相似的性質，它實質上是連線另一個世界的雙向通道，或許這是……荒無人煙的世界。將奇點用於儲存你的認知維度之外的材料應該是可能的 - 這意味著它不會把你的物品欄弄得一團糟。就現在來看它們並不是什麼特別有用的材料，但是你應該能夠找到解封它的特性的方法。
+tc.research_page.MB_DimensionalSingularity.1=雖然它表現出了和行動式洞穴相似的性質，它實質上是連接另一個世界的雙向通道，或許這是……荒無人煙的世界。將奇點用於儲存你的認知維度之外的材料應該是可能的 - 這意味著它不會把你的物品欄弄得一團糟。就現在來看它們並不是什麼特別有用的材料，但是你應該能夠找到解封它的特性的方法。
 
 tc.research_name.MB_EssenceOblivion=無盡漠視源質
 tc.research_text.MB_EssenceOblivion=[MB] 封裝惡毒於一側
@@ -706,7 +706,7 @@ tc.research_page.MB_VisAuraProvider.1=向罕見花粉中注以靈氣，並與黃
 
 tc.research_name.MB_ApimancersDrainer=神秘養蜂人的瀝水器
 tc.research_text.MB_ApimancersDrainer=你的皇后能用多久？
-tc.research_page.MB_ApimancersDrainer.1=養蜂人的瀝水器是養蜂領域的創新裝置，旨在從蜜蜂的生命力中提取源質。 它被放置在養蜂場的下方，與上方的養蜂場建立直接連線。<BR>要確定它所產生的源質類型，需要用所需的源質對瀝水器進行調諧。<BR>一旦調諧好，瀝水器就會將蜂后的生命能量轉化為所選的源質……
+tc.research_page.MB_ApimancersDrainer.1=養蜂人的瀝水器是養蜂領域的創新裝置，旨在從蜜蜂的生命力中提取源質。 它被放置在養蜂場的下方，與上方的養蜂場建立直接連接。<BR>要確定它所產生的源質類型，需要用所需的源質對瀝水器進行調諧。<BR>一旦調諧好，瀝水器就會將蜂后的生命能量轉化為所選的源質……
 
 tc.research_name.MB_ScoopVoid=虛空捕蟲網
 tc.research_text.MB_ScoopVoid=黑暗之網
@@ -742,7 +742,7 @@ magicbees.botania.lexicon.hiveacynth.crafting=點選連結瞭解詳情> beesbees
 
 magicbees.botania.lexicon.hibeescus.0=&5卑賤種&0蜜蜂，儘管和它們的同 類&2始祖種&0一樣有用，但還是有 點瑕疵：大概在100代以後，它們 會開始患病，變得虛弱，甚至會 在你面前死去，就正好在你要 得到夢寐以求的新品種時候， 就正好在你要引發同行的憤 怒和嫉妒的時候。儘管，你知道 這個問題應該是可以解決的!
 magicbees.botania.lexicon.hibeescus.1=只要有足夠的魔力、時間以及和你站在一邊的&1蜂木槿&0的幫助，你就可以批次抹去野生&5卑賤種&0蜜蜂天生的基因缺陷了。一定要有耐心，因為&1蜂木槿&0的施法速度相當慢，最長要整整兩天！
-magicbees.botania.lexicon.hibeescus.2=另外強烈建議節約魔力，因為它對於魔力極度飢渴。向其根系通入紅石訊號可以阻止其吸收新的公主蜂或蜂后，但不給予紅石訊號也可以阻止 其吸收公主蜂或蜂后，但不會阻止已經開始的淨化程序。
+magicbees.botania.lexicon.hibeescus.2=另外強烈建議節約魔力，因為它對於魔力極度飢渴。向其根系通入紅石訊號可以阻止其吸收新的公主蜂或蜂后，但不給予紅石訊號也可以阻止 其吸收公主蜂或蜂后，但不會阻止已經開始的淨化過程。
 magicbees.botania.lexicon.hibeescus.crafting=僅為居心不良者使用。
 
 magicbees.botania.lexicon.manaBooster.0=魔力蜂箱是一種非常自然的 讓蜜蜂加快工作速度的方式， 但它也有一點...侷限。 <br>幸運的是，活石和花瓣的特性 使得它們可以偶爾為蜜蜂充 能，從而使蜜蜂們更高產。 只需向&1魔力蜂箱增幅器&0持續 提供魔力，它們就可以一直讓 蜜蜂們保持高產狀態。

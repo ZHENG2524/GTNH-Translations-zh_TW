@@ -13,7 +13,7 @@ item.witchery:ingredient.broomEnchanted.name=魔法掃帚
 item.witchery:ingredient.attunedStone.name=調諧之石
 item.witchery:ingredient.attunedStoneCharged.name=調諧之石（充能）
 item.witchery:ingredient.waystone.name=尋路石
-item.witchery:ingredient.waystoneBound.name=繫結的尋路石
+item.witchery:ingredient.waystoneBound.name=綁定的尋路石
 item.witchery:ingredient.mutandis.name=轉生粉
 item.witchery:ingredient.mutandisExtremis.name=超級轉生粉
 item.witchery:ingredient.quicklime.name=生石灰
@@ -202,12 +202,12 @@ witchery.book.rites1={o{l巫術{r{r{o：圓環法陣{r||{81.{0 使用彩色粉�
 witchery.book.rites2=粉筆&大小：|7x7， 11x11， 15x15|{7儀式{0， {5他處{0， {4煉獄{0
 witchery.book.rites.anycircle=任意圓環皆可
 
-witchery.rite.bindcircle=繫結儀式{r||將圓環法陣封進護身符。
-witchery.rite.bindcircleportable=繫結儀式{r||將圓環法陣封進護身符。
-witchery.rite.bindwaystone=繫結儀式{r||將尋路石與法陣所在位置繫結。
+witchery.rite.bindcircle=綁定儀式{r||將圓環法陣封進護身符。
+witchery.rite.bindcircleportable=綁定儀式{r||將圓環法陣封進護身符。
+witchery.rite.bindwaystone=綁定儀式{r||將尋路石與法陣所在位置綁定。
 witchery.rite.chargestone=充能儀式{r||給調諧之石充能。
 witchery.rite.infusionrecharge=充能儀式{r||站在圓環法陣裡來補充魔力。
-witchery.rite.teleporttowaystone=傳送儀式{r||傳送至繫結的尋路石處。
+witchery.rite.teleporttowaystone=傳送儀式{r||傳送至綁定的尋路石處。
 witchery.rite.teleportentity=傳喚儀式{r||召喚巫媒對應的生物或玩家。
 witchery.rite.teleportironore=轉換儀式{r||將地下的鐵轉換到地面來。
 witchery.rite.protection=拒魔儀式{r||怪物不能進入這個圓環法陣。無限時長，但會每秒消耗16點能量。
@@ -236,15 +236,15 @@ witchery.rite.infusionhell=注魔儀式{r||你必須站在圓環法陣裡。
 witchery.rite.infusionsky=注魔儀式{r||只能在夜晚進行。
 witchery.rite.necrostone=亡靈儀式{r||生成一塊亡靈石，只能在夜晚進行。
 witchery.rite.summonfamiliar=召喚儀式{r||召喚一個幫你找東西的隨從。 試著給它一顆鑽石！ 內部區域必須為全空的7x7x4格方塊！！
-witchery.rite.bindwaystonecopy=繫結儀式{r||複製一塊傳送石的位置到另一塊。
+witchery.rite.bindwaystonecopy=綁定儀式{r||複製一塊傳送石的位置到另一塊。
 witchery.rite.fertility=富饒儀式{r||使得附近的土地肥沃多產，治療生病的村民。
 witchery.rite.fertilityportable=富饒儀式{r||使得附近的土地肥沃多產，治療生病的村民。
 witchery.rite.curseblight=枯萎之咒{r||使得附近的土地貧瘠且製造瘟疫。
 witchery.rite.curseblindness=失明之咒{r||使得附近生物失明。
 witchery.rite.hellonearth=人間地獄之咒{r||開啟一扇通往地獄的傳送門。 只在主世界的晚上起作用。每秒消耗200魔力
 witchery.rite.summonwitch=召喚儀式{r||召喚女巫。內部區域必須為全空的7x7x4格方塊！
-witchery.rite.bindwaystoneportable=繫結儀式{r||將尋路石與法陣所在位置繫結。
-witchery.rite.bindwaystonecopyportable=繫結儀式{r||複製一塊尋路石的位置到另一塊。
+witchery.rite.bindwaystoneportable=綁定儀式{r||將尋路石與法陣所在位置綁定。
+witchery.rite.bindwaystonecopyportable=綁定儀式{r||複製一塊尋路石的位置到另一塊。
 
 witchery.infuse.cansetrecall=釋放滑鼠以設定回傳點。
 witchery.infuse.setrecall=-回傳點設定為%s (%s， %s， %s)。
@@ -314,7 +314,7 @@ witchery.book.herbology.artichoke=具有奇怪效果的水生植物，胃囊鼓�
 witchery.book.herbology.glintweed=散發出非人間的光芒照亮周圍。能夠生長在任何地方，但只會向草地，泥土和沙子上蔓延。使用轉生粉來使得其他植物變異成為它。
 witchery.book.herbology.spanishmoss=一種苦力怕模樣的苔蘚，最適宜種在樹上，能結出最好的娃娃。使用剪刀來收穫以免損傷株體。使用轉生粉來使得其他植物變異成為它。
 witchery.book.herbology.embermoss=擁有獨特防護的植物，被入侵時會爆裂開來變成一團火焰。能夠生長在任何地方，但只會向草地，泥土和沙子上蔓延。使用轉生粉來使得其他植物變異成為它。
-witchery.book.herbology.voidbramble=這種奇怪的樹莓能夠阻擋生物前進，一旦他們靠近就將其傳送離開。建立並且使用一些沒有儀式的魔法能夠有效接近它。
+witchery.book.herbology.voidbramble=這種奇怪的覆盆子能夠阻擋生物前進，一旦他們靠近就將其傳送離開。建立並且使用一些沒有儀式的魔法能夠有效接近它。
 witchery.book.herbology.rowan=山梨樹，或者也可用說成是一種相比其他樹種對魔力格外親和的突變白蠟樹。使用轉生粉來使得其他植物變異成為它。
 witchery.book.herbology.alder=赤楊木被砍伐時彷彿在流血。這種樹會給所有人帶來厄運。使用轉生粉來使得其他植物變異成為它。
 witchery.book.herbology.hawthorn=山楂樹是一種純潔之樹。在草藥學領域它擁有悠久的應用史。使用轉生粉來使得其他植物變異成為它。
@@ -361,8 +361,8 @@ witchery.taglockkit.taglockdiscovered=有人嘗試獲取你的巫媒，但是失
 
 item.witchery:ingredient.doorKeyring.name=山梨木鑰匙環
 tile.witchery:statuegoddess.name=女神像
-witchery.rite.curseinsanity1=精神錯亂之咒{r||詛咒巫媒物件陷入怪獸幻覺中。需要在風暴中施法。
-witchery.rite.removeinsanity1=祛除瘋狂儀式{r||試圖平復巫媒物件的瘋狂，但情況也可能會更糟。
+witchery.rite.curseinsanity1=精神錯亂之咒{r||詛咒巫媒對象陷入怪獸幻覺中。需要在風暴中施法。
+witchery.rite.removeinsanity1=祛除瘋狂儀式{r||試圖平復巫媒對象的瘋狂，但情況也可能會更糟。
 tile.witcheryStatusGoddess.curemisfortune=女神祛除你的厄運連連。
 tile.witcheryStatusGoddess.cureinsanity=女神平復你的精神錯亂。
 entity.witchery.illusionCreeper.name=苦力怕
@@ -371,7 +371,7 @@ entity.witchery.illusionZombie.name=殭屍
 
 
 
-witchery.book.herbology.enderbramble=這種奇怪的樹莓能夠阻擋生物前進，一旦他們靠近就將其傳送離開。可以使甘蔗和餘燼苔蘚突變來得到它。
+witchery.book.herbology.enderbramble=這種奇怪的覆盆子能夠阻擋生物前進，一旦他們靠近就將其傳送離開。可以使甘蔗和餘燼苔蘚突變來得到它。
 witchery.book.herbology.grassper=這種充滿好奇心的植物會接住你塞給它的任意物品。可以透過使高草和空箱子突變來得到它。
 witchery.book.herbology.crittersnare=捕食小生物的植物，會將它們咬成兩截-千萬別靠攏。 可以使赤楊樹苗，蜘蛛網和殭屍突變來得到它。
 
@@ -382,7 +382,7 @@ entity.witchery.louse.name=寄生蝨
 
 item.witchery:louse.name=寄生蝨
 
-witchery.rite.bindfamiliar=繫結儀式{r||將一隻馴服的貓頭鷹，蟾蜍或者貓標記為愛寵。
+witchery.rite.bindfamiliar=綁定儀式{r||將一隻馴服的貓頭鷹，蟾蜍或者貓標記為愛寵。
 witchery.rite.callfamiliar=召喚儀式{r||召喚未走失或未被殺死的愛寵。
 witchery.rite.corruptvoodooprotection=腐化娃娃之咒{r||摧毀巫媒的巫毒防護。 需要貓寵。
 witchery.rite.requirescursemastery=這種儀式需要帶著一隻貓作為愛寵時才能生效。
@@ -437,7 +437,7 @@ tile.witchery:bramble.ender.name=終界荊棘
 tile.witchery:bramble.wild.name=野荊棘
 tile.witchery:bloodrose.name=血玫瑰
 
-witchery.rite.cursesinking1=沉重之咒{r||詛咒巫媒物件超重。只能在風暴中進行。
+witchery.rite.cursesinking1=沉重之咒{r||詛咒巫媒對象超重。只能在風暴中進行。
 witchery.rite.removesinking1=詛咒祛除儀式{r||清除引起沉重之咒的巫媒，但情況也可能會更糟。
 tile.witcheryStatusGoddess.curesinking=女神消弭了你身上的沉重之咒。
 
@@ -449,8 +449,8 @@ item.witchery:ingredient.seerStone.name=先知之石
 witchery.rite.infusionseerstone=注魔儀式{r||向石頭注魔以參加女巫聚會的交流。夜晚才能施展。
 witchery.rite.climatechange=季節變遷儀式{r||使用群落核心和螢光石來選擇生態群落。需要至少4名聚會女巫。
 witchery.rite.iceshell=寒冰蔓延儀式{r||製造一個冰球。需要至少2名聚會女巫。
-witchery.rite.curseoverheating=過熱之咒{r||詛咒巫媒物件過熱。
-witchery.rite.cureoverheating=詛咒祛除儀式{r||驅散巫媒物件的過熱效果。事情亦有可能更糟。
+witchery.rite.curseoverheating=過熱之咒{r||詛咒巫媒對象過熱。
+witchery.rite.cureoverheating=詛咒祛除儀式{r||驅散巫媒對象的過熱效果。事情亦有可能更糟。
 tile.witcheryStatusGoddess.cureoverheating=女神保佑你遠離高溫的煩惱。
 witchery.rite.wrongdimension=該儀式不能在這個位面進行。
 witchery.rite.coventoosmall=你需要更多聚會女巫才能施展該儀式。
@@ -536,8 +536,8 @@ item.witchery:rubyslippers.name=紅寶石舞鞋
 item.witchery:rubyslippers.tip=無處如家。||{5傳送到尋路石 （1分鐘冷卻）{0|{5傳送到床 （30分鐘冷卻）{0
 item.witchery:seepingshoes.name=滲透鞋
 item.witchery:seepingshoes.tip=洞穴蜘蛛之禍。||{5站在地上時解除中毒狀態{0
-item.witcheryTaglockKit.boundto=繫結到：{5%s{0
-item.witcheryTaglockKit.unbound=沒有繫結
+item.witcheryTaglockKit.boundto=綁定到：{5%s{0
+item.witcheryTaglockKit.unbound=沒有綁定
 
 item.witchery:ingredient.bookBiomes.name=生態之書
 item.witchery:ingredient.bookWands.name=巫術：魔符學
@@ -550,7 +550,7 @@ tile.witcheryStatusGoddess.curenightmare=女神祛除了你的夢魘。
 witchery.item.seerstone.nightmare=行走夢魘之咒 (%d)
 
 witchery.rite.cursenightmare=行走夢魘之咒{r||詛咒目標生物。
-witchery.rite.curenightmare=詛咒祛除儀式{r||清除巫媒物件的夢魘。事情可能變得更糟。
+witchery.rite.curenightmare=詛咒祛除儀式{r||清除巫媒對象的夢魘。事情可能變得更糟。
 
 witchery.book.biomes1={o{l生態之書{r{r||理解世界上那些生態群落的第一步是改變它們。下面數頁能發現完成{o季節變遷儀式{r所需要的核心物品以及螢光石粉的消耗量。
 witchery.book.biomes.foci=核心
@@ -662,8 +662,8 @@ tile.witchery:scarecrow.name=稻草人
 tile.witchery.scarecrow.operation.playerwhitelist=玩家不在白名單時啟用：%s
 tile.witchery.scarecrow.operation.playerblacklist=玩家在黑名單時啟用：%s
 tile.witchery.scarecrow.operation.creaturewhitelist=目標沒有在白名單時啟用：%s。
-tile.witchery.scarecrow.operation.allnotfound=白名單內物件均未出現時啟用：%s。
-tile.witchery.scarecrow.operation.onenotfound=白名單內物件未全部出現時啟用：%s。
+tile.witchery.scarecrow.operation.allnotfound=白名單內對象均未出現時啟用：%s。
+tile.witchery.scarecrow.operation.onenotfound=白名單內對象未全部出現時啟用：%s。
 tile.witchery.scarecrow.operation.off=禁用。 [%s]
 
 tile.witchery:trent.name=特倫特雕像
@@ -695,8 +695,8 @@ item.witchery.horseofdeath.customname=冰奇
 witchery.rite.infusebrewsoaring=注魔儀式{r||為翱翔之釀注魔。
 witchery.rite.infusebrewgrave=注魔儀式{r||為墓穴之釀注魔。
 witchery.rite.spectralstone=死靈儀式{r||為幽魂石注魔，夜晚進行。
-witchery.rite.bindspectral=繫結儀式{r||將三個同類的幽靈生物繫結至幽魂石。
-witchery.rite.bindfetish=繫結儀式{r||將幽靈生物繫結到稻草人，特倫特雕像或者女巫之階來製造特效。
+witchery.rite.bindspectral=綁定儀式{r||將三個同類的幽靈生物綁定至幽魂石。
+witchery.rite.bindfetish=綁定儀式{r||將幽靈生物綁定到稻草人，特倫特雕像或者女巫之階來製造特效。
 witchery.rite.voodooprotectionactivated=儀式失敗，玩家身具巫毒防護。
 
 witchery.brazier.smoke.name=墓園之霧
@@ -714,14 +714,14 @@ witchery.brazier.strong.desc=在火盆邊擊殺生物使其遭受死亡之苦。
 witchery.brazier.tough.name=強化屍身之術
 witchery.brazier.tough.desc=站在火盆邊時讓死者感到你的痛苦。
 
-witchery.brazier.invisible.name=死意麵紗
+witchery.brazier.invisible.name=死意面紗
 witchery.brazier.invisible.desc=站在火盆邊消失於視野。
 
 witchery.brazier.wilting.name=枯竭之生長
 witchery.brazier.wilting.desc=從作物中抽取生命治療不死生物。
 
 witchery.book.burning1={o{l巫術：祈禱與靈物{r{r||女巫能夠使用火盆燒掉那些帶著魔法意圖的材料，並祈求它不再屬於這個世界。||將材料倒入火盆用打火石點燃。
-witchery.book.burning2={o{l靈物繫結{r{r||女巫能夠使用繫結儀式將幽靈生物繫結到靈物種以產生永久性的特性。||下面幾頁顯示了為取得某種效果需要何種幽靈。
+witchery.book.burning2={o{l靈物綁定{r{r||女巫能夠使用綁定儀式將幽靈生物綁定到靈物種以產生永久性的特性。||下面幾頁顯示了為取得某種效果需要何種幽靈。
 witchery.book.burning3=所需幽靈：
 
 
@@ -828,8 +828,8 @@ entity.witchery.darkmark.name=黑魔標記
 item.witchery:seedsmindrake.name=礦德拉花蕾
 tile.witchery:mindrake.name=礦德拉草
 
-witchery.rite.bindstatuetoplayer=繫結儀式{r||在法陣中將角色與雕像繫結。
-witchery.rite.bindwaystonetoplayer=繫結儀式{r||製造出於該生物位置繫結的血腥路碑。
+witchery.rite.bindstatuetoplayer=綁定儀式{r||在法陣中將角色與雕像綁定。
+witchery.rite.bindwaystonetoplayer=綁定儀式{r||製造出於該生物位置綁定的血腥路碑。
 entity.witchery.goblin.name=妖精
 entity.witchery.goblinmog.name=莫哥
 entity.witchery.goblingulg.name=瓜哥
@@ -1108,7 +1108,7 @@ item.witchery:brew.fuel.0=燃燒
 item.witchery:brew.fuel.1=燃燒 II
 item.witchery:brew.fuel.2=燃燒 III
 item.witchery:brew.fuel.3=燃燒 IV
-item.witchery:bookbiomes2.name=生態之書（擴充套件版）
+item.witchery:bookbiomes2.name=生態之書（擴充版）
 item.witchery:biomenote.name=生態 %s
 witchery.book.biomes.river.name=河流
 witchery.book.biomes.ocean.name=海洋
@@ -1192,7 +1192,7 @@ witchery:cauldronbook.brewing6=[h1 釀造：噴濺巫術釀造之滅火]將下�
 witchery:cauldronbook.bottling=[next=bottling2][h1 裝瓶]經驗不足的巫師經常手忙腳亂 灑掉很多藥水。一次獲得 更多的藥水需要大量的練習 來提升裝瓶技巧等級。
 witchery:cauldronbook.bottling2=[h1 裝瓶]穿著合適的衣服也可以增加 藥水產量，有個青蛙愛寵就 更棒了。如果你能窺破奧秘， 更多的藥水產量也不是 不可以有
 
-witchery:cauldronbook.rituals=[next=rituals2][h1 煉藥鍋儀式]除了裝到瓶子裡，巫師煉藥 鍋的藥水也可以用來做煉藥 鍋儀式。釋放儀式需要加入 目標物件的巫媒或者加入 狗之舌來原地施放。 
+witchery:cauldronbook.rituals=[next=rituals2][h1 煉藥鍋儀式]除了裝到瓶子裡，巫師煉藥 鍋的藥水也可以用來做煉藥 鍋儀式。釋放儀式需要加入 目標對象的巫媒或者加入 狗之舌來原地施放。 
 witchery:cauldronbook.rituals2=[next=rituals3][h1 煉藥鍋儀式：尋路石]新增狗之舌前可以加入尋 路石來在尋路石指定的地方 施放。某些效果需要第二塊 尋路石來確定施法源。
 witchery:cauldronbook.rituals3=[next=rituals4][h1 煉藥鍋儀式：聚會女巫和強度]聚會女巫的參與數目決定 了儀式的最大施法距離和 效果。最多7名女巫可以 參加幫助。
 witchery:cauldronbook.rituals4=[next=rituals5][h1 煉藥鍋儀式：噴濺]用巫媒啟動來確定施法目 標。否則加入狗之舌之前 必須加入[url=dispersal 噴濺]新增劑。 即刻噴濺沒有差別， 不過氣態換成擴散效果， 液態會變成降雨效果。
@@ -1201,13 +1201,13 @@ witchery:cauldronbook.rituals6=[next=rituals7][h1 煉藥鍋儀式：風險和強
 witchery:cauldronbook.rituals7=[next=rituals8][h1 煉藥鍋儀式：風險和強度]小型煉獄（紅色）和中型 煉獄圓環可以巨量減少魔力 消耗但是會增加副作用。 [br][br][img=witchery:textures/gui/circles_2red.png|center|top|32|32]
 witchery:cauldronbook.rituals8=[next=rituals9][h1 煉藥鍋儀式：風險和強度]可以自行組合紅色和白色 圓環來達到期望的效果。
 witchery:cauldronbook.rituals9=[next=rituals10][h1 煉藥鍋儀式：失敗的儀式] 儀式失敗時會產生有顏色 的煙霧：[br][br][darkgreen 綠色] 目標過遠[br][darkblue 藍色] 需要聚會女巫[br][darkred 紅色] 圓環繪製錯誤[br][darkyellow 黃色] 魔力供給不足[br][darkpurple 紫色] 其它錯誤[br][br]如果魔力不足儀式不會啟動。
-witchery:cauldronbook.rituals10=[next=rituals11][h1 煉藥鍋儀式：震地儀式]尋路石繫結的地點離煉藥鍋 越遠需要的聚會女巫越多。 [br][br][template=tritual stack|0=nether_wart,witchery:ingredient|37，quartz,witchery:ingredient|13，witchery:ingredient|25]
+witchery:cauldronbook.rituals10=[next=rituals11][h1 煉藥鍋儀式：震地儀式]尋路石綁定的地點離煉藥鍋 越遠需要的聚會女巫越多。 [br][br][template=tritual stack|0=nether_wart,witchery:ingredient|37，quartz,witchery:ingredient|13，witchery:ingredient|25]
 witchery:cauldronbook.rituals11=[h1 煉藥鍋儀式：蔓延失明之咒]受害者越遠需要的聚會 女巫越多。 [br][br][template=tritual stack|0=nether_wart,witchery:ingredient|37，redstone,dye|0，witchery:taglockkit|1]
 
-witchery:cauldronbook.otherrituals=[h1 其他儀式]不需要祭壇的新儀式：[br][br]> [url=ritualwaystone 繫結尋路石][br]> [url=ritualwaystoneblooded 血腥路碑][br]> [url=ritualtranspose 傳送][br]> [url=ritualfind 尋找建築]
-witchery:cauldronbook.ritualwaystone=[h1 儀式：繫結尋路石]繫結最多8塊尋路石， 繪製一個3x3的他處 圓環：[br][img=witchery:textures/gui/circles_tinypurple.png|center|top|32|32][br]在中心放上尋路石然後站開等著。
-witchery:cauldronbook.ritualwaystoneblooded=[h1 儀式：繫結血腥路碑]繪製一個3x3的他處 圓環來繫結血腥路碑到 玩家位置：[br][img=witchery:textures/gui/circles_tinypurple.png|center|top|32|32][br]目標在附近的話放下尋路石然後等著。
-witchery:cauldronbook.ritualtranspose=[h1 儀式：傳送]繪製一個5*5的他處 圓環來傳送到尋路石繫結 地點：[br][img=witchery:textures/gui/circles_spurple.png|center|top|32|32][br]站在圈內放下尋路石然後等著。
+witchery:cauldronbook.otherrituals=[h1 其他儀式]不需要祭壇的新儀式：[br][br]> [url=ritualwaystone 綁定尋路石][br]> [url=ritualwaystoneblooded 血腥路碑][br]> [url=ritualtranspose 傳送][br]> [url=ritualfind 尋找建築]
+witchery:cauldronbook.ritualwaystone=[h1 儀式：綁定尋路石]綁定最多8塊尋路石， 繪製一個3x3的他處 圓環：[br][img=witchery:textures/gui/circles_tinypurple.png|center|top|32|32][br]在中心放上尋路石然後站開等著。
+witchery:cauldronbook.ritualwaystoneblooded=[h1 儀式：綁定血腥路碑]繪製一個3x3的他處 圓環來綁定血腥路碑到 玩家位置：[br][img=witchery:textures/gui/circles_tinypurple.png|center|top|32|32][br]目標在附近的話放下尋路石然後等著。
+witchery:cauldronbook.ritualtranspose=[h1 儀式：傳送]繪製一個5*5的他處 圓環來傳送到尋路石綁定 地點：[br][img=witchery:textures/gui/circles_spurple.png|center|top|32|32][br]站在圈內放下尋路石然後等著。
 witchery:cauldronbook.ritualfind=[h1 儀式：搜尋建築]召喚幽靈來尋找最近的村 莊或地獄要塞。需要繪製 3x3的儀式圓環：[br][img=witchery:textures/gui/circles_tinywhite.png|center|top|32|32][br]在中心放上抑制之精神或者調諧之石然後等著。
 
 witchery:cauldronbook.capacity=[i 容量] - 每個[url=toc/effects 藥效]都需要分配容量， 按順序加入這些材料來擴容。[br][br][stack=witchery:ingredient|22 +1][tab][stack=nether_wart +2][br][stack=witchery:ingredient|37 +2][tab][stack=witchery:ingredient|29 +2][br][stack=diamond +2][tab][stack=nether_star|29 +4]
@@ -1261,13 +1261,13 @@ witchery:cauldronbook.level12=[h1 藥效：等級12][stack=witchery:witchhat][ur
 
 witchery:cauldronbook.endlesswater=[h1 藥效：無盡之水]這個效果不能與其他效果 疊加。強度越高層數越多。 一層可以創造一格水或者 填滿煉藥鍋。噴濺型可以 用來添水或者創造水源。
 witchery:cauldronbook.growtree=[h1 藥效：種樹]會種出來一顆跟釀造藥水 時指定樹苗種類相同的樹。 強度越高樹木越大。
-witchery:cauldronbook.removebuffs=[h1 藥效：buff去除]去除使用物件的任何buff 等級不高於這個藥效強度 等級的buff。
+witchery:cauldronbook.removebuffs=[h1 藥效：buff去除]去除使用對象的任何buff 等級不高於這個藥效強度 等級的buff。
 witchery:cauldronbook.insectbane=[h1 藥效：昆蟲之禍]對節肢動物造成巨量傷害， 其他生物造成少量傷害。
 witchery:cauldronbook.knockback=[h1 藥效：擊退]擊退作用地點附近的生物。 強度越高擊退越明顯。
 witchery:cauldronbook.undeadbane=[h1 藥效：不死之禍]對不死生物造成巨量傷害， 其他生物造成少量傷害。
 witchery:cauldronbook.thorns=[h1 藥效：荊棘]製造或催熟仙人掌。獲得 此效果的生物會獲得荊棘 護甲，其他生物碰到會受 到傷害。
 witchery:cauldronbook.sprouting=[h1 藥效：萌芽]生效地點會長出巨大的樹 木。扔在生物腳下生物會 被樹木頂到天上，攜帶這個 buff的生物會偶爾在腳下 產生苗。
-witchery:cauldronbook.freeze=[h1 藥效：急凍]使得生物感到嚴寒，減速 目標物件，高強度下會造 成傷害。烈焰使者會受到更 多的傷害。
+witchery:cauldronbook.freeze=[h1 藥效：急凍]使得生物感到嚴寒，減速 目標對象，高強度下會造 成傷害。烈焰使者會受到更 多的傷害。
 witchery:cauldronbook.erosion=[h1 藥效：腐蝕]會融化掉接觸到的方塊， 除了黑曜石僅會被破壞， 其他方塊都會直接被消滅。 丟到的玩家的裝備會腐蝕， 也會受到傷害。
 witchery:cauldronbook.levelland=[h1 藥效：平地]周圍的方塊會被夷平到投 擲的方塊高度。超過的方 塊會消失，下面的空檔會 被填補。強度影響作用範 圍和填補的方塊。
 witchery:cauldronbook.webs=[h1 藥效：密網]目標地點會產生一大片密 網阻擋敵人。
@@ -1344,7 +1344,7 @@ witchery:cauldronbook.growlily=[h1 藥效：睡蓮之夢]繁殖水中的睡蓮�
 witchery:cauldronbook.tinting=[h1 藥效：改變膚色]改變被作用的生物的膚色。
 
 witchery:cauldronbook.transpose=[next=transpose2][h1 藥效：傳送]藥水形態會隨機瞬移作用 者一小段距離。[br][br]進行儀式 的話可以使用尋路石選擇 目的地然後加入巫媒來指 定目標。
-witchery:cauldronbook.transpose2=[next=transpose3][h1 藥效：傳送]或者加入傳送起點繫結的 尋路石[i 然後]加入終界珍珠。 [br][br]然後加入繫結目標地點的 尋路石。
+witchery:cauldronbook.transpose2=[next=transpose3][h1 藥效：傳送]或者加入傳送起點綁定的 尋路石[i 然後]加入終界珍珠。 [br][br]然後加入綁定目標地點的 尋路石。
 witchery:cauldronbook.transpose3=[h1 藥效：瞬移]傳送起點[i 必須] 被中型他處圓環包圍。[br][br][img=witchery:textures/gui/circles_mpurple.png|center|top|32|32]
 
 witchery:cauldronbook.transposeore=[h1 藥效：礦石傳送]破壞球形範圍內的礦石。 強度決定範圍，聚集礦 石的手段請自備。
@@ -1364,7 +1364,7 @@ witchery:cauldronbook.reincarnate=[h1 藥效：轉生]生物死亡後會轉變�
 witchery:cauldronbook.moonshine=[h1 藥效：月光美酒]美酒可以減少你受到的傷害， 但是偶爾會反胃，而且會 加速飢餓。
 witchery:cauldronbook.stoutbelly=[h1 藥效：啤酒肚！]去除[url=moonshine 月光美酒]的眩暈效果。
 witchery:cauldronbook.brewgasimmunity=[h1 藥效：毒氣免疫]免疫藥水製造的負面氣體
-witchery:cauldronbook.drainmagic=[h1 藥效：汲取魔力]吸取目標物件的魔力。
+witchery:cauldronbook.drainmagic=[h1 藥效：汲取魔力]吸取目標對象的魔力。
 witchery:cauldronbook.keepinventory=[h1 藥效：物品保管]死亡時儲存物品。
 witchery:cauldronbook.shiftingseasons=[h1 藥效：季節變遷]改變目標地點的生態。用 生態之書的書頁來選擇生 態。
 witchery:cauldronbook.keepeffects=[h1 藥效：效果維持]死亡時儲存藥效。 
@@ -1428,7 +1428,7 @@ witchery.rite.wolfcurse.requiresfullcoven=需要6名聚會女巫才能施展
 witchery.rite.wolfcurse.toofar=狼人太強大了，必須在法陣內才能施展
 
 witchery.rite.wolfcurse.book=犬神詛咒儀式{r||滿月下以6名聚會女巫才能施展。
-witchery.rite.wolfcure.book=去除詛咒儀式{r||去除巫媒物件的狼人感染。
+witchery.rite.wolfcure.book=去除詛咒儀式{r||去除巫媒對象的狼人感染。
 
 witchery.werewolf.setlevel=狼人等級設定為%s。
 witchery.werewolf.chunkvisited=你感覺你已經去過那了。
@@ -1541,7 +1541,7 @@ item.witchery:glassgoblet.seemswrong=這看起來有點問題
 item.witchery:glassgoblet.lilithquest=某個聲音頌唱道：“將我的女兒送往煉獄烈火之湖泊”
 item.witchery:glassgoblet.lilithquestsummon= 你有資格成為我的主人麼？！
 item.witchery:glassgoblet.lilithquestsummon2=我的主人在這……
-item.witchery:glassgoblet.lilithquestcomplete=你證明瞭自己的價值，這次你選擇魔法……還是死亡？
+item.witchery:glassgoblet.lilithquestcomplete=你證明了自己的價值，這次你選擇魔法……還是死亡？
 item.witchery:glassgoblet.lilithquestcomplete2=如果你渴望魔法，給我一件要附魔的裝備。
 item.witchery:glassgoblet.lilithquestcompletelife=我接受了你的血液，並賜予你我的血液，趁熱喝了……
 item.witchery:glassgoblet.lilithquestcompletemagic=收下這個，就當是我的禮物吧……
@@ -1582,7 +1582,7 @@ item.witchery:ingredient.vbookPage.name=被撕掉的殘頁
 item.witchery:vampirebook.name=觀察日記：永生者
 item.witchery:vampirebook.tip=一個異端學者與不死生物的對話。
 
-witchery.rite.vampirecure.book=詛咒去除儀式{r||去除巫媒物件的吸血鬼詛咒。
+witchery.rite.vampirecure.book=詛咒去除儀式{r||去除巫媒對象的吸血鬼詛咒。
 
 witchery.rite.wolfcurse.hybridsnotallow=吸血鬼+狼人的混血不被允許！
 witchery.vampirepower.feed=吸血
@@ -1599,7 +1599,7 @@ witchery:vampirebook.ritual1=[next=ritual2]我真不願意寫下我所見聞的 
 witchery:vampirebook.ritual2=[next=ritual3][br]……今夜的晚餐上，他 回憶了他“初生”的經歷， 那邪惡的事兒……[br][br]……「在骷髏頭顱上用伯萊恩匕首 屠宰一隻雞，用玻璃高腳 杯去收集留下的血液，是 無比殘忍的事情」，我告 訴他……
 witchery:vampirebook.ritual3=[next=ritual4][br]……顯然，這是早已被 遺忘的儀式的開始（我畫 了個草圖）……夜，以 月，線，紅石，火把，及 骷髏頭顱為引……
 witchery:vampirebook.ritual4=[next=ritual5][br][br]……斟血入顱……[br][br]……他低吟著將帶領她 步入熔岩之湖……   ……地獄……
-witchery:vampirebook.ritual5=[next=transfix|1][br]……他對她證明瞭他的價值……[br][br][br]……而那玻璃高腳杯裝載的，真有 人會喝這種東西？……
+witchery:vampirebook.ritual5=[next=transfix|1][br]……他對她證明了他的價值……[br][br][br]……而那玻璃高腳杯裝載的，真有 人會喝這種東西？……
 witchery:vampirebook.transfix=[next=knockback|2][br]……今日，或者我應該說今晚，他告 訴了我他第一次獵殺的經歷……[br][br][br]……那第一夜的飢渴，他說， 完全無法抵抗，他只能遵 從自己的慾望……
 witchery:vampirebook.knockback=[next=speed|3]……他發現他可以凝視受害 者……[br][br]……只要不過半，他就能 貪婪地吸取而不會引起他 人的注意……[br][br]……像這樣，五次……
 witchery:vampirebook.speed=[next=resistsun|4][br]……力量慢慢地流入他的體內，夜 復一夜，他喝得越多，他 就感到更加的強大……[br][br]……那是第14夜，自從他掌 握了這種能力，除他以外， 整個世界都似乎遲鈍了

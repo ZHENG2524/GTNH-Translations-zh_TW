@@ -195,7 +195,7 @@ genetics.gui.analyst.appearance.stemColor=莖色
 
 genetics.gui.analyst.behaviour=行為
 genetics.gui.analyst.behaviour.effect=效果：%s
-genetics.gui.analyst.behaviour.pollinatesNearby=授粉物件：
+genetics.gui.analyst.behaviour.pollinatesNearby=授粉對象：
 genetics.gui.analyst.behaviour.withinBlocks=授粉範圍：%d 方塊
 genetics.gui.analyst.behaviour.everyTime=授粉頻率：每 %s
 genetics.gui.analyst.behaviour.territory=活動範圍：%dx%dx%d

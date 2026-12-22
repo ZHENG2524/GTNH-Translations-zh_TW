@@ -22,7 +22,7 @@ block.advdrawbridge.name=高階造橋器
 block.extdrawbridge.name=增強造橋器
 
 tooltip.spoolofwire=有線!
-tooltip.spoolofwire.connecting=連線到(X:%d, Y:%d, Z:%d, 維度:%d)
+tooltip.spoolofwire.connecting=連接到(X:%d, Y:%d, Z:%d, 維度:%d)
 tooltip.drawbridge.inventory=物品欄: 
 tooltip.drawbridge.amount=總數: 
 tooltip.drawbridge.slot=槽 

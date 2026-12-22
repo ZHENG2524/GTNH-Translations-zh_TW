@@ -65,6 +65,6 @@ openperipheral.gui.selector=物品選擇器
 openperipheral.turtle.sensor.adjective=感測器
 openperipheral.turtle.narcissistic.adjective=自戀的
 openperipheral.misc.key=鑰匙: %s
-openperipheral.misc.no_glasses=此物品只可用於繫結頭戴顯示器!
+openperipheral.misc.no_glasses=此物品只可用於綁定頭戴顯示器!
 openperipheral.terminal.unbound=§a沒有終端鑰匙!§r
 openperipheral.terminal.key=§a終端鑰匙: %s§r

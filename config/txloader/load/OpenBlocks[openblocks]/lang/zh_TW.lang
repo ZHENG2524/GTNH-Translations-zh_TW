@@ -51,7 +51,7 @@ openblocks.gui.credits.title=致謝表
 openblocks.gui.credits.content=§LBoq、Mikee和NeverCast§R\n  - 開放式方塊的主要開發者\n§LSinZ和Yoshi2§R\n  - OpenMods團隊的元老成員\n§LVexatos和crafteverywhere§R\n  - 定期翻譯模組\n§LDirewolf20和ForgeCraft的成員§R\n  - 幫助尋找Bug和測試穩定性\n\n以及過去兩年間所有對模組程式碼有所貢獻、製作模組解說、實況影片和最初起就一直支援我們的朋友們！
 
 openblocks.gui.config.title=便捷的配置檔案
-openblocks.gui.config.content=開放式模組允許玩家透過在對話方塊中鍵入指令來修改客戶端（§L/om_config_c§R，需要管理員權限）或服務端（§L/om_config_s§R）的配置檔案。某些修改甚至都不需要重啟遊戲！\n\n示例：\n§L/om_config_s set OpenBlocks dropblock elevatorDrainsXP false§R\n§L/om_config_s save§R\n\n使用“§L/help om_config_s§R”或“§L/help om_config_c§R”可檢視完整的指令列表。
+openblocks.gui.config.content=開放式模組允許玩家透過在對話方塊中鍵入指令來修改客戶端（§L/om_config_c§R，需要管理員權限）或服務端（§L/om_config_s§R）的配置檔案。某些修改甚至都不需要重啟遊戲！\n\n範例：\n§L/om_config_s set OpenBlocks dropblock elevatorDrainsXP false§R\n§L/om_config_s save§R\n\n使用“§L/help om_config_s§R”或“§L/help om_config_c§R”可檢視完整的指令列表。
 
 openblocks.gui.restore_inv.title=物品欄備份
 openblocks.gui.restore_inv.content=要恢復玩家的物品欄狀態,你需要相應的備份(會在玩家死亡,墓碑生成或是執行 §L/ob_inventory store§R 命令時建立).\n\n這些備份位於伺服器存檔資料夾裡,名為  §Linventory-*.dat§R,用 §L/ob_inventory restore <player> <id>§R 命令即可恢復.\n\n§Lid§R 既可以用檔案的全名,也可以只是 §L*§R 的部分,輸入時支援TAB自動補全.
@@ -155,7 +155,7 @@ openblocks.misc.radio.url_not_found=連結未找到
 openblocks.misc.radio.unknown_stream_type=未知類型的音訊流
 openblocks.misc.radio.malformed_data=資料異常
 openblocks.misc.radio.not_ready=音訊流尚未準備好,請稍後重試
-openblocks.misc.radio.cant_connect=無法連線
+openblocks.misc.radio.cant_connect=無法連接
 openblocks.misc.radio.unknown_error=未知錯誤
 openblocks.misc.radio.muted=已靜音！
 
@@ -192,7 +192,7 @@ tile.openblocks.heal.name=治癒方塊
 tile.openblocks.heal.description=只有在創造模式下才能得到治癒方塊,它會為站在上方的玩家提供輕微的治療效果.
 
 tile.openblocks.guide.name=建築指導儀
-tile.openblocks.guide.description=建築指南使用幽靈方塊投影形狀以便於建造。透過紅石訊號啟用投影，並使用空手點選各面上的按鈕進行配置。頂面按鈕用於迴圈切換或旋轉形狀。每個側面都有一組方向按鈕（上、下、左、右）：+/- 調整方向長度，而 ➤ 按鈕則將其鏡像到相反方向。\n使用染料點選建築指南可以更改投影顏色。
+tile.openblocks.guide.description=建築指南使用幽靈方塊投影形狀以便於建造。透過紅石訊號啟用投影，並使用空手點選各面上的按鈕進行配置。頂面按鈕用於循環切換或旋轉形狀。每個側面都有一組方向按鈕（上、下、左、右）：+/- 調整方向長度，而 ➤ 按鈕則將其鏡像到相反方向。\n使用染料點選建築指南可以更改投影顏色。
 
 tile.openblocks.builder_guide.name=強化建築指導儀
 tile.openblocks.builder_guide.description=這個強化建築指導儀不單單能夠投影出方塊輪廓，還能夠允許你直接放置方塊。用任意方塊右擊中間的建築指導儀即可！\n在創造模式情況下，指導儀頂部放黑曜石，用任意方塊右擊能夠瞬間搭建出對應的結構。
@@ -256,7 +256,7 @@ tile.openblocks.vacuumhopper.name=虛空漏斗
 tile.openblocks.vacuumhopper.description=虛空漏斗會吸收附近的掉落物或經驗球並儲存.你可以透過操作介面右邊的設定欄來調整虛空漏斗輸出物品或經驗的面.
 
 tile.openblocks.village_highlighter.name=村莊高亮儀
-tile.openblocks.village_highlighter.description=將村莊高亮儀放置在村莊內,接著給予它一個紅石訊號.它就能顯示出村莊邊界的輪廓以及鐵傀儡的重新整理區域.它可以用於確認臨近村莊的邊界或幫助你建造鐵傀儡農場.
+tile.openblocks.village_highlighter.description=將村莊高亮儀放置在村莊內,接著給予它一個紅石訊號.它就能顯示出村莊邊界的輪廓以及鐵傀儡的生成區域.它可以用於確認臨近村莊的邊界或幫助你建造鐵傀儡農場.
 
 tile.openblocks.donationStation.name=捐助站
 tile.openblocks.donationStation.description=你是否很喜歡某個物品或是方塊,並且想對它的作者表達感謝呢?\n你可以將那些物品放進捐助站,如果檢測到了作者的捐助網頁,我們會為你提供它的連結.
@@ -278,7 +278,7 @@ tile.openblocks.xpbottler.name=經驗裝瓶器
 tile.openblocks.xpbottler.description=向經驗裝瓶器中輸入液態經驗,接著放入空瓶就能讓它製作經驗瓶.
 
 tile.openblocks.autoanvil.name=自動鐵砧
-tile.openblocks.autoanvil.description=自動鐵砧的使用方法類似於普通鐵砧,但它可以透過消耗經驗來自動工作.\n在操作介面右邊的設定欄可以調整輸入經驗或工具的面.在設定欄上可以右鍵拖拽鐵砧或左鍵設定輸入/輸出面.
+tile.openblocks.autoanvil.description=自動鐵砧的使用方法類似於普通鐵砧,但它可以透過消耗經驗來自動工作.\n在操作介面右邊的設定欄可以調整輸入經驗或工具的面.在設定欄上可以右鍵拖曳鐵砧或左鍵設定輸入/輸出面.
 
 tile.openblocks.drawingtable.name=繪圖桌
 tile.openblocks.drawingtable.description=繪圖桌可以製作繪圖時需要用到的模板.將空白模板放入繪圖桌後透過箭頭來選擇你想要的模板.
@@ -307,7 +307,7 @@ tile.openblocks.goldenegg.name=金蛋
 tile.openblocks.digitalfuse.name=遊標
 
 item.openblocks.cursor.name=遊標
-item.openblocks.cursor.description=遊標可以讓你遠端控制方塊.手持遊標Shift右鍵一個方塊就可以建立連線,之後用遊標右鍵空氣就控制連線的方塊.\n預設設定下,使用遊標與方塊遠端互動會消耗你的經驗,距離越遠,消耗越多.
+item.openblocks.cursor.description=遊標可以讓你遠端控制方塊.手持遊標Shift右鍵一個方塊就可以建立連接,之後用遊標右鍵空氣就控制連接的方塊.\n預設設定下,使用遊標與方塊遠端互動會消耗你的經驗,距離越遠,消耗越多.
 
 item.openblocks.devnull.name=/dev/null
 item.openblocks.devnull.description=手持/dev/null可以開啟它的操作介面.你可以向裡面放入一種物品,比如泥土.這樣一來,當你從地面上撿到到泥土後就會被傳送到這個格子,溢位的泥土則會自動銷毀.你可以直接手持/dev/null來放置其儲存的方塊.

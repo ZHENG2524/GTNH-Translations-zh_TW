@@ -65,7 +65,7 @@ botaniamisc.clickToShare=分享
 botaniamisc.drop=扔出
 botaniamisc.dropTip0=提示:你在物品欄內可以按下%key%鍵來扔出物品
 botaniamisc.dropTip1=CTRL加%key%鍵扔出一整組
-botaniamisc.wandMode.bind=繫結模式
+botaniamisc.wandMode.bind=綁定模式
 botaniamisc.wandMode.function=工作模式
 botaniamisc.playVideo=播放影片
 botaniamisc.brewOf= %s的釀造
@@ -100,8 +100,8 @@ botaniamisc.lexiconOptions1=在遊戲中配置植物魔法
 botaniamisc.lexiconOptions2=某些設定可能需要重啟遊戲
 botaniamisc.hasPhantomInk=&b幻影藥水染色
 botaniamisc.pinkinatorDesc=直接對凋零使用
-botaniamisc.relicUnbound=&6遺物&7, 未繫結
-botaniamisc.relicSoulbound=&6遺物&7, 靈魂繫結至&f%s
+botaniamisc.relicUnbound=&6遺物&7, 未綁定
+botaniamisc.relicSoulbound=&6遺物&7, 靈魂綁定至&f%s
 botaniamisc.notYourSagittarius=&4該遺物不屬於你
 botaniamisc.diceRoll=骰子停在了%s上,你發現它變成了另一樣東西.
 botaniamisc.dudDiceRoll=骰子停在了%s上,接著就消失不見了.
@@ -109,8 +109,8 @@ botaniamisc.blockAway=距離1格
 botaniamisc.blocksAway=距離%s格
 botaniamisc.clickToTeleport=右擊傳送
 botaniamisc.clickToRemoveWarp=Shift左擊刪除
-botaniamisc.unboundWarp=未繫結的傳送點
-botaniamisc.clickToAddWarp=右擊繫結該位置
+botaniamisc.unboundWarp=未綁定的傳送點
+botaniamisc.clickToAddWarp=右擊綁定該位置
 botaniamisc.hasKeepIvy=附有堅毅之藤
 botaniamisc.active=&a啟用
 botaniamisc.inactive=&c關閉
@@ -133,7 +133,7 @@ botaniamisc.notCompleted=未完成
 botaniamisc.info=資訊
 botaniamisc.challengeInfo=瞭解關於挑戰
 botaniamisc.skyblockRangeTooLow=無效範圍,必須至少為250.
-botaniamisc.skyblockRangeTooHigh=無效範圍,不能比10000000(一千萬)更大.
+botaniamisc.skyblockRangeTooHigh=無效範圍,不能比1000000(一百萬)更大.
 botaniamisc.hideNotes=隱藏筆記
 botaniamisc.showNotes=顯示筆記
 botaniamisc.notes=筆記
@@ -336,7 +336,7 @@ botania.flowerType.misc=雜項花
 # CONFIGURATION
 blockBreakingParticles.enabled=破壞方塊粒子
 blockBreakingParticlesTool.enabled=工具破壞方塊粒子
-boundBlock.wireframe.enabled=繫結方塊線框
+boundBlock.wireframe.enabled=綁定方塊線框
 darkQuartz.enabled=啟用煙燻石英
 fallenKanade.enabled=啟用天降之奏
 manaEnchanter.enabled=啟用魔力附魔臺
@@ -344,7 +344,7 @@ manaFluxfield.enabled=啟用魔力轉換器
 relics.enabled=啟用諸神遺物
 18stones.enabled=啟用1.8版本的石頭
 ringOfOdin.fireResist=啟用奧丁之戒的抗火效果
-flower.forceCheck=花的物件檢查
+flower.forceCheck=花的對象檢查
 enderPickpocket.enabled=啟用終界之手
 thermalily.obsidian=熾玫瑰吸收黑曜石上的岩漿
 passiveWither.time=被動產能花凋零時間
@@ -500,7 +500,7 @@ achievement.botania:sparkCraft.desc=製作火花協助傳輸魔力
 achievement.botania:baubleWear=Inner Arts
 achievement.botania:baubleWear.desc=做出一件飾品並佩戴
 achievement.botania:manaCookieEat=腐れ外道とチョコレゐト
-achievement.botania:manaCookieEat.desc=注魔一塊魔力曲奇並吃掉
+achievement.botania:manaCookieEat.desc=注魔一塊魔力餅乾並吃掉
 achievement.botania:runePickup=Lilium Doll
 achievement.botania:runePickup.desc=用符文祭壇製作符文
 achievement.botania:manaBlasterShoot=M‘AIDER遭難ガール
@@ -572,7 +572,7 @@ achievement.botania:kingKey.desc=獲得戰利品:王之寶鑰
 achievement.botania:flugelEye=Angel of Death
 achievement.botania:flugelEye.desc=獲得戰利品:天翼族之眼
 achievement.botania:thorRing=One Step Layered
-achievement.botania:thorRing.desc=獲得戰利品:託爾之戒
+achievement.botania:thorRing.desc=獲得戰利品:托爾之戒
 achievement.botania:odinRing=回憶補時
 achievement.botania:odinRing.desc=獲得戰利品:奧丁之戒
 achievement.botania:lokiRing=Arithmetic
@@ -1452,7 +1452,7 @@ item.botania:signalFlare.name=訊號彈
 item.botania:manaTablet.name=魔力石板
 item.botania:manaGun.name=魔力脈衝槍
 item.botania:compositeLens.name=複合透鏡: %s %s
-item.botania:manaCookie.name=魔力曲奇
+item.botania:manaCookie.name=魔力餅乾
 item.botania:fertilizer.name=花肥
 item.botania:grassSeeds0.name=草地之種
 item.botania:grassSeeds1.name=寒地之種
@@ -1631,7 +1631,7 @@ item.botania:cosmetic26.name=橙色墨鏡
 item.botania:cosmetic27.name=大鼻子面具
 item.botania:cosmetic28.name=濃眉毛
 item.botania:cosmetic29.name=盾牌
-item.botania:cosmetic30.name=小馬鈴薯麵具
+item.botania:cosmetic30.name=小馬鈴薯面具
 item.botania:cosmetic31.name=任務人標誌
 item.botania:manaString.name=蘊魔絲線
 item.botania:swapRing.name=修正指環
@@ -1643,7 +1643,7 @@ item.botania:pinkinator.name=粉色手炮
 item.botania:infiniteFruit.name=禁忌之果
 item.botania:kingKey.name=王之寶鑰
 item.botania:flugelEye.name=天翼族之眼
-item.botania:thorRing.name=託爾之戒
+item.botania:thorRing.name=托爾之戒
 item.botania:odinRing.name=奧丁之戒
 item.botania:lokiRing.name=洛基之戒
 item.botania:aesirRing.name=諸神之戒
@@ -2060,7 +2060,7 @@ item.lokiRing.name=洛基之戒
 item.magnetRing.name=磁化指環
 item.magnetRingGreater.name=高階磁化指環
 item.manaBottle.name=瓶裝魔力
-item.manaCookie.name=魔力曲奇
+item.manaCookie.name=魔力餅乾
 item.manaGun.name=魔力脈衝槍
 item.manaInkwell.name=植物學家的筆墨
 item.manaMirror.name=魔力手鏡
@@ -2128,7 +2128,7 @@ item.terrasteelHelmReveal.name=泰拉鋼揭示頭盔
 item.terrasteelLegs.name=泰拉鋼護腿
 item.terraSword.name=泰拉之刃
 item.thornChakram.name=荊棘飛輪
-item.thorRing.name=託爾之戒
+item.thorRing.name=托爾之戒
 item.thunderSword.name=召雷者
 item.tinyPlanet.name=行星項鍊
 item.tornadoRod.name=天空法杖
@@ -2528,8 +2528,8 @@ botania.page.pureDaisy3=白色明亮而純潔
 botania.entry.wand=森林法杖
 botania.tagline.wand=你最重要的萬能扳手
 botania.page.wand0=對一個植物魔法師而言最普通的多用途工具就是&1森林法&0&1杖&0了。<br>這個法杖由一對任意顏色的&1神秘花瓣&0和幾根&1活木枝&0緊緊捆綁製成，許多地方都要用到它。
-botania.page.wand1=法杖有兩種模式，&4繫結模式&0與&4工作模式&0。&4繫結模式&0下shift右擊相應的方塊來選擇。再次shift右擊其他地方來繫結兩方塊。&4工作模式&0下shift右擊則不會繫結任何東西。<br>兩模式可透過shift右擊空氣來切換。
-botania.page.wand2=如果法杖沒有繫結到任何物件，shift右擊一個方塊讓它繞著所點選的軸旋轉。<br>比如，點選一個&1箱子&0的頂部就能旋轉它。能被旋轉的大多數方塊都有效。
+botania.page.wand1=法杖有兩種模式，&4綁定模式&0與&4工作模式&0。&4綁定模式&0下shift右擊相應的方塊來選擇。再次shift右擊其他地方來綁定兩方塊。&4工作模式&0下shift右擊則不會綁定任何東西。<br>兩模式可透過shift右擊空氣來切換。
+botania.page.wand2=如果法杖沒有綁定到任何對象，shift右擊一個方塊讓它繞著所點選的軸旋轉。<br>比如，點選一個&1箱子&0的頂部就能旋轉它。能被旋轉的大多數方塊都有效。
 botania.page.wand3=使用的花瓣決定了法杖顏色
 
 # -- RUNIC ALTAR
@@ -2537,10 +2537,10 @@ botania.entry.runeAltar=符文祭壇
 botania.tagline.runeAltar=為了更好的花或是物品的符文
 botania.page.runeAltar21=製作符文是植物魔法發展的一個重要而複雜的部分。首要的是，這種合成需要熟知一些&4魔力運用&0的知識。在進一步學習前，閱覽完&1植物魔法辭典&0中那些重要的條目（&o斜體&r書寫）或許能給你啟發。
 botania.page.runeAltar0=&1符文&0是複雜魔法裝置和植物的重要組成部分。<br>為了製作這些，需要&1符文祭壇&0。<br>為了使用&1符文祭壇&0，放置下來，透過右擊或簡單的投擲，新增你要合成的符文的原材料。
-botania.page.runeAltar1=透過將一個&1魔力發射器&0連線到祭壇以開始，再用&1森林法杖&0右擊。<br>很明顯能看出祭壇是否吸收了足夠多的&4魔力&0。這種情況下，只要在頂部扔一個&1活石&0再用法杖點選就能獲得你的符文。
+botania.page.runeAltar1=透過將一個&1魔力發射器&0連接到祭壇以開始，再用&1森林法杖&0右擊。<br>很明顯能看出祭壇是否吸收了足夠多的&4魔力&0。這種情況下，只要在頂部扔一個&1活石&0再用法杖點選就能獲得你的符文。
 botania.page.runeAltar2=合成&1符文祭壇&0。
 botania.page.runeAltar3=共計16種&1符文&0。<br>最基本最初級的符文是以&4四&0&4大元素&0命名的。中級符文則是以&4四季&0命名的，而最高階符文是以&4七宗罪&0命名的。此外還有一個單獨的&1符文：魔力&0。
-botania.page.runeAltar20=潛行空手右擊未接收魔力的&1符文祭壇&0時，則會取出上一個新增的物品。<br>最後，連線&1比較器&0，接收&4魔力&0時發出強度為&41&0的訊號，準備好合成符文時輸出強度為&42&0的訊號。
+botania.page.runeAltar20=潛行空手右擊未接收魔力的&1符文祭壇&0時，則會取出上一個新增的物品。<br>最後，連接&1比較器&0，接收&4魔力&0時發出強度為&41&0的訊號，準備好合成符文時輸出強度為&42&0的訊號。
 botania.page.runeAltar22=用於&1符文祭壇&0配方的任何符文都會作為催化劑，並在完成符文配方後返還。<br>類似於&1花葯臺&0，在一次合成完成後用空手右擊該方塊會將上一次所用的物品放入其中，便於快速大量的合成。
 botania.page.runeAltar4=&1水之符文&0。
 botania.page.runeAltar5=&1地之符文&0。
@@ -2602,7 +2602,7 @@ botania.page.mIntro2=掌握&4魔力&0的藝術需要先學習如何使用&1太�
 # -- MANA SPREADER
 botania.entry.spreader=魔力發射器
 botania.tagline.spreader=你忠實的魔力傳送器
-botania.page.spreader0=&1魔力發射器&0是運用&4魔力&0中最重要的一部分。<br>這是一個允許從點A到點B傳遞&4魔力&0的方塊。放置在地上時，它會面朝六個基本方向中的一個。手持&1森林法杖&0shift右擊它，就能照點選位置調整它的朝向。可用&4繫結模式&0的法杖讓它指向其他方塊。
+botania.page.spreader0=&1魔力發射器&0是運用&4魔力&0中最重要的一部分。<br>這是一個允許從點A到點B傳遞&4魔力&0的方塊。放置在地上時，它會面朝六個基本方向中的一個。手持&1森林法杖&0shift右擊它，就能照點選位置調整它的朝向。可用&4綁定模式&0的法杖讓它指向其他方塊。
 botania.page.spreader1=手持&1森林法杖&0
 botania.page.spreader2=&1魔力發射器&0有一個很小的內部&4魔力&0快取，這個快取能被附近的&4產能花&0填充。要檢視&1魔力&0&1發射器&0的快取量需要一根&1森&0&1林法杖&0，如最後一頁所示。<br>注意需要用法杖右擊才能看到快取的量。
 botania.page.spreader3=手持&1森林法杖&0將會顯示一條發射器朝向的光線，末端停留在目標處。常亮的閃爍光點就是&4魔力流失&0開始的地方。<br>如果目標處的方塊可以接收&4魔力&0，並且不是滿的，發射器就會發出一條&4魔力脈衝&0，它會飛向目標，並將&4魔力&0輸送給它。
@@ -2628,7 +2628,7 @@ botania.page.pool6=製作&1魔力花瓣&0
 botania.page.pool11=製作&1魔力玻璃&0，透明且無縫的玻璃。
 botania.page.pool12=製作&1線&0
 botania.page.pool13=使用&1蘊魔絲線&0製作&1蜘蛛網&0
-botania.page.pool7=注魔&1魔力曲奇&0，味道好極了。
+botania.page.pool7=注魔&1魔力餅乾&0，味道好極了。
 
 # -- SPARKS
 botania.entry.sparks=火花
@@ -2695,7 +2695,7 @@ botania.page.lens22=&1虛化透鏡&0是個有趣的透鏡。透過利用&1奧秘
 botania.page.lens23=虛化透鏡
 botania.page.lens24=&1磁化透鏡&0，正如它的名字，使&4魔力脈衝&0能被附近可接收&4魔&0&4力&0的方塊吸引。這使得脈衝的速度有所減緩。
 botania.page.lens25=合成透鏡
-botania.page.lens26=&1爆炸透鏡&0給&4魔力脈衝&0注入熵熱，使它在撞上不能接收&4魔力&0的物件時以爆炸的形式釋放能量。
+botania.page.lens26=&1爆炸透鏡&0給&4魔力脈衝&0注入熵熱，使它在撞上不能接收&4魔力&0的對象時以爆炸的形式釋放能量。
 botania.page.lens27=合成透鏡
 botania.page.lens28=&1推力透鏡&0賦予&4魔力脈衝&0能對任何附近的&4下落物品&0，&4經驗球&0甚至是&4下落方塊&0產生影響，使它們沿著脈衝的運動方向移動。
 botania.page.lens29=合成透鏡
@@ -2718,7 +2718,7 @@ botania.page.manaTablet2=別把它放在口袋裡，它有可能會折彎（iPho
 # -- MANA MIRROR
 botania.entry.manaMirror=魔力手鏡
 botania.tagline.manaMirror=行動式可移除魔力連結
-botania.page.manaMirror0=&1魔力手鏡&0就是類似於&1魔力石板&0的&4魔力&0儲存物品。它能繫結至一個&1魔力池&0並且能讓其他物品從中抽取&4魔力&0。<br>將鏡子與魔力池繫結，只需要用手鏡&4shift右擊&0池子就可以。手鏡不能以其他方式輸入或輸出魔力。
+botania.page.manaMirror0=&1魔力手鏡&0就是類似於&1魔力石板&0的&4魔力&0儲存物品。它能綁定至一個&1魔力池&0並且能讓其他物品從中抽取&4魔力&0。<br>將鏡子與魔力池綁定，只需要用手鏡&4shift右擊&0池子就可以。手鏡不能以其他方式輸入或輸出魔力。
 botania.page.manaMirror1=鏡子鏡子牆上的鏡子...
 
 # -- MANA DETECTOR
@@ -2753,7 +2753,7 @@ botania.tagline.elvenLenses=新能力!高階魔力透鏡
 botania.page.elvenLenses0=是時候利用來自亞爾夫海姆的知識了，同時也有了一批新的&1魔力透鏡&0供你體驗<br>不像那些世間所擁有的平凡透鏡，這些透鏡有更廣泛的功能...
 botania.page.elvenLenses1=首先是&1塗色透鏡&0。&1塗色透鏡&0需要染成十六種顏色之一才能工作。當它碰到了一個可染色的方塊（&1羊毛，陶瓦或是玻璃&0...）它會將任何方塊染成與&4魔力脈衝&0本身相同的顏色。看起來對&4羊&0同樣有效。
 botania.page.elvenLenses2=塗色透鏡
-botania.page.elvenLenses3=&1傳送透鏡&0是個有趣的透鏡。其發出的脈衝，在接觸到&1力量傳遞器&0時將會傳送到&1力量傳遞器&0繫結的方塊處且不會出現魔力損耗。其次，當它與&1挖掘透鏡&0組合成複合透鏡（&1挖掘透鏡&0必須是可見的），這會使得脈衝不會破壞&力量傳遞器&0或&1活塞&0，並且會將被破壞的方塊傳送至脈衝起點。
+botania.page.elvenLenses3=&1傳送透鏡&0是個有趣的透鏡。其發出的脈衝，在接觸到&1力量傳遞器&0時將會傳送到&1力量傳遞器&0綁定的方塊處且不會出現魔力損耗。其次，當它與&1挖掘透鏡&0組合成複合透鏡（&1挖掘透鏡&0必須是可見的），這會使得脈衝不會破壞&力量傳遞器&0或&1活塞&0，並且會將被破壞的方塊傳送至脈衝起點。
 botania.page.elvenLenses4=傳送透鏡
 botania.page.elvenLenses5=&1變向透鏡&只會在&1魔力發射器&0上工作。其發出的脈衝在接觸&1魔力發射器&0時，不僅會發生普通的&4魔力&0傳輸，還會使得接受該脈衝的發射器朝向發射該脈衝的發射器。
 botania.page.elvenLenses6=變向透鏡
@@ -2782,7 +2782,7 @@ botania.page.poolCart4=這不是管道
 # -- SPARK TINKERER
 botania.entry.sparkChanger=火花工匠臺
 botania.tagline.sparkChanger=用紅石加強對火花的控制
-botania.page.sparkChanger0=&1火花工匠臺&0是個能改變&1火花升級&0的方塊，只要將其放在&1魔力池&0或其他接有&1火花&0的方塊上就能讓它們相連線。<br>只要用&1火花升級&0右擊&1火花工匠臺&0就能將升級裝入，再次右擊即可取下。
+botania.page.sparkChanger0=&1火花工匠臺&0是個能改變&1火花升級&0的方塊，只要將其放在&1魔力池&0或其他接有&1火花&0的方塊上就能讓它們相連接。<br>只要用&1火花升級&0右擊&1火花工匠臺&0就能將升級裝入，再次右擊即可取下。
 botania.page.sparkChanger1=當&1火花工匠臺&0收到紅石訊號時，它會在相連的&1火花&0中隨機挑選一個與自身所存升級類型不同的火花，並用儲存的升級替換&1該火花&0的升級。<br>儲存的升級可以透過&1漏斗&0一類的途徑匯出，使用比較器也可以辨別升級的類型。
 botania.page.sparkChanger2=哈哈，水火相容...
 
@@ -2799,7 +2799,7 @@ botania.entry.fIntro=功能的介紹
 botania.tagline.fIntro=用魔力做事的花
 botania.page.fIntro0=植物魔法師生產的&4魔力&0有許多地方可以用到，其中一個就是&4功能花&0。<br>這些花會從附近的&1魔力池&0抽取&4魔力&0，用以完成它們所定的任務。<br>注意它們不能直接從&1魔力發&0&1射器&0獲取魔力。
 botania.page.fIntro1=所有的&4功能花&0，就像&4產能花&0一樣有一小部分&4魔力&0的快取。<br>檢視&4魔力&0的標準方法就是，用&1森林法杖&0右擊更新魔力讀條。
-botania.page.fIntro2=這些花會記住它們抽取&4魔力&0的那個&1魔力池&0。它們只會從自己被種下時最近的池子（或是之後最近放置的，如果沒有的話），僅此一個，除非這個池子被移除。可用&4繫結模式&0的法杖將它繫結到另一個池子。
+botania.page.fIntro2=這些花會記住它們抽取&4魔力&0的那個&1魔力池&0。它們只會從自己被種下時最近的池子（或是之後最近放置的，如果沒有的話），僅此一個，除非這個池子被移除。可用&4綁定模式&0的法杖將它綁定到另一個池子。
 botania.page.fIntro3=最後，製作時用到&1紅石根&0的功能花。花的效果能用紅石控制。
 botania.page.fIntro4=&1紅石根&0方便紅石控制
 
@@ -2813,7 +2813,7 @@ botania.page.flowerShrinking1=就像手辦一樣
 botania.entry.flowerSpeed=延遲控制
 botania.tagline.flowerSpeed=改變花的工作時間
 botania.page.flowerSpeed0=與那些會把物品丟在地上的&4功能型花朵&0互動時有個問題，就是如何確保它們井然有序地工作。<br>把花種在&1灰化土&0上會讓它們在拾取物品前延遲少許幾秒，這樣可以做出一個有“優先順序”的分類系統。若是把花種在&1菌絲&0上，其延遲會更大。
-botania.page.flowerSpeed1=這個系統還可以藉助&1寒地之種&0和&1菌絲孢子&0擴充套件到&1浮空花&0上。<br>對於兩朵延遲等級一樣的花（或者無延遲），&4產能花&0（例如&1火紅蓮&0）會先於&4功能花&0（例如&1漏斗花&0）撿起物品。若是兩朵一模一樣的花呢？這是個秘密。
+botania.page.flowerSpeed1=這個系統還可以藉助&1寒地之種&0和&1菌絲孢子&0擴展到&1浮空花&0上。<br>對於兩朵延遲等級一樣的花（或者無延遲），&4產能花&0（例如&1火紅蓮&0）會先於&4功能花&0（例如&1漏斗花&0）撿起物品。若是兩朵一模一樣的花呢？這是個秘密。
 
 # -- JADED AMARANTHUS
 botania.entry.jadedAmaranthus=翡翠莧
@@ -2930,7 +2930,7 @@ botania.page.loonium1=&o箱子箱子我需要箱子&r!
 # -- DAFFOMILL
 botania.entry.daffomill=扇水仙
 botania.tagline.daffomill=用風移動物品
-botania.page.daffomill0=&1扇水仙&0就像個風扇。它會消耗少量&4魔力&0推動它前方的任何物品。<br>使用&1森林法杖&0shift右擊可以調整朝向。它實時的朝向可以透過風粒子的效果來判斷。
+botania.page.daffomill0=&1扇水仙&0就像個風扇。它會消耗少量&4魔力&0推動它前方的任何物品。<br>使用&1森林法杖&0shift右擊可以調整朝向。它即時的朝向可以透過風粒子的效果來判斷。
 botania.page.daffomill1=&o風電機？不，我就是個風扇&r。
 
 # -- VINCULOTUS
@@ -2943,7 +2943,7 @@ botania.page.vinculotus1=用你的指尖輕觸這朵黑蓮
 botania.entry.spectranthemum=凌空薊
 botania.tagline.spectranthemum=傳送物品
 botania.page.spectranthemum0=長途運輸物品是一個艱鉅的任務。水路和&1扇水仙&0也沒法簡單完成這個任務。&1凌空薊&0會消耗少量&4魔力&0將周圍的掉落物傳送到另一個地點。傳送過一次之後，其他同類的花就不能用於傳送該種物品。
-botania.page.spectranthemum1=為了指定物品的去向，可以使用&1森林法杖&0的繫結模式來繫結這朵花和某個方塊，就像綁到魔力池上一樣。僅在12格以內有效。檢視這朵花繫結的方塊就像檢視魔力池傳輸&4魔力&0那樣，潛行時用法杖指向它即可。
+botania.page.spectranthemum1=為了指定物品的去向，可以使用&1森林法杖&0的綁定模式來綁定這朵花和某個方塊，就像綁到魔力池上一樣。僅在12格以內有效。檢視這朵花綁定的方塊就像檢視魔力池傳輸&4魔力&0那樣，潛行時用法杖指向它即可。
 botania.page.spectranthemum2=這朵花受&4區塊載入機制&0所限， 因此它不會作用於未載入的區塊。這裡就不多加敘述了。<br>&o推薦查詢："Chunks and Chicken"，"Anchors of the World"。
 botania.page.spectranthemum3=&o(n)spooky(n+2)me&r.
 
@@ -2979,7 +2979,7 @@ botania.entry.gIntro=產能的介紹
 botania.tagline.gIntro=消耗資源產生魔力
 botania.page.gIntro0=&4生產魔力&0應是每個植物魔法師最優先的事項。幸運的是有一系列&4產能花&0能勝任這項工作。<br>這些花，就如它們的名字那樣，產生&4魔力&0，既是主動也是被動的。除非另有說明，所有&4產能&0&4花&0在特定條件下才會被動產生&4魔力&0。
 botania.page.gIntro1=所有的&4產能花&0，不同於&4功能花&0那樣有少量&4魔力&0快取。<br>檢視&4魔力&0的標準方法就是，用&1森林法杖&0右擊更新魔力讀數。<br>這些魔力會被存入附近最近的&1魔力發射器&0中。
-botania.page.gIntro2=注意這些花會記住它們存入&4魔力&0的&1魔力發射器&0。它們只會存入被種下時最近的發射器（或之後放置得最近的發射器，如果種下時沒有的話），僅此一個，除非該發射器被移除。可用&4繫結模式&0的法杖將它繫結到另一個發射器。
+botania.page.gIntro2=注意這些花會記住它們存入&4魔力&0的&1魔力發射器&0。它們只會存入被種下時最近的發射器（或之後放置得最近的發射器，如果種下時沒有的話），僅此一個，除非該發射器被移除。可用&4綁定模式&0的法杖將它綁定到另一個發射器。
 
 # -- CAVEATS OF PASSIVE GENERATION
 botania.entry.passiveGen=被動產能的注意事項
@@ -3056,7 +3056,7 @@ botania.page.kekimurus1=&oFlaxbeard之花就是它了&r。
 
 # -- GOURMARYLLIS
 botania.entry.gourmaryllis=彼方蘭
-botania.tagline.gourmaryllis=它能吃魔力曲奇嗎?
+botania.tagline.gourmaryllis=它能吃魔力餅乾嗎?
 botania.page.gourmaryllis0=&1彼方蘭&0是朵飢餓的花。它會吃掉它附近小範圍內的一切食物，並轉為&4魔力&0。<br>問題在於，它在一定時間內只能消化某種食物，消化完成時便會製造出&4魔力&0。它所發現的其他食物，也會被吃掉但不產生任何魔力。
 botania.page.gourmaryllis1=這朵花消化美食的時間取決於其營養值，通俗來說，就是食物所含的飽食度。<br>因此，一個&1牛排&0需要4秒來消化，一個&1胡蘿蔔&0則需要2秒，一個&1麵包&0就需要2。5秒，以此類推。
 botania.page.gourmaryllis2=&4魔力&0的產量也取決於這個值，食物越有營養它的效率就越高。舉例來說，單個&1牛排&0能比兩根&1胡蘿蔔&0產生更多的&1魔力&0，無論是總量還是每秒的。
@@ -3153,7 +3153,7 @@ botania.page.manaAlchemy21=將&1陶瓦&0變成&1紅沙&0
 botania.page.manaAlchemy22=粉碎&1黏土&0&1和磚塊&0
 botania.page.manaAlchemy23=製作&1劣質土&0
 botania.page.manaAlchemy24=&1草類&0的轉化
-botania.page.manaAlchemy25=迴歸平凡的花
+botania.page.manaAlchemy25=回歸平凡的花
 
 # -- BOTANICAL BREWERY
 botania.entry.brewery=植物釀造
@@ -3221,7 +3221,7 @@ botania.entry.incense=藥劑薰香
 botania.tagline.incense=區域釀造效果
 botania.page.incense0=&4藥劑&0以液態形式存在時可以提供多樣化的效果。然而持續時間卻是它的短板，藥水多了還佔空間。如果用&1薰香&0代替瓶子就能解決這個問題了，它們也能像普通的瓶子那樣被灌入&4藥劑&0的效果，但需要約10倍&4魔力&0才行。
 botania.page.incense1=&1薰香&0能透過右擊放在&1香盤&0上，這時再用&1打火石&0右擊就能將其點燃。一旦點著，薰香就不能取下了。<br>在需要替換前，一根薰香能燃燒60倍於對應藥水時長的時間。
-botania.page.incense2=燃著&1薰香&0的&1香盤&0將會提供注入&4藥劑&0的效果，以香盤為中心24格以內的所有玩家都會受到影響。<br>但不是所有的&4藥劑&0效果都能注入&1薰香&0，比如&4瞬間治療&0和&1傷&0&1害吸收&0就不能注入，薰香也不能有一個以上的效果。
+botania.page.incense2=燃著&1薰香&0的&1香盤&0將會提供注入&4藥劑&0的效果，以香盤為中心30格以內的所有玩家都會受到影響。<br>但不是所有的&4藥劑&0效果都能注入&1薰香&0，比如&4瞬間治療&0和&1傷&0&1害吸收&0就不能注入，薰香也不能有一個以上的效果。
 botania.page.incense5=對於喜歡薰香的自動化狂魔而言，&1薰香&0能透過&1漏斗&0或其他輸入方式接收物品。有薰香時&1比較器&0會輸出強度為1的訊號，燃燒的時候強度則是2。<br>最後，如果一束&1引燃透鏡&0發出的&4魔力脈衝&0擊中了有薰香的香盤，就會將其點著。
 botania.page.incense3=薰香是勝香
 botania.page.incense4=放上薰香
@@ -3290,8 +3290,8 @@ botania.page.craftCrate1=物品遵循由左到右由上至下的原則（這裡�
 botania.page.craftCrate2=製作合成佔位符
 botania.page.craftCrate3=完成合成，一共需要兩步。<br>首先，在9個欄中填滿合成所需的物品或佔位符就會顯示出合成結果，佔位符和任何副產物（比如製作蛋糕時的桶），這就是最簡單的方法。
 botania.page.craftCrate4=用&1森林法杖&0右擊這個箱子（注意：&1發射器&0也能做到）就會開始用其中的物品合成並噴出產物。<br>如果該過程失敗就會直接噴出其中所有的物品。
-botania.page.craftCrate7=使箱子連線&1比較器&0會根據內部的物品數輸出紅石訊號，在用其製造機械時這非常有價值。
-botania.page.craftCrate5=合成&1鑽石鎬&0的示例
+botania.page.craftCrate7=使箱子連接&1比較器&0會根據內部的物品數輸出紅石訊號，在用其製造機械時這非常有價值。
+botania.page.craftCrate5=合成&1鑽石鎬&0的範例
 botania.page.craftCrate6=葡萄牙製造
 botania.page.craftCrate8=&1機巧箱&0也能裝上模板。用於鎖定配方中特定的槽，阻止物品進入這些槽，起到類似佔位符的作用。<br>只有少量的基礎模板，右擊機巧箱即可使用（不會消耗模板）。
 botania.page.craftCrate9=9種不同的模板
@@ -3323,7 +3323,7 @@ botania.entry.cocoon=隨想之繭
 botania.tagline.cocoon=孵化屬於你的動物
 botania.page.cocoon0=繭通常是進化與蛻變的象徵。<br>製作一個&1隨想之繭&0並把它放在地上會慢慢地將其中的基本元素進化轉變為&1小動物&0。很多情況下不會演變成農場動物，而可能是更為稀有的，與眾不同的，比如1狼&0或&1馬&0
 botania.page.cocoon1=聽說給繭&1綠寶石&0會稍微改變繭的產出<br>也許真的會有什麼人來驗證一下這個。
-botania.page.cocoon2=新世界，烏託邦
+botania.page.cocoon2=新世界，烏托邦
 
 # -- MANASTORM CHARGE
 botania.entry.manaBomb=魔力風暴
@@ -3466,7 +3466,7 @@ botania.page.openBucket1=Lewis的紀念品
 # -- ROD OF THE BIFROST
 botania.entry.rainbowRod=彩虹橋法杖
 botania.tagline.rainbowRod=製造彩虹橋,以及夢幻建築方塊的法杖
-botania.page.rainbowRod0=&4彩虹橋&0，連線人界與神域的橋樑。<br>儘管這個物品，&1彩虹橋法杖&0不是用來那麼做的，它讓持有者透過消耗一些&4魔力&0右擊，向他所看的方向延伸出一座彩虹橋。
+botania.page.rainbowRod0=&4彩虹橋&0，連接人界與神域的橋樑。<br>儘管這個物品，&1彩虹橋法杖&0不是用來那麼做的，它讓持有者透過消耗一些&4魔力&0右擊，向他所看的方向延伸出一座彩虹橋。
 botania.page.rainbowRod1=這座橋可以多到幾百個方塊，但會在十五秒後消失。<br>同一時間內一支&1彩虹橋法杖&0只能創造一座橋，只有之前的橋消失後才能創造下一個。
 botania.page.rainbowRod6=它可以給&1活木化身&0使用。如果這樣做，他會在自己的前方視野範圍內，為每一個試圖走過的玩家架起彩虹橋<br>這個過程化身需要&4魔力&0，並且可以給它一個紅石訊號以關閉它。
 botania.page.rainbowRod2=跟我來!!開闢出一條道路前行!
@@ -3543,7 +3543,7 @@ botania.page.gravityRod2=為什麼是亞麻？
 botania.entry.regenIvy=永恆常春藤
 botania.tagline.regenIvy=附著在物品上,消耗魔力修復耐久的常春藤
 botania.page.regenIvy0=儘管&1魔力鋼&0和&1源質鋼&0能用&4魔力&0保護自身，其他的工具和護甲卻沒有這種能力。<br>可以給幾乎所有物品附上一些&1永恆常春藤&0，使它們能用&4魔&0&4力&0修復。
-botania.page.regenIvy1=使用的話，只需將常春藤和目標工具，以及3個在鐵砧上修理該工具的材料（比如&1鑽石鎬&0用的就是&1鑽石&0）<br>由於沒有直接連線到材料，這樣消耗的&4魔力&0比起&1魔力鋼&0的會多很多。
+botania.page.regenIvy1=使用的話，只需將常春藤和目標工具，以及3個在鐵砧上修理該工具的材料（比如&1鑽石鎬&0用的就是&1鑽石&0）<br>由於沒有直接連接到材料，這樣消耗的&4魔力&0比起&1魔力鋼&0的會多很多。
 botania.page.regenIvy2=帶上你的煉獄扁斧
 
 # -- ROD OF THE ARCANE BARRAGE
@@ -3563,7 +3563,7 @@ botania.page.craftingHalo2=只會遵循選單的料理是無味的
 # -- LENS CLIP
 botania.entry.clip=透鏡夾
 botania.tagline.clip=魔力脈衝槍的多透鏡升級
-botania.page.clip0=&1魔力脈衝槍&0作為一個強大而萬能的工具，它的缺陷就在於每次最多隻能儲存一個&1透鏡&0.將&1透鏡夾&0和&1魔力脈衝槍&0在合成欄合成後，就能讓它儲存最多6個透鏡。<br>就像他們常說的，沒有槍的俄羅斯輪盤可不算賭博...
+botania.page.clip0=&1魔力脈衝槍&0作為一個強大而萬能的工具，它的缺陷就在於每次最多只能儲存一個&1透鏡&0.將&1透鏡夾&0和&1魔力脈衝槍&0在合成欄合成後，就能讓它儲存最多6個透鏡。<br>就像他們常說的，沒有槍的俄羅斯輪盤可不算賭博...
 botania.page.clip1=新增和取出&1透鏡&0就像之前做的那樣，要注意的是，只會按照脈衝槍當前的槽取出或裝入透鏡。<br>Shift右擊&1魔力脈衝槍&0即可切換槽位。同時也會改變所選的透鏡，前提是槽內裝了透鏡。
 botania.page.clip2=透鏡太多？合而為一，自由切換吧!
 
@@ -3635,8 +3635,8 @@ botania.page.terraAxe1=這還沒完呢
 
 # -- FLORAL OBEDIENCE STICK
 botania.entry.obedienceStick=植物遵從法杖
-botania.tagline.obedienceStick=繫結眾花於一身
-botania.page.obedienceStick0=沒人理解原理，但將一些&1魔力鋼錠&0加上&1活木枝&0就能製造以枚將附近的花全部繫結在一個點上的裝置。<br>要使用&1植物遵從法杖&0，拿著它請右擊&1魔力發射器&0或者&1魔力池&0就會將附近所有（有效的）花朵繫結其中。
+botania.tagline.obedienceStick=綁定眾花於一身
+botania.page.obedienceStick0=沒人理解原理，但將一些&1魔力鋼錠&0加上&1活木枝&0就能製造以枚將附近的花全部綁定在一個點上的裝置。<br>要使用&1植物遵從法杖&0，拿著它請右擊&1魔力發射器&0或者&1魔力池&0就會將附近所有（有效的）花朵綁定其中。
 botania.page.obedienceStick1=這不是一個愚蠢的新時代帽子
 
 # -- SLIME IN A BOTTLE
@@ -3692,8 +3692,8 @@ botania.page.enderEyeBlock1=MY BRAND
 # -- FORCE RELAY
 botania.entry.pistonRelay=力量傳遞器
 botania.tagline.pistonRelay=除去活塞推動力
-botania.page.pistonRelay0=看樣子給&1活塞&0注入&4魔力&0會產生有趣的副作用。<br>這個方塊會撕裂空間構造，將任何活塞給它的推力傳給繫結方塊。
-botania.page.pistonRelay1=將它繫結到方塊，用&1森林法杖&0右擊它，再右擊要繫結的方塊。<br>此外，這個方塊高度不穩定，並且有可能出現預料外的情況，使用時務必小心。它也不能被黏性活塞推拉，因此可用於構建類似"框架"的結構。
+botania.page.pistonRelay0=看樣子給&1活塞&0注入&4魔力&0會產生有趣的副作用。<br>這個方塊會撕裂空間構造，將任何活塞給它的推力傳給綁定方塊。
+botania.page.pistonRelay1=將它綁定到方塊，用&1森林法杖&0右擊它，再右擊要綁定的方塊。<br>此外，這個方塊高度不穩定，並且有可能出現預料外的情況，使用時務必小心。它也不能被黏性活塞推拉，因此可用於構建類似"框架"的結構。
 botania.page.pistonRelay2=給&1活塞&0注入&4魔力&0。
 
 # -- HAND OF ENDER
@@ -3709,7 +3709,7 @@ botania.page.enderHand1a=就像是4G版的終界箱
 botania.entry.enderDagger=靈魂匕首
 botania.tagline.enderDagger=如黃油搬擊殺終界人的匕首
 botania.page.enderDagger0=那些&4終界人&0。他們是繼&4苦力怕&0之後第二惱人的。我詛咒，想出它的人一定是和&onotch&r喝多了。<br>然而，給一般的匕首注入它們的能量，就能做出&1靈魂匕首&0，一把能像切黃油般對付&1終界&0&1人&0的匕首。
-botania.page.enderDagger1=由於注魔的關係這把匕首隻能承受很少的擊殺量，並且所用的能量阻止了&1魔力鋼&0獲取&4魔&0&4力&0預防磨損，它就和普通的工具一樣了。一切都是為了那個怪物。
+botania.page.enderDagger1=由於注魔的關係這把匕首只能承受很少的擊殺量，並且所用的能量阻止了&1魔力鋼&0獲取&4魔&0&4力&0預防磨損，它就和普通的工具一樣了。一切都是為了那個怪物。
 botania.page.enderDagger2=靈魂的衝擊
 
 # -- LIFE IMBUER
@@ -3722,20 +3722,20 @@ botania.page.spawnerClaw2=暗影巨龍
 # -- RED STRING
 botania.entry.redString=紅線
 botania.tagline.redString=遠端容器還有各種遠端裝置
-botania.page.redString0=Lore說過上帝將一條紅線系在了那些命中註定會互相影響各自生命的人們的腳踝處。這啟發了發明家們想出了一種遠端連線方塊的方法，並命名為&1紅線&0。用這種精緻的材料製成的方塊可面朝6個基礎方向，並且在一定範圍內與它能找到的第一個有效且可相容的方塊繫結。
-botania.page.redString1=每個&4紅線&0方塊都有自己不同的繫結標準，但是每個變體都有相同的繫結距離要求。如果方塊已建立繫結，則玩家手持&1森林法杖&0就會看到線。<br>中間的方塊不會阻擋方塊之間的連線。最後，&1紅線&0方塊不能被繫結
+botania.page.redString0=Lore說過上帝將一條紅線系在了那些命中註定會互相影響各自生命的人們的腳踝處。這啟發了發明家們想出了一種遠端連接方塊的方法，並命名為&1紅線&0。用這種精緻的材料製成的方塊可面朝6個基礎方向，並且在一定範圍內與它能找到的第一個有效且可相容的方塊綁定。
+botania.page.redString1=每個&4紅線&0方塊都有自己不同的綁定標準，但是每個變體都有相同的綁定距離要求。如果方塊已建立綁定，則玩家手持&1森林法杖&0就會看到線。<br>中間的方塊不會阻擋方塊之間的連接。最後，&1紅線&0方塊不能被綁定
 botania.page.redString2=你是否正處於緊要關頭？
-botania.page.redString3=首先，&1紅線容器&0可以任何容器（&1箱子&0，&1熔爐&0，&1漏斗&0等）繫結，物品可用&1漏斗&0或者其它方法放入其中。物品會被放入與之繫結的容器中，並且會從與匯入&紅線容器&0相同的方位進入到對應的容器中。
+botania.page.redString3=首先，&1紅線容器&0可以任何容器（&1箱子&0，&1熔爐&0，&1漏斗&0等）綁定，物品可用&1漏斗&0或者其它方法放入其中。物品會被放入與之綁定的容器中，並且會從與匯入&紅線容器&0相同的方位進入到對應的容器中。
 botania.page.redString4=&1紅線容器&0。
-botania.page.redString5=&1紅線發射器&0與&1發射器&0或&1投擲器&0繫結，它的功能與&1紅線容器&0相似，物品會從與匯入&紅線發射器&0相同的方位進入到對應的容器中。當給它一個紅石訊號時，&1發射器&0或&1投擲器&0便會發射。
+botania.page.redString5=&1紅線發射器&0與&1發射器&0或&1投擲器&0綁定，它的功能與&1紅線容器&0相似，物品會從與匯入&紅線發射器&0相同的方位進入到對應的容器中。當給它一個紅石訊號時，&1發射器&0或&1投擲器&0便會發射。
 botania.page.redString6=&1紅線發射器&0。
-botania.page.redString7=&1紅線施肥器&0可以與任何能被&1骨粉&0催熟的方塊繫結。對著&1紅線施肥器&0使用&1骨粉&0會對與之繫結的方塊施肥。
+botania.page.redString7=&1紅線施肥器&0可以與任何能被&1骨粉&0催熟的方塊綁定。對著&1紅線施肥器&0使用&1骨粉&0會對與之綁定的方塊施肥。
 botania.page.redString8=&1紅線施肥器&0。
-botania.page.redString9=&1紅線比較器&0可與任何狀態可被讀取的&1容器&0，比如&1箱子&0，&1魔力池&0，&1符文祭壇&0等繫結。將一個&1比較器&0向外指著這個方塊放置會發出與&1比較器&0抵著與之繫結方塊放置相同的訊號。
+botania.page.redString9=&1紅線比較器&0可與任何狀態可被讀取的&1容器&0，比如&1箱子&0，&1魔力池&0，&1符文祭壇&0等綁定。將一個&1比較器&0向外指著這個方塊放置會發出與&1比較器&0抵著與之綁定方塊放置相同的訊號。
 botania.page.redString10=&1紅線比較器&0。
-botania.page.redString11=&1紅線繼電器&0是個有趣的方塊。任何帶效果的花均可放置於其上。該方塊會與任何花繫結當該方塊頂部有一朵花時，這朵花不會做任何事，該方塊會獲取這朵花的所有屬性，並且將像那朵花一樣運作，彷彿其自身就是一朵花。
+botania.page.redString11=&1紅線繼電器&0是個有趣的方塊。任何帶效果的花均可放置於其上。該方塊會與任何花綁定當該方塊頂部有一朵花時，這朵花不會做任何事，該方塊會獲取這朵花的所有屬性，並且將像那朵花一樣運作，彷彿其自身就是一朵花。
 botania.page.redString12=&1紅線繼電器&0。
-botania.page.redString13=最後，&1紅線攔截器&0可與任何複雜方塊繫結（比如&1箱子&0，&1熔爐&0，&1花葯臺&0，等）。每當它所繫結的方塊被玩家右擊使用時，攔截器會發射一個紅石訊號。
+botania.page.redString13=最後，&1紅線攔截器&0可與任何複雜方塊綁定（比如&1箱子&0，&1熔爐&0，&1花葯臺&0，等）。每當它所綁定的方塊被玩家右擊使用時，攔截器會發射一個紅石訊號。
 botania.page.redString14=&1紅線攔截器&0。
 
 # -- FLUGEL TIARA
@@ -3752,12 +3752,12 @@ botania.page.flightTiara3=添上羽翼（它們隨時都可以切換）
 # -- BASICS OF CORPOREA
 botania.entry.corporea=多媒體的基礎知識
 botania.tagline.corporea=物品管理系統
-botania.page.corporea0=&4多媒體&0是一個利用終界的能量和世界的空白空間來瞬間從點A到點B傳輸物品的魔力系統，無需任何連線部件。<br>這個系統透過&1火花&0的變種來運作，&1多媒體火花&0。這和普通的&1火花&0有一些共性，但也有一些區別。
+botania.page.corporea0=&4多媒體&0是一個利用終界的能量和世界的空白空間來瞬間從點A到點B傳輸物品的魔力系統，無需任何連接部件。<br>這個系統透過&1火花&0的變種來運作，&1多媒體火花&0。這和普通的&1火花&0有一些共性，但也有一些區別。
 botania.page.corporea1=首先，它們可以放在任何&4容器&0上方，例如&1箱子&0或&1發射器&0，不能是&4魔力容器&0，其次，有兩種&1多媒&0&1體火花&0，基礎的&1多媒體火花&0和&1主媒體火花&0。這些火花在類似網路的系統內工作，每個&1主媒&0&1體火花&0代表一個&4多媒體網路&0，其中的每個火花都可以與網路內的其他火花互動。
 botania.page.corporea2=當&1多媒體火花&0被放置或操作時，每個火花都會對周圍任何火花操作，將它們新增到一個&1主媒體火花&0所代表的網路內並繼續對周圍火花操作，形成鏈式反應。雖然每個火花只能涉及很短距離，但組合之後，整個網路可以擁有近乎無限的距離。
 botania.page.corporea3=&1多媒體火花&0可以檢視下方的容器，但只能從上方輸入物品。每個&1多媒體火花&0具有檢視網路內其他火花及其內容的功能，以及必要時命令它們的能力，取決於下方的方塊類型。
 botania.page.corporea4=需要注意的是&1主媒體火花&0作為網路的一部分，它提取的容器內不能有物品。<br>還有，網路不需要的物品會被動操作。多媒體沒有將新物品新增到網路的能力，這些應該用&1漏斗&0或其它方法實現。
-botania.page.corporea5=和普通的&1火花&0一樣，&1多媒體火&0&1花&0也有擴充套件方法，就是上色的能力。在世界裡，在火花的周圍漂浮著一個圖示，使用&1花粉&0右擊火花可以改變顏色。這些顏色定義了網路。火花只能與其它有相同顏色的火花在同一個網路內。
+botania.page.corporea5=和普通的&1火花&0一樣，&1多媒體火&0&1花&0也有擴充方法，就是上色的能力。在世界裡，在火花的周圍漂浮著一個圖示，使用&1花粉&0右擊火花可以改變顏色。這些顏色定義了網路。火花只能與其它有相同顏色的火花在同一個網路內。
 botania.page.corporea6=火花染色的能力使得近距離形成多個不同&4多媒體網路&0成為可能，不會相互干擾。<br>檢視網路和移除火花的做法和普通火花的一樣。最後，將2個同色的&1主媒體火花&0放得太近或許是個壞主意，可能會導致衝突或奇怪的現象。
 botania.page.corporea7=製作&1多媒體火花&0
 botania.page.corporea8=製作&1主媒體火花&0
@@ -3838,8 +3838,8 @@ botania.page.blackHoleTalisman3=就像雷電，但雙倍歡樂
 # -- LUMINIZER TRANSPORT
 botania.entry.luminizerTransport=微光傳送
 botania.tagline.luminizerTransport=翱翔天空
-botania.page.luminizerTransport0=&1微光&0作為一種運送玩家和其他活著的生物——透過光的小徑——的簡單手段。<br>&1微光&0可以作為方塊放置。要使&1微光&0工作，你需要將其中一個微光繫結到另一個上，透過&1森林法杖&0的繫結模式進行繫結。右擊一個&1微光&0會將點選者傳送到繫結的&1微光&0所在位置。
-botania.page.luminizerTransport1=兩個&1微光&0之間傳送距離不大於20米，但你可以透過連結成網路設計一個長距且複雜的路徑。<br>兩個&1微光&0之間只能單向傳輸，除非相互繫結它們。然而如果這麼做就會形成一個死迴圈。<br>此外，多個&1微光&0可以指向一個終點。
+botania.page.luminizerTransport0=&1微光&0作為一種運送玩家和其他活著的生物——透過光的小徑——的簡單手段。<br>&1微光&0可以作為方塊放置。要使&1微光&0工作，你需要將其中一個微光綁定到另一個上，透過&1森林法杖&0的綁定模式進行綁定。右擊一個&1微光&0會將點選者傳送到綁定的&1微光&0所在位置。
+botania.page.luminizerTransport1=兩個&1微光&0之間傳送距離不大於20米，但你可以透過連結成網路設計一個長距且複雜的路徑。<br>兩個&1微光&0之間只能單向傳輸，除非相互綁定它們。然而如果這麼做就會形成一個無限循環。<br>此外，多個&1微光&0可以指向一個終點。
 botania.page.luminizerTransport2=微光走向未來
 botania.page.luminizerTransport3=給&1微光&0加一些紅石就能製作&1探測微光&0。它在功能和使用方法上與&1微光&0類似，但它會在有生物經過或是作為終點到達時發射一個&4紅石脈衝&0。
 botania.page.luminizerTransport4=你準備繪製了嗎？
@@ -4055,13 +4055,13 @@ botania.page.baubleBox1=它甚至能當船使!
 # -- THE PORTAL TO ALFHEIM
 botania.entry.aIntro=精靈傳送門
 botania.tagline.aIntro=旅行的下一步...
-botania.page.aIntro0=據說過去，&4精靈&0曾與&4Minecrafters&0共享世界。然而未知的變故，使得他們被禁止回到自己的世界，&4艾爾夫海姆&0。<br>他們一直以來都在嘗試著橋接兩個世界，最終製作傳送門的方法被髮明瞭出來。
+botania.page.aIntro0=據說過去，&4精靈&0曾與&4Minecrafters&0共享世界。然而未知的變故，使得他們被禁止回到自己的世界，&4艾爾夫海姆&0。<br>他們一直以來都在嘗試著橋接兩個世界，最終製作傳送門的方法被發明了出來。
 botania.page.aIntro1=製作這個傳送門看樣子不是個簡單的工作，需要一些特別的材料。如下：8個&1活木&0方塊，3個&1微光活木&0方塊，1個&1精靈門&0&1核心&0（繼續讀），2個&1魔力池&0和2個&1自然水晶&0（繼續讀）。
 botania.page.aIntro2=製作&1精靈門核心&0
 botania.page.aIntro3=合成&1自然水晶&0
 botania.page.aIntro4=加上&1微光活木&0
 botania.page.aIntro5=要開啟傳送門，只需用&1森林法&0&1杖&0右擊核心。<br>門需要兩個池子中大量的&4魔&0&4力&0來開啟，之後就只會緩慢抽取微量保持自身供能。如果&4魔&0&4力&0耗盡了，連結就會被破壞。
-botania.page.aIntro6=開啟門所需的&4魔力&0量遠多於維持所需的，因此關閉傳送門想節省&4魔力&0的做法是下下策。<br>此外，它的連線不足以強到能讓生物透過，但&4物品&0似乎可以。
+botania.page.aIntro6=開啟門所需的&4魔力&0量遠多於維持所需的，因此關閉傳送門想節省&4魔力&0的做法是下下策。<br>此外，它的連接不足以強到能讓生物透過，但&4物品&0似乎可以。
 botania.page.aIntro7=這本書裡關於&1亞爾夫海姆&0的情報也只有這麼多了，或許你&4讓精靈看看這本書&0能獲得更多情報。<br>他們也許還會回報大量關於其神秘構造的知識。
 
 # -- A MESSAGE FROM ELVEN GARDE
@@ -4069,9 +4069,9 @@ botania.entry.elfMessage=來自愛爾文·加爾得的訊息
 botania.tagline.elfMessage=肯定的回覆. Yup
 botania.page.elfMessage0=
 # ^ This is blank on purpose
-botania.page.elfMessage1=&o致以問候。我們注意到我們的傳送門被其他世界的連線開啟了。說起來的確有些震驚。感謝你向我們提供你所在世界的知識庫，讓我們能瞭解到在離開那裡之後的事，真的過去很久了呢，我們也很高興能看到那裡的一切安好。
+botania.page.elfMessage1=&o致以問候。我們注意到我們的傳送門被其他世界的連接開啟了。說起來的確有些震驚。感謝你向我們提供你所在世界的知識庫，讓我們能瞭解到在離開那裡之後的事，真的過去很久了呢，我們也很高興能看到那裡的一切安好。
 botania.page.elfMessage2=&o經過與愛爾文·加爾德高階議會的討論，我們決定與您合作。你看，你的"植物魔法辭典"讓我們知道了諸多很難入手的你所在世界的資源，因為這些資源根本不存在於我們的土地。
-botania.page.elfMessage3=&o你所建立的連線十分脆弱，生物無法穿過，你現在應該已經知道了。然而，這也有積極的一面，我們兩個世界之間的時間連線是不同步的，那就是為何你這麼快就拿回了書。
+botania.page.elfMessage3=&o你所建立的連接十分脆弱，生物無法穿過，你現在應該已經知道了。然而，這也有積極的一面，我們兩個世界之間的時間連接是不同步的，那就是為何你這麼快就拿回了書。
 botania.page.elfMessage4=&o談到魔力和其他魔法能量，我們有充足的量，所以不用擔心傳送門在我們這一側關閉。讓我們展望未來，為了我們兩個文明的發展，我們約定交換彼此缺乏的資源。
 botania.page.elfMessage5=&o我們讓最好的文士寫下了我們世界的一些知識以分享，你可以像檢視你的知識一樣在你的辭典裡找到它們。我們希望這能啟發你並鼓勵你與我們持續交易下去。
 botania.page.elfMessage6=&o最後，注意如果你送來我們沒有約好交易的東西，我們會將它當作送給我們的禮物，提醒一下。不過我們還是更希望與你交換資源。<br>誠摯的問候愛爾文·加爾得高階議會。
@@ -4111,7 +4111,7 @@ botania.page.gaiaRitualHardmode2=製作&1蓋亞魂錠&0。
 # -- THE RELICS OF THE AESIR
 botania.entry.relics=諸神的遺物
 botania.tagline.relics=是神話?還是真實?
-botania.page.relics0=關於亞爾夫海姆的高階種族有著這樣一個傳說："轉動命運之骰的人將會得到神的恩賜"。這些恩賜之物被稱作&1諸&0&1神的遺物&0，傳言它們獨一無二並且會與持有者的靈魂相繫結，也就是說僅有被恩賜其物之人才能將其使用。<br>但或許，那只是一個傳說而已。
+botania.page.relics0=關於亞爾夫海姆的高階種族有著這樣一個傳說："轉動命運之骰的人將會得到神的恩賜"。這些恩賜之物被稱作&1諸&0&1神的遺物&0，傳言它們獨一無二並且會與持有者的靈魂相綁定，也就是說僅有被恩賜其物之人才能將其使用。<br>但或許，那只是一個傳說而已。
 
 # -- THE RELICS OF THE AESIR II
 botania.entry.relicInfo=諸神的遺物 II
@@ -4136,9 +4136,9 @@ botania.page.flugelEye0=不同於偽造的&1天翼族之冠&0，&1天翼族之�
 botania.page.flugelEye1=這種傳送不僅僅消耗&4魔力&0而且不能跨維度傳送，真是令人悲傷。<br>除此之外，簡單的手持&1天翼族之眼&0允許&1天翼族之冠&0限制更少，當然這使得消耗更高。
 
 # -- RING OF THOR
-botania.entry.thorRing=託爾之戒
+botania.entry.thorRing=托爾之戒
 botania.tagline.thorRing=因為泰拉粉碎者不夠強大
-botania.page.thorRing0=&4亞瑟王&0所持有的三神戒之一，&1託爾之戒&0，戴上這枚戒指的人將擁有雷神&4託爾&0的力量。這種力量能夠極大地增加&1泰拉粉碎者&0啟用時的開採範圍。<br>這枚戒指能夠與另外兩枚&4亞瑟王&0的戒指結合形成一個最強的戒指。
+botania.page.thorRing0=&4亞瑟王&0所持有的三神戒之一，&1托爾之戒&0，戴上這枚戒指的人將擁有雷神&4托爾&0的力量。這種力量能夠極大地增加&1泰拉粉碎者&0啟用時的開採範圍。<br>這枚戒指能夠與另外兩枚&4亞瑟王&0的戒指結合形成一個最強的戒指。
 
 # -- RING OF LOKI
 botania.entry.lokiRing=洛基之戒
@@ -4162,7 +4162,7 @@ botania.page.elvenLore2=&o與神域阿斯加德相撞，天啟之中的兩個世
 botania.page.elvenLore3=&o殺死了生活在那裡的大部分巨人，現況仍無從得知。有趣的是，霧之國似乎並未像火之國那樣受到影響。那裡存在著的生命形式都是未知的，我們只能承認破壞對那裡影響甚微。最後，對我們自身，(...)
 botania.page.elvenLore4=&o對亞爾夫海姆的精靈們而言，破壞使我們的世界產生了分裂。由於極度不穩定的生存環境，火精靈與水精靈的數量都被大幅削減。而風精靈得益於自身卓越的飛行能力，他們幾乎毫髮無損。(...)
 botania.page.elvenLore5=&o影精靈們也只受到了很小的影響。那段時間，我們文明的前景十分迷茫，我們也僅能住在夢之木搭成的臨時小屋中，所以重建的過程不太困難。我們在阿斯加德的使者阿萊文目睹了這一切的發生，一切都發生得太快(...)
-botania.page.elvenLore6=&o雷神託爾用錘子粉碎了彩虹橋，她命令居住在人類國度米德加德的所有精靈們疏散撤離，萬幸她沒有受什麼傷，至少記錄上是這麼寫的。不管怎樣，幾千年過去了，她早已離去。而如今我們主要擔心的還是米德加德的狀況。(...)
+botania.page.elvenLore6=&o雷神托爾用錘子粉碎了彩虹橋，她命令居住在人類國度米德加德的所有精靈們疏散撤離，萬幸她沒有受什麼傷，至少記錄上是這麼寫的。不管怎樣，幾千年過去了，她早已離去。而如今我們主要擔心的還是米德加德的狀況。(...)
 botania.page.elvenLore7=&o彩虹橋的崩塌使得各個世界之間的聯絡都被切斷了，但我們在那裡所留下的魔力定會再一次給世界注入生命的活力，無論是動物，植物還是真菌，也無論它們是自然的還是魔法的。希望它足以創造出能和我們交流聯絡的智慧生物，我們等待著這一天。
 
 # - MISCLANEOUS
@@ -4245,7 +4245,7 @@ botania.page.tinyPotato1=將它放在Kickstarter網站上就起效了
 botania.entry.headCreating=頭顱製造
 botania.tagline.headCreating=製造玩家的頭顱
 botania.page.headCreating0=一個特別的精靈咒語，配合一些材料和一個&1命名牌&0，就能根據命名牌上所寫，創造出被描述者頭顱的複製品。<br>雖然並不知道原理如何，但似乎可以用&1符文祭壇&0來仿製它。
-botania.page.headCreating2=有一個社群中的小組，致力於製造裝飾性頭顱。與本詞典中的其他頁不同，點選頁面左側的&1線上檢視&0按鈕後，會跳轉到一個網站，其上有一個ID列表，都是可以用來複制頭顱的名字。不過請注意，這個表不是植物魔法任何形式的附屬，你也可以透過其他方式弄到頭顱。
+botania.page.headCreating2=有一個社群中的小組，致力於製造裝飾性頭顱。與本詞典中的其他頁不同，點選頁面左側的&1線上檢視&0按鈕後，會跳轉到一個網站，其上有一個ID列表，都是可以用來複製頭顱的名字。不過請注意，這個表不是植物魔法任何形式的附屬，你也可以透過其他方式弄到頭顱。
 botania.page.headCreating1=在遊戲中獲得你的頭
 
 # -- AZULEJO -- http://en.wikipedia.org/wiki/Azulejo
@@ -4254,7 +4254,7 @@ botania.tagline.azulejo=藍白裝飾方塊
 botania.page.azulejo0=&1阿茲勒赫瓷磚&0是種裝飾方塊，它們是被摹制了藍白相間花紋的瓷磚。要製作它們，只需要一些&1青金石&0和一個&1石英塊&0即可。<br>之後，再將它放入合成欄就可以在12種不同的樣式之間切換。
 botania.page.azulejo1=花樣的圖案
 botania.page.azulejo2=製作一個&1阿茲勒赫瓷磚&0
-botania.page.azulejo3=各種樣式間迴圈
+botania.page.azulejo3=各種樣式間循環
 
 # -- STARFIELD CREATOR
 botania.entry.starfield=星空製造器
@@ -4284,7 +4284,7 @@ botania.page.phantomInk1=你想找誰？
 # -- STONE ALCHEMY
 botania.entry.stoneAlchemy=岩石鍊金
 botania.tagline.stoneAlchemy=製造新的石頭
-botania.page.stoneAlchemy0=用&1鍊金催化器&0就能做出新類型的&1石頭&0。你只需將一個&1石頭&0投入催化的魔力池中，它就會變成另一種石頭（依次迴圈）。<br>類似&1海晶石&0，一些學者表示這項技術來自未來。這些石頭及它們製成的磚塊也能做成樓梯和臺階。
+botania.page.stoneAlchemy0=用&1鍊金催化器&0就能做出新類型的&1石頭&0。你只需將一個&1石頭&0投入催化的魔力池中，它就會變成另一種石頭（依次循環）。<br>類似&1海晶石&0，一些學者表示這項技術來自未來。這些石頭及它們製成的磚塊也能做成樓梯和臺階。
 botania.page.stoneAlchemy1=製作不同的石頭
 botania.page.stoneAlchemy2=磨光
 botania.page.stoneAlchemy3=砌磚
@@ -4301,7 +4301,7 @@ botania.entry.challenges=挑戰
 botania.tagline.challenges=自我挑戰
 botania.page.challenges0=&1挑戰&0在&1植物魔法辭典&0首頁的左側點選性狀像杯子的圖示進入。這正如其名，玩家只使用&1Botania&0和&1Minecraft&0自身的特性來建立一個機制完成挑戰。<br>當然，你也可以運用其它mod的物品來完成，但是那樣就沒什麼樂趣了。
 botania.page.challenges1=當然所有的挑戰都是有可能實現的。它們只需要一些關於紅石的思考與知識和&1Botania&0的裝置。<br>強烈建議不要使用其它mod來完成挑戰，如果你僅僅放置下一個方塊就立即解決問題了的就算不上是真正的挑戰。
-botania.page.challenges2=挑戰並不是義務，也並不會提供什麼物質上的獎勵。它們只是純粹地建議用&1Botania&0能出做什麼樣的只能的自動化。挑戰專案需要手動標記已完成。<br>它應該讓人們記住世界的邊界是人們的想象力，所以不要在這兒的想法上停止!
+botania.page.challenges2=挑戰並不是義務，也並不會提供什麼物質上的獎勵。它們只是純粹地建議用&1Botania&0能出做什麼樣的只能的自動化。挑戰項目需要手動標記已完成。<br>它應該讓人們記住世界的邊界是人們的想像力，所以不要在這兒的想法上停止!
 
 # -- CACOPHONIUM
 botania.entry.cacophonium=不和諧之音

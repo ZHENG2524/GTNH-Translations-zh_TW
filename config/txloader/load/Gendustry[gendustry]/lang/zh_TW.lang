@@ -162,7 +162,7 @@ gendustry.cover.error.none=沒有錯誤
 
 # ==== CHROMOSOMES (should match forestry) ====
 
-gendustry.chromosome.FLOWER_PROVIDER=採蜜物件
+gendustry.chromosome.FLOWER_PROVIDER=採蜜對象
 gendustry.chromosome.GIRTH=幹圍
 gendustry.chromosome.SPEED=工作速度
 gendustry.chromosome.YIELD=產量
