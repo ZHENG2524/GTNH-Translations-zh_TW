@@ -888,7 +888,7 @@ gt.blockmachines.multimachine.FOG.upgrades=升級
 gt.blockmachines.multimachine.FOG.milestones=里程碑
 gt.blockmachines.multimachine.FOG.inversion=反轉
 
-gt.blockmachines.multimachine.FOG.fuelinfotext.1=在諸神之鍛爐完成搭建併成型後，僅僅啟動機器並不能使其工作。鍛爐需要一定量的§b恆星燃料§6（物品形式的）以啟動。
+gt.blockmachines.multimachine.FOG.fuelinfotext.1=在諸神之鍛爐完成搭建並成型後，僅僅啟動機器並不能使其工作。鍛爐需要一定量的§b恆星燃料§6（物品形式的）以啟動。
 gt.blockmachines.multimachine.FOG.fuelinfotext.2=恆星燃料的需求量取決於當前的燃料消耗係數，該係數可在控制器的燃料配置選單中設定。預設最大值為5，但之後可透過升級提高。恆星燃料的消耗按如下公式計算：
 gt.blockmachines.multimachine.FOG.fuelinfotext.3=係數*25*1.2^係數
 gt.blockmachines.multimachine.FOG.fuelinfotext.4=恆星燃料可以透過輸入匯流排供應。它會週期性的消耗並快取在鍛爐內部。快取的恆星燃料足夠時，機器便會真正開始執行（允許模組連接），並將消耗的恆星燃料轉換為儲存的§b星輝燃料§6。
@@ -2203,7 +2203,7 @@ gt.blockmachines.multimachine.tm.microwave.desc.1=機器啟動時開啟一個計
 gt.blockmachines.multimachine.tm.microwave.desc.2=計時器執行時，機器中的一切都會受到傷害
 gt.blockmachines.multimachine.tm.microwave.desc.3=機器也會自動收集內部掉落物
 gt.blockmachines.multimachine.tm.microwave.desc.4=可透過參數儀進行配置
-gt.blockmachines.multimachine.tm.microwave.desc.5=(別塞只凋零進去)
+gt.blockmachines.multimachine.tm.microwave.desc.5=(別塞隻凋零進去)
 gt.blockmachines.multimachine.tm.teslaCoil.hint.0=1 - 基礎倉室、電容倉或特斯拉基座機械方塊
 gt.blockmachines.multimachine.tm.teslaCoil.hint.1=2 - 鈦框架
 gt.blockmachines.multimachine.tm.teslaCoil.desc.0=特斯拉電塔的控制器方塊

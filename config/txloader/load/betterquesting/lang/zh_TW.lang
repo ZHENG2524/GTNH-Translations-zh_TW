@@ -453,7 +453,7 @@ betterquesting.quest.bbaqMVmnQFyjDT-CHJKqQQ.desc=你已經獲得了第一批紙�
 
 # Quest: Your First Flint Sword
 betterquesting.quest.h_PK8qnyR9CBUoOhT9nwzA.name=§2§l你的第一把燧石劍
-betterquesting.quest.h_PK8qnyR9CBUoOhT9nwzA.desc=是時候升級一下你的木劍了。%n%n你只需要一根木棍、一根骨頭和一個燧石就可以製作這把新武器。不過，推薦你多收集一些燧石，用於修復這把劍。%n%n你暫時還不能用它殺只凋零，但之後你還可以升級、改進這把武器。
+betterquesting.quest.h_PK8qnyR9CBUoOhT9nwzA.desc=是時候升級一下你的木劍了。%n%n你只需要一根木棍、一根骨頭和一個燧石就可以製作這把新武器。不過，推薦你多收集一些燧石，用於修復這把劍。%n%n你暫時還不能用它殺隻凋零，但之後你還可以升級、改進這把武器。
 
 
 ## Quest Line: Tier 0.5 - Steam
@@ -1776,7 +1776,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF8A.desc=512桶還無法滿足你？ 大
 
 # Quest: Caging a Demon - Wither Killing Chamber
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF9w.name=§6§l囚禁一個惡魔————凋零屠宰場
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF9w.desc=曾經想要抓只凋零,但搭建囚牢的唯一的選擇是不可移動的基岩？ 既然能合成玄鋼,那麼你就可以製造加強黑曜石,凋零炸不動它. 如果你有電動刷怪籠提供凋零骷髏頭,那麼加強黑曜石構成的囚牢對於手動殺死甚至自動化屠宰凋零很有用.%n%n[note]提示:與原版黑曜石不同,加強黑曜石可以透過活塞移動,這可能會派上用場.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF9w.desc=曾經想要抓隻凋零,但搭建囚牢的唯一的選擇是不可移動的基岩？ 既然能合成玄鋼,那麼你就可以製造加強黑曜石,凋零炸不動它. 如果你有電動刷怪籠提供凋零骷髏頭,那麼加強黑曜石構成的囚牢對於手動殺死甚至自動化屠宰凋零很有用.%n%n[note]提示:與原版黑曜石不同,加強黑曜石可以透過活塞移動,這可能會派上用場.[/note]
 
 # Quest: Advanced Compressor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFKA.name=§6§l進階壓縮機
@@ -2393,7 +2393,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALoQ.desc=用流體加熱器加熱你製�
 
 # Quest: Getting the most out of your Bauxite.
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALog.name=§9§l充分利用你的鋁土礦
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALog.desc=不同於直接熱離，使用更合適的處理方式可以讓你從鋁土礦中獲得更多的鎵，併產出大量的金紅石和氧化鋁。%n%n首先，製作一些鋁土泥漿。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALog.desc=不同於直接熱離，使用更合適的處理方式可以讓你從鋁土礦中獲得更多的鎵，並產出大量的金紅石和氧化鋁。%n%n首先，製作一些鋁土泥漿。
 
 # Quest: Keeping your energy hatch from overheating
 betterquesting.quest.pXRqb1HyQYSjtHp9dt1xZg.name=§9§l防止能源倉過熱
@@ -2422,7 +2422,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1A.desc=就是字面的意思. 你可�
 
 # Quest: Tier 4 (EV)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAsA.name=§a§l第4階段(EV)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAsA.desc=這一階段的主要目標是製造一個2階火箭併成功登陸火星. 由於你的機器陸續都會到達EV級別,基地的整體耗電量也有了大幅度的提高.因此你需要重新考慮一下你的發電配置. 這一階段將有發電相關的任務來讓你確保基地的電力供應.%n%n"多方塊結構"分頁中有一些任務對你有幫助:大型燃氣渦輪、大型內燃引擎和採礦場.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAsA.desc=這一階段的主要目標是製造一個2階火箭並成功登陸火星. 由於你的機器陸續都會到達EV級別,基地的整體耗電量也有了大幅度的提高.因此你需要重新考慮一下你的發電配置. 這一階段將有發電相關的任務來讓你確保基地的電力供應.%n%n"多方塊結構"分頁中有一些任務對你有幫助:大型燃氣渦輪、大型內燃引擎和採礦場.
 
 # Quest: Dimensional Goal: Mars
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAug.name=§a§l目標:火星
@@ -2843,7 +2843,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGjw.desc=QBit晶圓由奈米CPU晶圓、
 
 # Quest: ASoC - Advanced System on a Chip
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGlQ.name=§b§lASoC進階晶片級系統
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGlQ.desc=ASOC,全稱為先進片上系統.它會用於一款全新的多方塊機器,精密組裝機.%n%n與SoC一樣,ASoC也將用於製造更便宜的HV和EV電路板.%n%n不過,你需要等到ZPM才能製造出更便宜的EV電路板.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGlQ.desc=ASOC,全稱為進階晶片級系統.它會用於一款全新的多方塊機器,精密組裝機.%n%n與SoC一樣,ASoC也將用於製造更便宜的HV和EV電路板.%n%n不過,你需要等到ZPM才能製造出更便宜的EV電路板.
 
 # Quest: Polybenzimidazole
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGmw.name=§b§l聚苯並咪唑
@@ -3300,7 +3300,7 @@ betterquesting.quest.8zpQos1hR1CbwmWldvxSpg.desc=加熱地獄合金碎片是個�
 
 # Quest: Netherite Materials
 betterquesting.quest.9dt9i3MYRa-NB6KROtAYFA.name=§c§l地獄合金材料
-betterquesting.quest.9dt9i3MYRa-NB6KROtAYFA.desc=完成地獄合金產線併成功搭建了Mk1核融合反應爐後，你終於可以獲取§5§l硼電漿§r了。它是各種§4§l地獄合金材料§r所需的原料。%n%n這些材料在接下來的遊戲中非常重要，並且會被廣泛用於各種物品和材料。因此，在你繼續推進進度時，升級產線的電力分配和所用配方非常重要。%n%n[note]在產線升級方面，UHV級電力和量子操縱者是最重要的里程碑。[/note]%n%n[warn]你必須使用工業（電漿）電弧爐。常規電弧爐是不夠用的。[/warn]
+betterquesting.quest.9dt9i3MYRa-NB6KROtAYFA.desc=完成地獄合金產線並成功搭建了Mk1核融合反應爐後，你終於可以獲取§5§l硼電漿§r了。它是各種§4§l地獄合金材料§r所需的原料。%n%n這些材料在接下來的遊戲中非常重要，並且會被廣泛用於各種物品和材料。因此，在你繼續推進進度時，升級產線的電力分配和所用配方非常重要。%n%n[note]在產線升級方面，UHV級電力和量子操縱者是最重要的里程碑。[/note]%n%n[warn]你必須使用工業（電漿）電弧爐。常規電弧爐是不夠用的。[/warn]
 
 # Quest: Automated Mining
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAyQ.name=§c§l自動挖掘
@@ -3729,7 +3729,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.desc=UV階段你需要用到中子�
 
 # Quest: Data Bank
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbw.name=資料庫
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbw.desc=現在你可能已經對裝配線需要的快閃記憶體數量感到不知所措了。TecTech提供了一個解決方式：資料庫。它允許你儲存16個以上的快閃記憶體，還可以同時連線到多條裝配線。%n%n將控制器方塊放置在離地至少1格高的位置，然後對其使用多方塊機器全息投影機以檢視結構。資料庫需要維護倉和一個至少EV的能源倉，不過如果你新增了很多資料存取倉和資料庫傳送介面的話，耗能會遠超EV，所以現在用LuV能源倉作為出發點是不錯的選擇。執行資料庫，然後使用三錄儀掃描主方塊即可獲知其具體耗能。%n%n[note]譯者注: 耗電=2048x資料倉數量x資料庫傳送介面數量。[/note]%n%n此任務要求的方塊數量低於你實際需要的數量，因為這取決於你會用多少資料存取倉和傳送介面，這兩種倉室加起來不超過15個。%n%n用裝配線接收介面替換掉裝配線上原來的資料存取倉，再使用光纜將其連線到資料庫上的主介面，併為倉室和光纜塗上相同顏色。%n%n[note]如果你不太清楚各種倉室該放在哪裡，請在使用投影機後留意左下角的聊天欄。填充方塊為電腦機械方塊。[/note]%n%nWIKI 資料庫：[url]gtnh.huijiwiki.com/p/411[/url]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbw.desc=現在你可能已經對裝配線需要的快閃記憶體數量感到不知所措了。TecTech提供了一個解決方式：資料庫。它允許你儲存16個以上的快閃記憶體，還可以同時連線到多條裝配線。%n%n將控制器方塊放置在離地至少1格高的位置，然後對其使用多方塊機器全息投影機以檢視結構。資料庫需要維護倉和一個至少EV的能源倉，不過如果你新增了很多資料存取倉和資料庫傳送介面的話，耗能會遠超EV，所以現在用LuV能源倉作為出發點是不錯的選擇。執行資料庫，然後使用三錄儀掃描主方塊即可獲知其具體耗能。%n%n[note]譯者注: 耗電=2048x資料倉數量x資料庫傳送介面數量。[/note]%n%n此任務要求的方塊數量低於你實際需要的數量，因為這取決於你會用多少資料存取倉和傳送介面，這兩種倉室加起來不超過15個。%n%n用裝配線接收介面替換掉裝配線上原來的資料存取倉，再使用光纜將其連線到資料庫上的主介面，並為倉室和光纜塗上相同顏色。%n%n[note]如果你不太清楚各種倉室該放在哪裡，請在使用投影機後留意左下角的聊天欄。填充方塊為電腦機械方塊。[/note]%n%nWIKI 資料庫：[url]gtnh.huijiwiki.com/p/411[/url]
 
 # Quest: Paint-by-Numbers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKdg.name=填色遊戲
@@ -3994,7 +3994,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0g.desc=凱芙拉可以用於部分高�
 
 # Quest: Space Elevator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0w.name=太空電梯
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0w.desc=太空電梯是一個模組化結構.它可以安裝不同的太空電梯模組,以承擔如挖礦/抽取流體/組裝等不同的任務.%n%n開始時,你的太空電梯將擁有6個模組插槽.透過升級結構中的加速軌道方塊,加速軌道Mk-III將使你的太空電梯支援12個模組插槽,加速軌道Mk-V將擴展太空電梯至24個模組插槽.加速軌道方塊的等級也將影響能使用的太空電梯模組的最高等級.模組之間不共享I/O,即每個模組的介面中只能看到自己的I/O插槽.為了啟動太空電梯,你只需要為其中央結構供能,能量將自動分配給所有已插入的模組.%n%n插入模組併為其提供正確的I/O後,可以使用參數對其進行進一步配置.%n%n你可以在NEI檢視哪些流體可以透過太空鑽機模組抽取.它在工作時將消耗1A-UHV.氣體類型和行星類型是你需要調節的參數.%n%n在NEI中還可以檢視太空採礦模組可以獲得的所有礦石.部署無人機,安裝目標礦物所需要的鑽頭和連桿,並提供算力支援以及氦、鉍或氡電漿.提供更高等級的電漿會加速配方和並增加從配方中獲得的額外堆疊數量.透過調整參數,你可以設定並行數量,過載和距離.當無人機鑽頭配置與你設定的參數同時滿足多個配方時,模組將進行考慮權重的隨機選擇,你可以在NEI中檢視配方權重.%n%n太空電梯還可以讓你前往其他星球,但這是單程票,千萬注意!%n%n採礦模組還有循環模式.在靜態模式下,它將保持你設定好的距離.而在循環模式下,它將在每次配方檢查後更改其距離(你可以配置允許的距離範圍和每次改變的步長).%n%n這裡有一個很好的電子表格，可用於檢視這些插槽的材料機會和其他值:[url]https://docs.google.com/spreadsheets/d/1xRApa3HnQiJDstr8I5csIi24Mx4mJNsalRJh8PVa52M/edit#gid=1497391303[/url].%n%n[note]可以透過控制器存取傳送功能.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0w.desc=太空電梯是一個模組化結構.它可以安裝不同的太空電梯模組,以承擔如挖礦/抽取流體/組裝等不同的任務.%n%n開始時,你的太空電梯將擁有6個模組插槽.透過升級結構中的加速軌道方塊,加速軌道Mk-III將使你的太空電梯支援12個模組插槽,加速軌道Mk-V將擴展太空電梯至24個模組插槽.加速軌道方塊的等級也將影響能使用的太空電梯模組的最高等級.模組之間不共享I/O,即每個模組的介面中只能看到自己的I/O插槽.為了啟動太空電梯,你只需要為其中央結構供能,能量將自動分配給所有已插入的模組.%n%n插入模組並為其提供正確的I/O後,可以使用參數對其進行進一步配置.%n%n你可以在NEI檢視哪些流體可以透過太空鑽機模組抽取.它在工作時將消耗1A-UHV.氣體類型和行星類型是你需要調節的參數.%n%n在NEI中還可以檢視太空採礦模組可以獲得的所有礦石.部署無人機,安裝目標礦物所需要的鑽頭和連桿,並提供算力支援以及氦、鉍或氡電漿.提供更高等級的電漿會加速配方和並增加從配方中獲得的額外堆疊數量.透過調整參數,你可以設定並行數量,過載和距離.當無人機鑽頭配置與你設定的參數同時滿足多個配方時,模組將進行考慮權重的隨機選擇,你可以在NEI中檢視配方權重.%n%n太空電梯還可以讓你前往其他星球,但這是單程票,千萬注意!%n%n採礦模組還有循環模式.在靜態模式下,它將保持你設定好的距離.而在循環模式下,它將在每次配方檢查後更改其距離(你可以配置允許的距離範圍和每次改變的步長).%n%n這裡有一個很好的電子表格，可用於檢視這些插槽的材料機會和其他值:[url]https://docs.google.com/spreadsheets/d/1xRApa3HnQiJDstr8I5csIi24Mx4mJNsalRJh8PVa52M/edit#gid=1497391303[/url].%n%n[note]可以透過控制器存取傳送功能.[/note]
 
 # Quest: Extract what you want
 betterquesting.quest.LzCq9t0cT4-_TizIr_Iq_A.name=提取你想要的
@@ -5739,7 +5739,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHmw.desc=下一階的建築之杖是鑽�
 
 # Quest: Botany
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHoA.name=植物學
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHoA.desc=植物學(Botany)這個mod為方塊和玻璃提供了更多顏色,以及簡單的瓷磚圖案,或者用瓷磚作坊做出更複雜的圖案.  現在,你需要做個鐵質泥鏟.%n%n這個mod會產生大量的蝴蝶,所以務必把你的花園放在地下或者玻璃房子裡.蝴蝶會在你的領地周圍擴散開來,感染樹葉併產生更多的蝴蝶,造成延遲...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHoA.desc=植物學(Botany)這個mod為方塊和玻璃提供了更多顏色,以及簡單的瓷磚圖案,或者用瓷磚作坊做出更複雜的圖案.  現在,你需要做個鐵質泥鏟.%n%n這個mod會產生大量的蝴蝶,所以務必把你的花園放在地下或者玻璃房子裡.蝴蝶會在你的領地周圍擴散開來,感染樹葉並產生更多的蝴蝶,造成延遲...
 
 # Quest: Finding Flowers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHoQ.name=尋花
@@ -6417,7 +6417,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADZg.desc=一次熔鍊多達九件物品�
 
 # Quest: Cleanroom
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADrA.name=§6§l超淨間
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADrA.desc=更加先進(也更加潔淨!)的電路板需要在無塵環境下才能製作.為了得到無塵環境我們需要超淨間.超淨間是個有趣的多方塊結構,因為你將在它的§o內部§r放置其他機器!%n%n超淨間是整體大小在3x4x3到15x15x15之間的中空多方塊結構.超淨間的底部並不需要是正方形,長方形也可以.頂層由過濾機外殼構成,除了邊緣,它是塑膠混凝土方塊.控制器必須位於頂層的中心.如果超淨間的長或寬是雙數,那麼控制器可以放在中心兩塊(或四塊)中的任意一塊.結構的其餘部分均由塑膠混凝土方塊搭建而成.%n%n其中最多30%%的塑膠混凝土方塊可以用其它的方塊或材料代替：%n%n一扇防爆門可以讓你進出無塵室.請確保門是關著的,否則超淨間會迅速失去潔淨度.旅行錨和電梯也可以使用,如果需要,甚至可以將它們嵌入地板中.%n%n你可以使用線纜二極體或機器外殼,來自動透過牆壁輸送電力和材料.但是在為你的內部機器更新換代時你要萬分小心.務必拆下舊的機器外殼和線纜二級管,然後用新的更高電壓的替換,否則你一定會很傷心的.如果只是用於傳輸物品,那就不用管等級的事.%n%n如果你想看到內部,可以使用任何EV級別以上的玻璃,例如防爆玻璃和魔力玻璃.如果超淨間沒有成型,請注意30%%的限制：問題往往由你放置了太多玻璃導致的.這個多方塊結構的耗電量有點不同尋常,一開始是40EU/t,然後逐漸降低.但即使是在使用40EU/t的情況下,要給它足夠的電,單個LV能源倉就足夠了,你往往會用MV電的.請記住,這隻適用於超淨間,並不是一個普適規則.%n%n讓我們現在先造一個5x5x5大小的超淨間,你以後可以根據需要對它進行擴建.給它通電,讓它執行,直到潔淨度達到100%%.如果潔淨度低於100%%,超淨間內的機器就有機率吞掉在其中製作的物品,因此你要讓超淨間始終保持執行狀態!%n%n任何維護問題都會使潔淨度上限降低10%%.使用行動式掃描器,工業資訊屏,或使用維護提示覆蓋板配上紅石燈或蜂鳴報警器來監控你的超淨間.%n%n[note]多方塊機器,如大型化學反應釜或是高強度雷射蝕刻機,都可以提供無塵環境,所以這些機器無需放入超淨間.不過,你在使用其他機器,例如生物實驗室時還是會需要超淨間的.[/note]%n%n[note]其它有用的提示:你可以使用AE的無線接入器或向量變換介面,來跳過機器外殼,進行物品運輸,你還可以使用更高階的能源倉以更快地達到100%%的潔淨度.[/note]%n%n[warn]請注意：你不能在超淨間內使用任何會產生汙染的機器,否則超淨間會停止工作.[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADrA.desc=更加先進(也更加潔淨!)的電路板需要在無塵環境下才能製作.為了得到無塵環境我們需要超淨間.超淨間是個有趣的多方塊結構,因為你將在它的§o內部§r放置其他機器!%n%n超淨間是整體大小在3x4x3到15x15x15之間的中空多方塊結構.超淨間的底部並不需要是正方形,長方形也可以.頂層由過濾機外殼構成,除了邊緣,它是塑膠混凝土方塊.控制器必須位於頂層的中心.如果超淨間的長或寬是雙數,那麼控制器可以放在中心兩塊(或四塊)中的任意一塊.結構的其餘部分均由塑膠混凝土方塊搭建而成.%n%n其中最多30%%的塑膠混凝土方塊可以用其它的方塊或材料代替：%n%n一扇防爆門可以讓你進出無塵室.請確保門是關著的,否則超淨間會迅速失去潔淨度.旅行錨和電梯也可以使用,如果需要,甚至可以將它們嵌入地板中.%n%n你可以使用線纜二極體或機器外殼,來自動透過牆壁輸送電力和材料.但是在為你的內部機器更新換代時你要萬分小心.務必拆下舊的機器外殼和線纜二級管,然後用新的更高電壓的替換,否則你一定會很傷心的.如果只是用於傳輸物品,那就不用管等級的事.%n%n如果你想看到內部,可以使用任何EV級別以上的玻璃,例如防爆玻璃和魔力玻璃.如果超淨間沒有成型,請注意30%%的限制：問題往往由你放置了太多玻璃導致的.這個多方塊結構的耗電量有點不同尋常,一開始是40EU/t,然後逐漸降低.但即使是在使用40EU/t的情況下,要給它足夠的電,單個LV能源倉就足夠了,你往往會用MV電的.請記住,這只適用於超淨間,並不是一個普適規則.%n%n讓我們現在先造一個5x5x5大小的超淨間,你以後可以根據需要對它進行擴建.給它通電,讓它執行,直到潔淨度達到100%%.如果潔淨度低於100%%,超淨間內的機器就有機率吞掉在其中製作的物品,因此你要讓超淨間始終保持執行狀態!%n%n任何維護問題都會使潔淨度上限降低10%%.使用行動式掃描器,工業資訊屏,或使用維護提示覆蓋板配上紅石燈或蜂鳴報警器來監控你的超淨間.%n%n[note]多方塊機器,如大型化學反應釜或是高強度雷射蝕刻機,都可以提供無塵環境,所以這些機器無需放入超淨間.不過,你在使用其他機器,例如生物實驗室時還是會需要超淨間的.[/note]%n%n[note]其它有用的提示:你可以使用AE的無線接入器或向量變換介面,來跳過機器外殼,進行物品運輸,你還可以使用更高階的能源倉以更快地達到100%%的潔淨度.[/note]%n%n[warn]請注意：你不能在超淨間內使用任何會產生汙染的機器,否則超淨間會停止工作.[/warn]
 
 # Quest: A Very Useful Scanner
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADrQ.name=§6§l一個非常有用的掃描器
@@ -6445,7 +6445,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGCQ.desc=自動採礦機很不錯,但你
 
 # Quest: Thermal Boiler - Lava you long time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.name=地熱鍋爐-愛(Lava-Love)你一萬年
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.desc=如果你想獲得岩漿中的能量和副產物,地熱鍋爐是完美的解決方案.它可以極快地處理岩漿併產生蒸汽,並且岩漿濾網會提供離心出的岩漿副產物.副產物可以提供大量的銅、銀、金、錫、鉭和鎢酸鹽.這相比現在常規的岩漿離心處理,可以產出更棒的產物.%n%n與大型熱交換機配合可獲得更高的效率.  大型熱交換機可以將普通岩漿轉化成熔岩岩漿,而熔岩岩漿可以在地熱鍋爐裡產出蒸汽以及副產物,一舉兩得!
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.desc=如果你想獲得岩漿中的能量和副產物,地熱鍋爐是完美的解決方案.它可以極快地處理岩漿並產生蒸汽,並且岩漿濾網會提供離心出的岩漿副產物.副產物可以提供大量的銅、銀、金、錫、鉭和鎢酸鹽.這相比現在常規的岩漿離心處理,可以產出更棒的產物.%n%n與大型熱交換機配合可獲得更高的效率.  大型熱交換機可以將普通岩漿轉化成熔岩岩漿,而熔岩岩漿可以在地熱鍋爐裡產出蒸汽以及副產物,一舉兩得!
 
 # Quest: Electrum Flux Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.name=§6§l升級通流琥珀金線圈
@@ -7103,7 +7103,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTQ.desc=MV燃氣輪機是苯的完美�
 
 # Quest: Diesel Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTg.name=§6§l柴油的力量
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTg.desc=MV內燃發電機燃燒輕燃油的速度比起LV版本更快,不過你可以將柴油自動化,並將其用作替代燃料,因為柴油更加強大.柴油可以說是現階段可以實現自動化併產出大量能量的最簡單且最高效的方式,而且如果你不斷對其進行升級,它還可以持續供給你更多階段的能源需求.%n%n另外,柴油可用作直升機揹包的燃料,直升機揹包是很棒的一種噴氣揹包類裝備,它可以讓你在基地內外自由移動.所以如果你有些柴油的話,強烈建議你做個直升機揹包.%n%n[note]此任務還可以解鎖"擺脫死亡,遊歷四方"章節中的任務.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTg.desc=MV內燃發電機燃燒輕燃油的速度比起LV版本更快,不過你可以將柴油自動化,並將其用作替代燃料,因為柴油更加強大.柴油可以說是現階段可以實現自動化並產出大量能量的最簡單且最高效的方式,而且如果你不斷對其進行升級,它還可以持續供給你更多階段的能源需求.%n%n另外,柴油可用作直升機揹包的燃料,直升機揹包是很棒的一種噴氣揹包類裝備,它可以讓你在基地內外自由移動.所以如果你有些柴油的話,強烈建議你做個直升機揹包.%n%n[note]此任務還可以解鎖"擺脫死亡,遊歷四方"章節中的任務.[/note]
 
 # Quest: Fluid Regulator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHZQ.name=§6§l流體校準器
@@ -7656,7 +7656,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgg.desc=當你進入HV時代後,你可�
 
 # Quest: Not Enough Amps?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgw.name=電流不夠?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgw.desc=4A或者更多怎麼樣?高電流變壓器可以將4A電流降壓變為16A電流.非常適合建立大型電網集中供電,併為你以後將高汙染發電機遠離你的基地做準備.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgw.desc=4A或者更多怎麼樣?高電流變壓器可以將4A電流降壓變為16A電流.非常適合建立大型電網集中供電,並為你以後將高汙染發電機遠離你的基地做準備.
 
 # Quest: More Than 4 Amps? Crazy!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHhA.name=超過4A?太瘋狂了!
@@ -7765,7 +7765,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0A.desc=到目前為止，你裂化了�
 
 # Quest: Super Fuel At The Top
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0Q.name=超級燃料之巔
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0Q.desc=我是開玩笑的,在利用石油類燃料方面還有一步,但這一步並非升級更好的燃料,而是使用大型鎢鋼鍋爐.%n%n這臺多方塊機器的工作方式與大型鈦鍋爐相同.它需要使用超級燃料,併產生過熱蒸汽,而你還得建造一堆蒸汽渦輪,才能真正將其所消耗的燃料,轉化為電能. 在100％的效率下,一臺大型鎢鋼鍋爐的輸出功率為16k-EU/t,所以你需要為每臺鍋爐配備很多渦輪.如果你願意的話,可以建造大量渦輪以在預設模式下全額轉化電能;不過你還可以利用渦輪的鬆散模式,提高的流量可以大大縮減所需建造的蒸汽渦輪數量.雖然的確損失了很多燃料效率,但大型鎢鋼鍋爐的效率是大型青銅鍋爐的300％,在100％的渦輪效率下,一個魔法超級燃料可以燃燒獲得4~5M-EU.再看看你需要多少高十六烷值柴油來製造一個超級燃料,然後你就可以決定你是否要解決這個超級終結任務.%n%n是的,這基本上就是終點了.雖然還有幾件可做的事情,但我還是決定給你這些作為獎勵,因為你已經推完這個整合包中石油處理相關的幾乎所有內容.這是一段漫長的旅程,我希望你能發現它物有所值,令人愉快.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0Q.desc=我是開玩笑的,在利用石油類燃料方面還有一步,但這一步並非升級更好的燃料,而是使用大型鎢鋼鍋爐.%n%n這臺多方塊機器的工作方式與大型鈦鍋爐相同.它需要使用超級燃料,並產生過熱蒸汽,而你還得建造一堆蒸汽渦輪,才能真正將其所消耗的燃料,轉化為電能. 在100％的效率下,一臺大型鎢鋼鍋爐的輸出功率為16k-EU/t,所以你需要為每臺鍋爐配備很多渦輪.如果你願意的話,可以建造大量渦輪以在預設模式下全額轉化電能;不過你還可以利用渦輪的鬆散模式,提高的流量可以大大縮減所需建造的蒸汽渦輪數量.雖然的確損失了很多燃料效率,但大型鎢鋼鍋爐的效率是大型青銅鍋爐的300％,在100％的渦輪效率下,一個魔法超級燃料可以燃燒獲得4~5M-EU.再看看你需要多少高十六烷值柴油來製造一個超級燃料,然後你就可以決定你是否要解決這個超級終結任務.%n%n是的,這基本上就是終點了.雖然還有幾件可做的事情,但我還是決定給你這些作為獎勵,因為你已經推完這個整合包中石油處理相關的幾乎所有內容.這是一段漫長的旅程,我希望你能發現它物有所值,令人愉快.
 
 # Quest: Breaking the Mold
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0g.name=打破常規
@@ -8159,7 +8159,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTg.desc=此分支始於IV中期.在這�
 
 # Quest: Thorium as Early Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTw.name=釷--早期能源
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTw.desc=步入核能時代的第一步,是在IC2核反應爐中使用釷.這種多方塊機器在任務書中已經有了詳盡的介紹,分別在EV章節和"如何發電"章節,所以如果你想獲知更多這裡沒有提到的資訊,請轉到那些任務吧. 為了防止贅述,這裡僅為概論.%n%n比起發電,釷核反應爐更適合用來製造其他元素,尤其是鎦.最佳產線需要最高數量的6個腔室,以及大量反應爐中的部件,燃燒10個四聯釷燃料棒併產出1920EU/t,已經接近EV電壓了.如果造四臺這樣的反應爐,那就能獲得接近IV的電壓,但總計36個腔室以及相應的內部部件資源投入相當巨大.好訊息是釷是一種非常便宜的燃料,在地獄可以很容易地開採,且枯竭燃料棒中還能回收大部分原料.%n%n這套裝置以及許多其他設施都可以在GTNH的wiki中,"Nuclear-Reactors"頁面找到.不過盡我所能,在這裡也可以展示其擺法,以下為1920-EU/t釷堆:%n%nOPVOVOPPO%nEOOEOEOOE%nORRORORRO%nORRORORRO%nEOOEOEOOE%nOPPOVOVPO%n%nE -> 元件熱交換器 (需要8個)%nV -> 元件散熱片 (需要4個)%nO -> 超頻散熱片 (需要26個)%nR -> 四聯釷燃料棒 (需要10個)%nP -> 反應爐隔板 (需要6個)%n%n你可以根據自己的意願決定是否搭建此裝置,下一個任務的唯一要求是10個單聯釷燃料棒.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTw.desc=步入核能時代的第一步,是在IC2核反應爐中使用釷.這種多方塊機器在任務書中已經有了詳盡的介紹,分別在EV章節和"如何發電"章節,所以如果你想獲知更多這裡沒有提到的資訊,請轉到那些任務吧. 為了防止贅述,這裡僅為概論.%n%n比起發電,釷核反應爐更適合用來製造其他元素,尤其是鎦.最佳產線需要最高數量的6個腔室,以及大量反應爐中的部件,燃燒10個四聯釷燃料棒並產出1920EU/t,已經接近EV電壓了.如果造四臺這樣的反應爐,那就能獲得接近IV的電壓,但總計36個腔室以及相應的內部部件資源投入相當巨大.好訊息是釷是一種非常便宜的燃料,在地獄可以很容易地開採,且枯竭燃料棒中還能回收大部分原料.%n%n這套裝置以及許多其他設施都可以在GTNH的wiki中,"Nuclear-Reactors"頁面找到.不過盡我所能,在這裡也可以展示其擺法,以下為1920-EU/t釷堆:%n%nOPVOVOPPO%nEOOEOEOOE%nORRORORRO%nORRORORRO%nEOOEOEOOE%nOPPOVOVPO%n%nE -> 元件熱交換器 (需要8個)%nV -> 元件散熱片 (需要4個)%nO -> 超頻散熱片 (需要26個)%nR -> 四聯釷燃料棒 (需要10個)%nP -> 反應爐隔板 (需要6個)%n%n你可以根據自己的意願決定是否搭建此裝置,下一個任務的唯一要求是10個單聯釷燃料棒.
 
 # Quest: The Path of Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUA.name=核融合之道
@@ -8588,7 +8588,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFnw.desc=你決定在月球上停留更�
 
 # Quest: Oxygen Bubble Distributor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoA.name=氧氣分配器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoA.desc=氧氣分配器從氧氣收集器中吸取氧氣,併產生氧氣氣泡,提供一個安全呼吸的區域,無需供氧裝備. 氣泡是圍繞分配器的球體,能穿過牆壁(或任何方塊). 或者,你可以使用氧氣供給器(需要壓縮戴斯板)將氧氣留在房間內.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoA.desc=氧氣分配器從氧氣收集器中吸取氧氣,並產生氧氣氣泡,提供一個安全呼吸的區域,無需供氧裝備. 氣泡是圍繞分配器的球體,能穿過牆壁(或任何方塊). 或者,你可以使用氧氣供給器(需要壓縮戴斯板)將氧氣留在房間內.
 
 # Quest: Space Torches
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoQ.name=太空火把
@@ -10642,7 +10642,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXw.desc=你的高尚蜂生產了一些�
 
 # Quest: Breed some majestic bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYA.name=培育一些莊嚴蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYA.desc=高尚蜂和田野蜂雜交能得到莊嚴蜂,莊嚴蜂有個非常重要的屬性:高生育能力.它們在死亡後會留下4只雄蜂,這意味著可以留下大量的遺傳樣本.%n%n莊嚴蜂1.5分鐘產出一次滴水蜂窩.注意,生產時間是基於蜜蜂的基本生產速度和產品稀有性的近似值,它們不能反映實際的生產時間.%n%n譯者注: 其實凜冬蜂就有生育能力4這個屬性……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYA.desc=高尚蜂和田野蜂雜交能得到莊嚴蜂,莊嚴蜂有個非常重要的屬性:高生育能力.它們在死亡後會留下4隻雄蜂,這意味著可以留下大量的遺傳樣本.%n%n莊嚴蜂1.5分鐘產出一次滴水蜂窩.注意,生產時間是基於蜜蜂的基本生產速度和產品稀有性的近似值,它們不能反映實際的生產時間.%n%n譯者注: 其實凜冬蜂就有生育能力4這個屬性……
 
 # Quest: Breed some imperial bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYQ.name=培育一些帝皇蜂

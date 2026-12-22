@@ -1331,7 +1331,7 @@ tc.research_page.COREBUTCHER.1=這種核心是標準的守衛核心的強化版�
 #
 tc.research_name.CORELIQUID=傀儡核心：移液
 tc.research_text.CORELIQUID=向蓄水槽裡填充液體
-tc.research_page.CORELIQUID.1=安裝了這種核心的傀儡會努力保證與其綁定的液體容器記憶體滿指定的液體。<BR>你可以開啟傀儡的介面，如願設定傀儡蓄水槽中應該存入的特定液體類型，併為傀儡提供一個液體容器（比如水桶）。其他類型的液體將會被忽略。<BR>管傀儡在拾取世界中液體方塊時會始終攜帶滿桶量(1000mb)，但受限於材料，每樣物品，它們僅僅能攜帶100mb的液體。
+tc.research_page.CORELIQUID.1=安裝了這種核心的傀儡會努力保證與其綁定的液體容器記憶體滿指定的液體。<BR>你可以開啟傀儡的介面，如願設定傀儡蓄水槽中應該存入的特定液體類型，並為傀儡提供一個液體容器（比如水桶）。其他類型的液體將會被忽略。<BR>管傀儡在拾取世界中液體方塊時會始終攜帶滿桶量(1000mb)，但受限於材料，每樣物品，它們僅僅能攜帶100mb的液體。
 tc.research_page.CORELIQUID.2=    §n傀儡升級：混沌解鎖§r<IMG>thaumcraft:textures/items/golem_upgrade_entropy.png:0:0:255:255:0.0625</IMG>若安裝此升級，傀儡將優先嚐試拾取範圍內最遠的您標記的流體方塊。這將使其能夠清空整個液體池子，而不僅僅是您標記的那個方塊。<BR>其搜尋範圍僅限於視野範圍內，且距離是根據實際搜尋到目標方塊所經過的方塊數量計算，而非直線距離。
 #
 tc.research_name.CORESORTING=傀儡核心：排序
@@ -1558,7 +1558,7 @@ tc.research_page.LAMPGROWTH.1=不像奧術燈具就是用來照明的，除非�
 #
 tc.research_name.LAMPFERTILITY=育種燈
 tc.research_text.LAMPFERTILITY=散發出羅曼蒂克的光輝照耀事物
-tc.research_page.LAMPFERTILITY.1=沐浴在此燈柔和的粉色光芒之中的所有動物都會徑直陷入到更加羅曼蒂克的情緒之中。它們會儘可能地尋找同類交配。<BR>若某種動物已經達到8只或以上，這種燈便不會再對其造成影響。<BR>它需要victus源質來驅動。既可以將源質罐子放於附近，又可以直接將育種燈安附在源質管道系統中。
+tc.research_page.LAMPFERTILITY.1=沐浴在此燈柔和的粉色光芒之中的所有動物都會徑直陷入到更加羅曼蒂克的情緒之中。它們會儘可能地尋找同類交配。<BR>若某種動物已經達到8隻或以上，這種燈便不會再對其造成影響。<BR>它需要victus源質來驅動。既可以將源質罐子放於附近，又可以直接將育種燈安附在源質管道系統中。
 #
 tc.research_name.JARVOID=虛空罐子
 tc.research_text.JARVOID=源質太多？這不可能！
@@ -1742,7 +1742,7 @@ tc.research_page.ESSENTIACRYSTAL.1=你差不多已經掌握了如何將凝聚的
 #
 tc.research_name.BANNERS=旗幟
 tc.research_text.BANNERS=警告：僅用於裝飾
-tc.research_page.BANNERS.1=有時候，神秘使也不併需要創造出那些撼動現實根基的東西，他們只不過想做出一些賞心悅目的裝飾品。<BR>你發明出一種能夠在旗幟上描繪神秘學符文的便捷附魔方法。只需要拿著源質安瓿點選旗幟就能將相應的符文鐫寫在旗面上。按住shift右擊則可以擦除旗幟上的符文圖案。
+tc.research_page.BANNERS.1=有時候，神秘使也不並需要創造出那些撼動現實根基的東西，他們只不過想做出一些賞心悅目的裝飾品。<BR>你發明出一種能夠在旗幟上描繪神秘學符文的便捷附魔方法。只需要拿著源質安瓿點選旗幟就能將相應的符文鐫寫在旗面上。按住shift右擊則可以擦除旗幟上的符文圖案。
 #
 tc.research_name.BOTTLETAINT=腐化瓶
 tc.research_text.BOTTLETAINT=為什麼你會想要這個？

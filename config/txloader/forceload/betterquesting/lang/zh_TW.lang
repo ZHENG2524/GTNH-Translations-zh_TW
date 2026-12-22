@@ -445,7 +445,7 @@ betterquesting.quest.bbaqMVmnQFyjDT-CHJKqQQ.desc=你已經獲得了第一批紙�
 
 # Quest: Your First Flint Sword
 betterquesting.quest.h_PK8qnyR9CBUoOhT9nwzA.name=§a§l你的第一把燧石劍
-betterquesting.quest.h_PK8qnyR9CBUoOhT9nwzA.desc=是時候升級一下你的木劍了。%n%n你只需要一根木棍、一根骨頭和一個燧石就可以製作這把新武器。不過，推薦你多收集一些燧石，用於修復這把劍。%n%n你暫時還不能用它殺只凋零，但之後你還可以升級、改進這把武器。
+betterquesting.quest.h_PK8qnyR9CBUoOhT9nwzA.desc=是時候升級一下你的木劍了。%n%n你只需要一根木棍、一根骨頭和一個燧石就可以製作這把新武器。不過，推薦你多收集一些燧石，用於修復這把劍。%n%n你暫時還不能用它殺隻凋零，但之後你還可以升級、改進這把武器。
 
 
 ## Quest Line: Tier 0.5 - Steam
@@ -1776,7 +1776,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF8A.desc=一組512桶還是不夠用？�
 
 # Quest: Caging a Demon - Wither Killing Chamber
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF9w.name=§6§l囚禁一個惡魔————凋零屠宰場
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF9w.desc=曾經想要抓只凋零，但搭建囚牢的唯一的選擇是不可移動的基岩？ 既然能合成玄鋼，那麼你就可以製造加強黑曜石，凋零炸不動它。 如果你有電動刷怪籠提供凋零骷髏頭，那麼加強黑曜石構成的囚牢對於手動殺死甚至自動化屠宰凋零很有用。%n%n[note]提示：與原版黑曜石不同，加強黑曜石可以透過活塞移動，這可能會派上用場。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF9w.desc=曾經想要抓隻凋零，但搭建囚牢的唯一的選擇是不可移動的基岩？ 既然能合成玄鋼，那麼你就可以製造加強黑曜石，凋零炸不動它。 如果你有電動刷怪籠提供凋零骷髏頭，那麼加強黑曜石構成的囚牢對於手動殺死甚至自動化屠宰凋零很有用。%n%n[note]提示：與原版黑曜石不同，加強黑曜石可以透過活塞移動，這可能會派上用場。[/note]
 
 # Quest: Advanced Compressor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFKA.name=§6§l進階壓縮機
@@ -2296,7 +2296,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGgA.name=§5§l矽橡膠片
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGgA.desc=現在我們在聚二甲基矽氧烷粉中新增一點硫，得到熔融矽橡膠。 再使用板模具固化獲得矽橡膠片。
 
 # Quest: Simple SoC - System on a Chip
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGsQ.name=§5§l簡單的SoC - 片上系統
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGsQ.name=§5§l簡單的SoC - 晶片級系統
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGsQ.desc=SoC是晶片級系統（Systems on a Chip）的簡稱，它可以簡化電路的製造。 在這裡，用簡單的SoC可以替換真空管，ULV電路板更便宜了。
 
 # Quest: Cheaper Simple Circuit
@@ -2858,7 +2858,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGhw.name=§9§l矽岩摻雜的晶圓
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGhw.desc=為了製造一些矽岩摻雜的晶圓，將矽岩摻雜的單晶矽置於切割機中。 這種先進的晶圓和晶片需要HV切割機。
 
 # Quest: SoC - System on a Chip
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGiQ.name=§9§lSoC - 片上系統
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGiQ.name=§9§lSoC - 晶片級系統
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGiQ.desc=為了壓低LV和MV電路板的成本，你需要SoC——晶片級系統。
 
 # Quest: Cheaper MV Circuits
@@ -2874,8 +2874,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGjw.name=§9§lQBit晶圓和晶片
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGjw.desc=QBit晶圓由奈米CPU晶圓、量子之眼配合砷化鎵製得，也可以用奈米CPU晶圓、磷化銦鎵配合氡製備。 再將其切割，製成QBit處理器晶片。
 
 # Quest: ASoC - Advanced System on a Chip
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGlQ.name=§9§lASoC - 進階的片上系統
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGlQ.desc=ASOC，全稱為先進片上系統。它會用於一款全新的多方塊機器，精密組裝機。%n%n與SoC一樣，ASoC也將用於製造更便宜的HV和EV電路板。%n%n不過，你需要等到ZPM才能製造出更便宜的EV電路板。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGlQ.name=§9§lASoC - 進階的晶片級系統
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGlQ.desc=ASOC，全稱為進階晶片級系統。它會用於一款全新的多方塊機器，精密組裝機。%n%n與SoC一樣，ASoC也將用於製造更便宜的HV和EV電路板。%n%n不過，你需要等到ZPM才能製造出更便宜的EV電路板。
 
 # Quest: Polybenzimidazole
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGmw.name=§9§l聚苯並咪唑
@@ -6496,7 +6496,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHmw.desc=下一階的建築之杖是鑽�
 
 # Quest: Botany
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHoA.name=§a§l植物學
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHoA.desc=植物學(Botany)這個mod為方塊和玻璃提供了更多顏色，以及簡單的瓷磚圖案，或者用瓷磚作坊做出更複雜的圖案。  現在，你需要做個鐵質泥鏟。%n%n這個mod會產生大量的蝴蝶，所以務必把你的花園放在地下或者玻璃房子裡。蝴蝶會在你的領地周圍擴散開來，感染樹葉併產生更多的蝴蝶，造成延遲……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHoA.desc=植物學(Botany)這個mod為方塊和玻璃提供了更多顏色，以及簡單的瓷磚圖案，或者用瓷磚作坊做出更複雜的圖案。  現在，你需要做個鐵質泥鏟。%n%n這個mod會產生大量的蝴蝶，所以務必把你的花園放在地下或者玻璃房子裡。蝴蝶會在你的領地周圍擴散開來，感染樹葉並產生更多的蝴蝶，造成延遲……
 
 # Quest: Finding Flowers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHoQ.name=§a§l尋花
@@ -7226,7 +7226,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGCQ.desc=自動採礦機很不錯，但�
 
 # Quest: Thermal Boiler - Lava you long time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.name=§6§l地熱鍋爐-愛（Lava-Love）你一萬年
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.desc=如果你想獲得岩漿中的能量和副產物，地熱鍋爐是完美的解決方案。它可以極快地處理岩漿併產生蒸汽，並且岩漿濾網會提供離心出的岩漿副產物。副產物可以提供大量的銅、銀、金、錫、鉭和鎢酸鹽。這相比現在常規的岩漿離心處理，可以產出更棒的產物。%n%n與大型熱交換機配合可獲得更高的效率。  大型熱交換機可以將普通岩漿轉化成熔岩岩漿，而熔岩岩漿可以在地熱鍋爐裡產出蒸汽以及副產物，一舉兩得！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.desc=如果你想獲得岩漿中的能量和副產物，地熱鍋爐是完美的解決方案。它可以極快地處理岩漿並產生蒸汽，並且岩漿濾網會提供離心出的岩漿副產物。副產物可以提供大量的銅、銀、金、錫、鉭和鎢酸鹽。這相比現在常規的岩漿離心處理，可以產出更棒的產物。%n%n與大型熱交換機配合可獲得更高的效率。  大型熱交換機可以將普通岩漿轉化成熔岩岩漿，而熔岩岩漿可以在地熱鍋爐裡產出蒸汽以及副產物，一舉兩得！
 
 # Quest: Electrum Flux Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.name=§6§l升級通流琥珀金線圈
@@ -7912,7 +7912,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTQ.desc=MV燃氣輪機是苯的完美�
 
 # Quest: Diesel Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTg.name=§6§l柴油的力量
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTg.desc=MV內燃發電機燃燒輕燃油的速度比起LV版本更快，不過你可以將柴油自動化，並將其用作替代燃料，因為柴油更加強大。柴油可以說是現階段可以實現自動化併產出大量能量的最簡單且最高效的方式，而且如果你不斷對其進行升級，它還可以持續供給你更多階段的能源需求。%n%n另外，柴油可用作直升機揹包的燃料，直升機揹包是很棒的一種噴氣揹包類裝備，它可以讓你在基地內外自由移動。所以如果你有些柴油的話，強烈建議你做個直升機揹包。%n%n[note]此任務還可以解鎖“擺脫死亡，遊歷四方”章節中的任務。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTg.desc=MV內燃發電機燃燒輕燃油的速度比起LV版本更快，不過你可以將柴油自動化，並將其用作替代燃料，因為柴油更加強大。柴油可以說是現階段可以實現自動化並產出大量能量的最簡單且最高效的方式，而且如果你不斷對其進行升級，它還可以持續供給你更多階段的能源需求。%n%n另外，柴油可用作直升機揹包的燃料，直升機揹包是很棒的一種噴氣揹包類裝備，它可以讓你在基地內外自由移動。所以如果你有些柴油的話，強烈建議你做個直升機揹包。%n%n[note]此任務還可以解鎖“擺脫死亡，遊歷四方”章節中的任務。[/note]
 
 # Quest: Fluid Regulator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHZQ.name=§6§l流體校準器
@@ -8465,7 +8465,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgg.desc=當你進入HV時代後，你�
 
 # Quest: Not Enough Amps?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgw.name=電流不夠？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgw.desc=4A或者更多怎麼樣？高電流變壓器可以將4A電流降壓變為16A電流。非常適合建立大型電網集中供電，併為你以後將高汙染發電機遠離你的基地做準備。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgw.desc=4A或者更多怎麼樣？高電流變壓器可以將4A電流降壓變為16A電流。非常適合建立大型電網集中供電，並為你以後將高汙染發電機遠離你的基地做準備。
 
 # Quest: More Than 4 Amps? Crazy!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHhA.name=超過4A？太瘋狂了！
@@ -8578,7 +8578,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0A.desc=到目前為止，你裂化了�
 
 # Quest: Super Fuel At The Top
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0Q.name=超級燃料之巔
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0Q.desc=我是開玩笑的，在利用石油類燃料方面還有一步，但這一步並非升級更好的燃料，而是使用大型鎢鋼鍋爐。%n%n這臺多方塊機器的工作方式與大型鈦鍋爐相同。它需要使用超級燃料，併產生過熱蒸汽，而你還得建造一堆蒸汽渦輪，才能真正將其所消耗的燃料，轉化為電能。 在100％的效率下，一臺大型鎢鋼鍋爐的輸出功率為16k EU/t，所以你需要為每臺鍋爐配備很多渦輪。如果你願意的話，可以建造大量渦輪以在預設模式下全額轉化電能；不過你還可以利用渦輪的鬆散模式，提高的流量可以大大縮減所需建造的蒸汽渦輪數量。雖然的確損失了很多燃料效率，但大型鎢鋼鍋爐的效率是大型青銅鍋爐的300％，在100％的渦輪效率下，一個魔法超級燃料可以燃燒獲得4~5M EU。再看看你需要多少高十六烷值柴油來製造一個超級燃料，然後你就可以決定你是否要解決這個超級終結任務。%n%n是的，這基本上就是終點了。雖然還有幾件可做的事情，但我還是決定給你這些作為獎勵，因為你已經推完這個整合包中石油處理相關的幾乎所有內容。這是一段漫長的旅程，我希望你能發現它物有所值，令人愉快。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0Q.desc=我是開玩笑的，在利用石油類燃料方面還有一步，但這一步並非升級更好的燃料，而是使用大型鎢鋼鍋爐。%n%n這臺多方塊機器的工作方式與大型鈦鍋爐相同。它需要使用超級燃料，並產生過熱蒸汽，而你還得建造一堆蒸汽渦輪，才能真正將其所消耗的燃料，轉化為電能。 在100％的效率下，一臺大型鎢鋼鍋爐的輸出功率為16k EU/t，所以你需要為每臺鍋爐配備很多渦輪。如果你願意的話，可以建造大量渦輪以在預設模式下全額轉化電能；不過你還可以利用渦輪的鬆散模式，提高的流量可以大大縮減所需建造的蒸汽渦輪數量。雖然的確損失了很多燃料效率，但大型鎢鋼鍋爐的效率是大型青銅鍋爐的300％，在100％的渦輪效率下，一個魔法超級燃料可以燃燒獲得4~5M EU。再看看你需要多少高十六烷值柴油來製造一個超級燃料，然後你就可以決定你是否要解決這個超級終結任務。%n%n是的，這基本上就是終點了。雖然還有幾件可做的事情，但我還是決定給你這些作為獎勵，因為你已經推完這個整合包中石油處理相關的幾乎所有內容。這是一段漫長的旅程，我希望你能發現它物有所值，令人愉快。
 
 # Quest: Breaking the Mold
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0g.name=打破常規
@@ -8976,7 +8976,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTg.desc=此分支始於IV中期。在�
 
 # Quest: Thorium as Early Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTw.name=釷——早期能源
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTw.desc=步入核能時代的第一步，是在IC2核反應爐中使用釷。這種多方塊機器在任務書中已經有了詳盡的介紹，分別在EV章節和“如何發電”章節，所以如果你想獲知更多這裡沒有提到的資訊，請轉到那些任務吧。 為了防止贅述，這裡僅為概論。%n%n比起發電，釷核反應爐更適合用來製造其他元素，尤其是鎦。最佳產線需要最高數量的6個腔室，以及大量反應爐中的部件，燃燒10個四聯釷燃料棒併產出1920EU/t，已經接近EV電壓了。如果造四臺這樣的反應爐，那就能獲得接近IV的電壓，但總計36個腔室以及相應的內部部件資源投入相當巨大。好訊息是釷是一種非常便宜的燃料，在地獄可以很容易地開採，且枯竭燃料棒中還能回收大部分原料。%n%n這套裝置以及許多其他設施都可以在GTNH的wiki中，"Nuclear-Reactors"頁面找到：[url]https://gtnh.miraheze.org/wiki/Nuclear_Reactors[/url].你可以根據自己的意願決定用哪一種設定，下一個任務的唯一要求是10個單聯釷燃料棒。%n%n[note]中文wiki 核反應爐： §1§n[url]https://gtnh.huijiwiki.com/p/977[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTw.desc=步入核能時代的第一步，是在IC2核反應爐中使用釷。這種多方塊機器在任務書中已經有了詳盡的介紹，分別在EV章節和“如何發電”章節，所以如果你想獲知更多這裡沒有提到的資訊，請轉到那些任務吧。 為了防止贅述，這裡僅為概論。%n%n比起發電，釷核反應爐更適合用來製造其他元素，尤其是鎦。最佳產線需要最高數量的6個腔室，以及大量反應爐中的部件，燃燒10個四聯釷燃料棒並產出1920EU/t，已經接近EV電壓了。如果造四臺這樣的反應爐，那就能獲得接近IV的電壓，但總計36個腔室以及相應的內部部件資源投入相當巨大。好訊息是釷是一種非常便宜的燃料，在地獄可以很容易地開採，且枯竭燃料棒中還能回收大部分原料。%n%n這套裝置以及許多其他設施都可以在GTNH的wiki中，"Nuclear-Reactors"頁面找到：[url]https://gtnh.miraheze.org/wiki/Nuclear_Reactors[/url].你可以根據自己的意願決定用哪一種設定，下一個任務的唯一要求是10個單聯釷燃料棒。%n%n[note]中文wiki 核反應爐： §1§n[url]https://gtnh.huijiwiki.com/p/977[/url]§r[/note]
 
 # Quest: The Path of Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUA.name=核融合之道
@@ -9393,7 +9393,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFnw.desc=你決定在月球上停留更�
 
 # Quest: Oxygen Bubble Distributor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoA.name=氧氣分配器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoA.desc=氧氣分配器從氧氣收集器中吸取氧氣，併產生氧氣氣泡，提供一個安全呼吸的區域，無需供氧裝備。 氣泡是圍繞分配器的球體，能穿過牆壁（或任何方塊）。 或者，你可以使用氧氣供給器（需要航天戴斯板）將氧氣留在房間內。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoA.desc=氧氣分配器從氧氣收集器中吸取氧氣，並產生氧氣氣泡，提供一個安全呼吸的區域，無需供氧裝備。 氣泡是圍繞分配器的球體，能穿過牆壁（或任何方塊）。 或者，你可以使用氧氣供給器（需要航天戴斯板）將氧氣留在房間內。
 
 # Quest: Space Torches
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoQ.name=太空火把
@@ -11439,7 +11439,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXw.desc=你的高尚蜂生產了一些�
 
 # Quest: Breed some majestic bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYA.name=培育一些莊嚴蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYA.desc=高尚蜂和田野蜂雜交能得到莊嚴蜂，莊嚴蜂有個非常重要的屬性：高生育能力。它們在死亡後會留下4只雄蜂，這意味著可以留下大量的遺傳樣本。%n%n莊嚴蜂1.5分鐘產出一次滴水蜂窩。注意，生產時間是基於蜜蜂的基本生產速度和產品稀有性的近似值，它們不能反映實際的生產時間。%n%n譯者注： 其實凜冬蜂就有生育能力4這個屬性……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYA.desc=高尚蜂和田野蜂雜交能得到莊嚴蜂，莊嚴蜂有個非常重要的屬性：高生育能力。它們在死亡後會留下4隻雄蜂，這意味著可以留下大量的遺傳樣本。%n%n莊嚴蜂1.5分鐘產出一次滴水蜂窩。注意，生產時間是基於蜜蜂的基本生產速度和產品稀有性的近似值，它們不能反映實際的生產時間。%n%n譯者注： 其實凜冬蜂就有生育能力4這個屬性……
 
 # Quest: Breed some imperial bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYQ.name=培育一些帝皇蜂
@@ -15047,7 +15047,7 @@ betterquesting.quest.GuylOTxSSraeAtj16fZ9-w.desc=金桶有81個槽位。
 
 # Quest: Heliocast Reinforcement
 betterquesting.quest.JCfcbke6SGO9KCPqXsTyaQ.name=§9§l§n日耀投射強化
-betterquesting.quest.JCfcbke6SGO9KCPqXsTyaQ.desc=§5§l日耀投射強化§r（HR）模組是§9§lUIV§r階段解鎖的最後一個§n異星鑄造塔§r模組。%n%n日耀投射強化模組終於允許你執行§9§lUIV+§r的流體固化器配方了。現在你可以使用鑄造塔冷卻更高階的材料，或是製作更先進的強化玻璃。%n%n日耀投射強化模組還有一個獨特之處，即它可以與自身搭配，然而這一點是有代價的。在鑄造塔上安裝三臺及以上的§5日耀投射強化§r模組將解鎖“§6熵增核心§r”併產生以下效果：%n%n- 機器參數會按一個名為§6熵§r的因素隨機提升，每個參數的熵都是獨立的。%n- §6熵§r是一個在0到日耀投射強化模組數（閉區間）之間變化的值，每次配方開始前，機器都會在這個範圍內隨機抽取一個值作為熵。%n- §6熵§r既可以嚴重降低處理速度，也可以將其大幅提升，導致此搭配效果隨機化。%n- §6熵§r的平均值為S=1.5（三臺日耀投射強化模組）或S=2（四臺日耀投射強化模組）%n%n三臺日耀投射強化模組時，機器參數如下：%n%n- 每電壓等級增加§6（S*8）§r並行%n- 速度增加§a（S*100%%）§r%n- 耗能降低§b（S*15%%）§r%n- 超頻係數增加§d（S*0.05）§r%n%n四臺日耀投射強化模組（繼承三臺時的機器參數）：%n%n- 增加§dS§r次超頻%n%n[note]你永遠不會知道你將得到什麼！[/note]
+betterquesting.quest.JCfcbke6SGO9KCPqXsTyaQ.desc=§5§l日耀投射強化§r（HR）模組是§9§lUIV§r階段解鎖的最後一個§n異星鑄造塔§r模組。%n%n日耀投射強化模組終於允許你執行§9§lUIV+§r的流體固化器配方了。現在你可以使用鑄造塔冷卻更高階的材料，或是製作更先進的強化玻璃。%n%n日耀投射強化模組還有一個獨特之處，即它可以與自身搭配，然而這一點是有代價的。在鑄造塔上安裝三臺及以上的§5日耀投射強化§r模組將解鎖“§6熵增核心§r”並產生以下效果：%n%n- 機器參數會按一個名為§6熵§r的因素隨機提升，每個參數的熵都是獨立的。%n- §6熵§r是一個在0到日耀投射強化模組數（閉區間）之間變化的值，每次配方開始前，機器都會在這個範圍內隨機抽取一個值作為熵。%n- §6熵§r既可以嚴重降低處理速度，也可以將其大幅提升，導致此搭配效果隨機化。%n- §6熵§r的平均值為S=1.5（三臺日耀投射強化模組）或S=2（四臺日耀投射強化模組）%n%n三臺日耀投射強化模組時，機器參數如下：%n%n- 每電壓等級增加§6（S*8）§r並行%n- 速度增加§a（S*100%%）§r%n- 耗能降低§b（S*15%%）§r%n- 超頻係數增加§d（S*0.05）§r%n%n四臺日耀投射強化模組（繼承三臺時的機器參數）：%n%n- 增加§dS§r次超頻%n%n[note]你永遠不會知道你將得到什麼！[/note]
 
 # Quest: Balance is Everything
 betterquesting.quest.K0_-BjVuR3qh_GZt19SReQ.name=§9§l§n關鍵在於平衡

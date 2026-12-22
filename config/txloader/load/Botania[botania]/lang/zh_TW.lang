@@ -553,7 +553,7 @@ achievement.botania:dandelifeonPickup=Donut Hole
 achievement.botania:dandelifeonPickup.desc=製作一朵啟命英來挑戰你的心智
 
 achievement.botania:signalFlareStun=See the Lights
-achievement.botania:signalFlareStun.desc=用一發訊號彈讓至少100只怪物眩暈
+achievement.botania:signalFlareStun.desc=用一發訊號彈讓至少100隻怪物眩暈
 achievement.botania:l20ShardUse=Out of Step
 achievement.botania:l20ShardUse.desc=用能量為XX的拉普達碎片將地面升至天空
 achievement.botania:gaiaGuardianNoArmor=Mythologia's End
@@ -2723,8 +2723,8 @@ botania.page.manaMirror1=鏡子鏡子牆上的鏡子...
 
 # -- MANA DETECTOR
 botania.entry.manaDetector=魔力檢測器
-botania.tagline.manaDetector=檢測脈衝併發射紅石訊號
-botania.page.manaDetector0=像&1魔力檢測器&0這樣的裝置可以在&4魔力脈衝&0穿過它時檢測到魔力（脈衝不會因與它的撞擊而損耗）併發出一個紅石訊號。
+botania.tagline.manaDetector=檢測脈衝並發射紅石訊號
+botania.page.manaDetector0=像&1魔力檢測器&0這樣的裝置可以在&4魔力脈衝&0穿過它時檢測到魔力（脈衝不會因與它的撞擊而損耗）並發出一個紅石訊號。
 botania.page.manaDetector1=合成檢測器
 
 # -- PULSE MANA SPREADER
@@ -3045,7 +3045,7 @@ botania.page.munchdew2=&o你付飯錢吧，柴崎&r。
 # -- ENTROPINNYUM
 botania.entry.entropinnyum=熱爆花
 botania.tagline.entropinnyum=爆炸才是Mana
-botania.page.entropinnyum0=事實上為了製造一波&4魔力&0，就需要附近有一波爆炸。<br>靠近&1熱爆花&0點燃一個&1TNT&0，花就會吸收爆炸產生的熱與衝擊併產生大量的&4魔力&0，消除一切爆炸傷害。最後，為了吸收爆炸，花本身需要無&4魔力&0否則這個過程就會失敗。
+botania.page.entropinnyum0=事實上為了製造一波&4魔力&0，就需要附近有一波爆炸。<br>靠近&1熱爆花&0點燃一個&1TNT&0，花就會吸收爆炸產生的熱與衝擊並產生大量的&4魔力&0，消除一切爆炸傷害。最後，為了吸收爆炸，花本身需要無&4魔力&0否則這個過程就會失敗。
 botania.page.entropinnyum1=&o耍帥的傢伙是不會看爆炸的&r。
 
 # -- KEKIMURUS
@@ -3230,7 +3230,7 @@ botania.page.incense4=放上薰香
 botania.entry.forestEye=遠古之眼
 botania.tagline.forestEye=動物檢測
 botania.page.forestEye0=就像在世上尋找生命的古人一樣，這個方塊，&1遠古之眼&0，會那麼做。<br>緊鄰放置一個&1紅石比較器&0，會根據他能找到的動物數量輸出一定強度的紅石訊號。
-botania.page.forestEye1=計數值從2開始，因此，若是2只動物，就會輸出強度為1的訊號，3只的話，就會是強度2以此類推。<br>最後，時間的長河黯淡了它的視力，所以這個方塊只能看見任何方向6格以內的動物。
+botania.page.forestEye1=計數值從2開始，因此，若是2隻動物，就會輸出強度為1的訊號，3隻的話，就會是強度2以此類推。<br>最後，時間的長河黯淡了它的視力，所以這個方塊只能看見任何方向6格以內的動物。
 botania.page.forestEye2=現在你看見我了...
 
 # -- OPEN CRATE
@@ -3242,7 +3242,7 @@ botania.page.openCrate2=一個精妙的箱子
 
 # -- DRUM OF THE WILD
 botania.entry.forestDrum=狂野之鼓
-botania.tagline.forestDrum=透過魔力脈衝激發,收穫作物併除草
+botania.tagline.forestDrum=透過魔力脈衝激發,收穫作物並除草
 botania.page.forestDrum0=&1狂野之鼓&0通俗說，就是打擊樂器版的&1狂野號角&0。它與手持的號角有相同的功能，但是放置在地上的。<br>要擊響它破壞附近的花草，需要向它發射一道&4魔力脈衝&0。
 botania.page.forestDrum1=注意鼓本身並不儲存魔力，然而，為了觸發它，需要&1紅石魔&0&1力發射器&0或是&1魔力脈衝&0。
 botania.page.forestDrum2=但如果你閉上了眼睛...
@@ -3784,7 +3784,7 @@ botania.page.corporeaFunnel2=像應用能源一樣
 
 # -- CORPOREA INTERCEPTOR
 botania.entry.corporeaInterceptor=多媒體攔截器
-botania.tagline.corporeaInterceptor=攔截多媒體請求併發射紅石脈衝
+botania.tagline.corporeaInterceptor=攔截多媒體請求並發射紅石脈衝
 botania.page.corporeaInterceptor0=&1多媒體攔截器&0的功能如其名，它會攔截多媒體請求。首先，裝有物品的&1展示框&0要掛在方塊上，它會決定觸發攔截器的物品類型。<br>當請求經由索引或漏斗等進入網路中時，若對應的物品在網路中存量不足，該方塊便會被觸發。
 botania.page.corporeaInterceptor1=當然，只有在請求的物品與&1展&0&1示框&0內的物品匹配時才會觸發攔截器。這時它就會輸出一個短的紅石脈衝。這能用於各種用途，比如用&1機巧箱&0合成所需的物品，或是點亮燈以提醒材料不足。
 botania.page.corporeaInterceptor2=自動化前景可觀
@@ -3801,7 +3801,7 @@ botania.page.corporeaCrystalCube2=我永遠都能看見
 botania.entry.corporeaRetainer=多媒體固定器
 botania.tagline.corporeaRetainer=多媒體重請求的記憶
 botania.page.corporeaRetainer0=&1多媒體固定器&0可以算是&1多媒體攔截器&0的一個外掛。將它放在攔截器的旁邊允許其"記錄"多媒體攔截器所攔截的多媒體請求。<br>然後，多媒體固定器會"記住"發出該請求的多媒體裝置以及它請求的物品和數量。
-botania.page.corporeaRetainer1=記錄了多媒體請求以後，一旦&1多媒體固定器&0接收到紅石訊號，它會向多媒體網路發出所記錄的請求。打個比方，多媒體漏斗向請求&1橡木木板&0。多媒體攔截器攔截了這個請求併發射一個紅石脈衝使（機巧箱或別的什麼）開始製作木板。做好以後向固定器發出紅石訊號，讓其發出一個相同的請求，多媒體漏斗的請求得以完成。
+botania.page.corporeaRetainer1=記錄了多媒體請求以後，一旦&1多媒體固定器&0接收到紅石訊號，它會向多媒體網路發出所記錄的請求。打個比方，多媒體漏斗向請求&1橡木木板&0。多媒體攔截器攔截了這個請求並發射一個紅石脈衝使（機巧箱或別的什麼）開始製作木板。做好以後向固定器發出紅石訊號，讓其發出一個相同的請求，多媒體漏斗的請求得以完成。
 botania.page.corporeaRetainer2=因為&1多媒體固定器&0是作為多媒體攔截器的附屬，所以它不需要多媒體火花就能與網路互動。<br>多媒體固定器一次只能記錄一個請求，直到這個請求被執行前都不會再次記錄。一個&1紅石比較器&0能夠記錄它是否有記錄請求。
 botania.page.corporeaRetainer3=金魚的剋星
 
@@ -4014,7 +4014,7 @@ botania.page.superLavaPendant1=[秘碑解碼]亞軍
 # -- TAINTED BLOOD PENDANT
 botania.entry.bloodPendant=汙血吊墜
 botania.tagline.bloodPendant=醞釀成結晶吊墜
-botania.page.bloodPendant0=採用原始的&4藥水&0材料製作，地獄，看起來很容易利用這份力量。<br>&1汙血吊墜&0允許在飾品欄頭飾槽穿戴的使用者產生濃縮的&4藥劑效果&0。當吊墜被裝備時會吸收使用者的魔力併產生效果，&4魔力&0消耗取決於&4藥劑效果&0的等級。
+botania.page.bloodPendant0=採用原始的&4藥水&0材料製作，地獄，看起來很容易利用這份力量。<br>&1汙血吊墜&0允許在飾品欄頭飾槽穿戴的使用者產生濃縮的&4藥劑效果&0。當吊墜被裝備時會吸收使用者的魔力並產生效果，&4魔力&0消耗取決於&4藥劑效果&0的等級。
 botania.page.bloodPendant1=將吊墜用普通&4藥水&0注魔後裝在&1玻璃瓶&0裡的藥劑來注魔是有必要的。儘管成本增加了10倍。<br>但是吊墜不會接受全部的效果，少部分不會產生效果，例如&4瞬間治療&0或者&4傷害吸收&0。最後，擁有多個&藥劑效果&0的吊墜也無效。
 botania.page.bloodPendant2=我一定會得到Saber
 

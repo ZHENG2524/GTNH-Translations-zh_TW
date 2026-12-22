@@ -162,7 +162,7 @@ guideme.gui.config.runtimebridge.maxpagesize.tooltip=執行時橋接返回的最
 guideme.gui.config.runtimebridge.maxsubscriptions=最大訂閱數
 guideme.gui.config.runtimebridge.maxsubscriptions.tooltip=每個執行時橋接連接允許的最大訂閱數。
 guideme.gui.config.runtimebridge.maxconnections=最大連接數
-guideme.gui.config.runtimebridge.maxconnections.tooltip=最大併發執行時橋接連接數。
+guideme.gui.config.runtimebridge.maxconnections.tooltip=最大並發執行時橋接連接數。
 guideme.gui.config.runtimebridge.maxdeltaentries=最大增量條目數
 guideme.gui.config.runtimebridge.maxdeltaentries.tooltip=單次執行時橋接訊息中傳送的最大語義增量條目數。
 

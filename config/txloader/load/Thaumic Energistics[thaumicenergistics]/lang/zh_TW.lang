@@ -151,7 +151,7 @@ thaumicenergistics.research_page.TEADVINFPROV.1=不斷最佳化網路合成自�
 # Research Vis Interface
 tc.research_name.thaumicenergistics.TEVISINT=Vis中繼介面
 tc.research_text.thaumicenergistics.TEVISINT=數位化使用源質魔力
-thaumicenergistics.research_page.TEVISINT.1=發現源質能量網之後，你開始研究將其與數字網路連線的方法。<BR>在細緻觀察要源質在§l源質中繼§r網路中的流動後，你確信自己也能做出一個有著相似功能的數字化裝置。利用數字網路的點對點能力你就可以匯入，傳導源質，併為數字裝置所用，但要儲存源質你還需要進行更深入的研究。
+thaumicenergistics.research_page.TEVISINT.1=發現源質能量網之後，你開始研究將其與數字網路連線的方法。<BR>在細緻觀察要源質在§l源質中繼§r網路中的流動後，你確信自己也能做出一個有著相似功能的數字化裝置。利用數字網路的點對點能力你就可以匯入，傳導源質，並為數字裝置所用，但要儲存源質你還需要進行更深入的研究。
 thaumicenergistics.research_page.TEVISINT.2=要使用§lVis中繼介面§r，只需將其接入數字網路並在其上放置一個Vis中繼器。中繼器的底端必須附在介面上。<BR>若要將其他裝置連接到介面則需§l記憶體卡§r。<BR>用記憶體卡shift右擊介面，之後右擊一個裝置來建立連接。
 thaumicenergistics.research_page.TEVISINT.3=§l連接§r<LINE>§lVis中繼介面§r。構建一個VisP2P通道。<BR>§l奧術合成終端§r。在A.C.T（奧術合成終端）中給法杖充能。<BR>§l奧術裝配室§r。儲存Vis，並用於合成。
 

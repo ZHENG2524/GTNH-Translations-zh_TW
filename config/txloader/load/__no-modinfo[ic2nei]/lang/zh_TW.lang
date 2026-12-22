@@ -1,5 +1,5 @@
 //Expermiental Cases
-expInfo.eatingPlant.name=食人花吞食實體併產出腐肉。 %n 山地和沼澤生物群系會增加其生長時間。
+expInfo.eatingPlant.name=食人花吞食實體並產出腐肉。 %n 山地和沼澤生物群系會增加其生長時間。
 
 //Classic Cases
 classicInfo.requiresAir.name=需要周圍有%s塊空氣方塊以生長。%n（同一水平面）

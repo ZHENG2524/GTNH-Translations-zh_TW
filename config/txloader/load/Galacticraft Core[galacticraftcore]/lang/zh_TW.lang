@@ -272,7 +272,7 @@ tooltip.rocket_fuel_tier_max=可用作所有階段的火箭燃料
 
 # KEYBINDINGS
 keybind.map.name=開啟星系地圖
-keybind.spaceshipinv.name=開啟飛船倉庫
+keybind.spaceshipinv.name=開啟太空船倉庫
 keybind.sensortoggle.name=切換感測器護目鏡模式
 keybind.vehicleforward.name=[GC]載具前進鍵
 keybind.vehiclebackward.name=[GC]載具後退鍵
