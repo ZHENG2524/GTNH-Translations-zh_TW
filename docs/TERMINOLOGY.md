@@ -117,6 +117,7 @@
 
 ## 可重現的限定修改
 
+- （2026-11-29 工具鏈重構後）下面幾條提到的 `tools/normalize_terms*.py` 與 `tools/term_calibration_*.json` 已退場，只留在 Git 歷史 `533a5ee`；現在一律用 `tools/gtnh_tw.py normalize` 與 `tools/rules/terms.json`。
 - 2026-11-01 用語收尾：`tools/normalize_terms_2026-11-01.py`（冪等）；原版名稱差異另寫入 `____gtnhoverridenames`。
 
 - 舊規則保存在 `tools/normalize_terms.py`；舊有全域規則僅記錄歷史行為，**新增規則不得照抄成無條件全域替換**。
@@ -133,7 +134,7 @@
 - [5.09.51.482 機器註冊](https://github.com/GTNewHorizons/GT5-Unofficial/blob/5.09.51.482/src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java)：單方塊洗礦機與 IV 洗衣機名稱。
 - [5.09.51.482 OrePrefixes](https://github.com/GTNewHorizons/GT5-Unofficial/blob/5.09.51.482/src/main/java/gregtech/api/enums/OrePrefixes.java)：crushed、crushedPurified、crushedCentrifuged、dustPure 等不同階段。
 - `bartworks.system.material.BWMetaGeneratedItems.addAdditionalToolTips`：本機 jar 位元碼確認 `purify.2` 用於 crushed，`nqgen` 才用於 Tiberium 燃料提示；英文值錯置不得照搬。詳見進度紀錄。
-- 既有材料與中文 Wiki 依據、限制見 [2026-10-24 紀錄](PROOFREAD_2026-10-24.md)；本批未宣稱新增完成 Wiki 化學名校對。
+- 既有材料與中文 Wiki 依據、限制見 [2026-10-24 紀錄](archive/2.8.4/PROOFREAD_2026-10-24.md)；本批未宣稱新增完成 Wiki 化學名校對。
 
 ## 第二輪補充來源（2026-10-25）
 

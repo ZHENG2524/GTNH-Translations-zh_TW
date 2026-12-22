@@ -101,7 +101,7 @@ python3 tools/gtnh_tw.py diff-game --game /path/to/.minecraft
 
 ## 來源與授權說明
 ### 翻譯來源
-- **簡體中文來源**：[GTNewHorizons/GTNH-Translations](https://github.com/GTNewHorizons/GTNH-Translations) 的 `zh_CN`（例如 `GregTech_zh_CN.lang`），經 OpenCC `s2twp` 簡轉繁、用語調整（`tools/normalize_terms.py`）及 AI 輔助處理而來。本倉庫**不含**簡體中文原始檔，只含轉換後的繁體檔。
+- **簡體中文來源**：[GTNewHorizons/GTNH-Translations](https://github.com/GTNewHorizons/GTNH-Translations) 的 `zh_CN`（例如 `GregTech_zh_CN.lang`），經 OpenCC `s2twp` 簡轉繁、用語調整（`tools/gtnh_tw.py normalize`，規則在 `tools/rules/terms.json`）及 AI 輔助處理而來。本倉庫**不含**簡體中文原始檔，只含轉換後的繁體檔。
 - **既有繁中**：沿用 GTNH 整合包內既有的 `zh_TW` 語言檔。
 - **新增翻譯**：780 條剩餘字串與部分提示為 AI 翻譯，詳見[更新歷史](docs/HISTORY.md)。
 
