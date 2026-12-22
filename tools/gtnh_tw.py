@@ -31,6 +31,7 @@ import zipfile
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 RULES_PATH = Path(__file__).resolve().parent / "rules" / "terms.json"
+ALLOWED_TOKENS_PATH = Path(__file__).resolve().parent / "rules" / "allowed_token_changes.json"
 DEFAULT_ENV_PATH = REPO_ROOT.parent / "local" / "env.json"
 
 # 受保護的格式記號（用於 --base 差異檢查）
@@ -41,6 +42,8 @@ FORMAT_CODE_RE = re.compile(r"§.")
 TAG_RE = re.compile(r"\[[^\]\r\n]+\]|<[^>\r\n]+>")
 URL_RE = re.compile(r"https?://[^\s\[<>]+")
 ESCAPED_NL_RE = re.compile(r"\\n|\\r")
+# 標籤內的中文是顯示文字（例如 [url=xxx 顯示文字]、<參數名>），改字不影響功能，比對時忽略
+CJK_RE = re.compile(r"[\u2e80-\u9fff\uff00-\uffef]+")
 
 # 通用隱私模式（掃描非 .lang 的倉庫文件與腳本，避免本機路徑、私人信箱與 IP 外洩）
 EMAIL_RE = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
@@ -117,13 +120,22 @@ def parse_entries(text: str, is_gt: bool = False) -> list[tuple[str, str]]:
 
 
 def protected_tokens(value: str) -> dict[str, list[str]]:
+    tags = [CJK_RE.sub("", tag) for tag in TAG_RE.findall(value)]
     return {
         "placeholders": PLACEHOLDER_RE.findall(value),
         "format_codes": FORMAT_CODE_RE.findall(value),
-        "tags": TAG_RE.findall(value),
+        "tags": [tag for tag in tags if tag not in ("[]", "<>")],
         "urls": URL_RE.findall(value),
         "escaped_newlines": ESCAPED_NL_RE.findall(value),
     }
+
+
+def load_allowed_token_changes(path: Path = ALLOWED_TOKENS_PATH) -> set[tuple[str, str]]:
+    """讀取刻意修正格式記號的清單（譯文原本就和英文原文不符，或新版原文改了參數）。"""
+    if not path.is_file():
+        return set()
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return {(rel, key) for rel, keys in data["files"].items() for key in keys}
 
 
 def load_rules(path: Path = RULES_PATH) -> dict:
@@ -406,6 +418,8 @@ def run_verify(
     # 4. 選配：與指定 Git 基準的結構回歸檢查
     changed_values: dict[str, int] = {}
     base_rev = None
+    allowed_tokens = load_allowed_token_changes()
+    allowed_used = 0
     if base:
         base_rev = git(REPO_ROOT, "rev-parse", base).decode("utf-8").strip()
         for path in files:
@@ -439,7 +453,13 @@ def run_verify(
                 if not new_val.strip():
                     errors.append(f"diff:{rel}: {key}: 變成空值")
                 if protected_tokens(old_val) != protected_tokens(new_val):
-                    errors.append(f"diff:{rel}: {key}: 受保護格式記號變動")
+                    if (rel, key) in allowed_tokens:
+                        allowed_used += 1
+                    else:
+                        errors.append(
+                            f"diff:{rel}: {key}: 受保護格式記號變動"
+                            "（確認和英文原文一致後，可加入 tools/rules/allowed_token_changes.json）"
+                        )
             if count:
                 changed_values[rel] = count
 
@@ -460,6 +480,7 @@ def run_verify(
         "normalization_pending_changes": norm_total,
         "privacy_custom_rules_loaded": len(custom_patterns),
         "changed_values": changed_values,
+        "allowed_token_changes_used": allowed_used,
         "total_changed_values": sum(changed_values.values()),
         "errors": errors,
         "ok": len(errors) == 0,
