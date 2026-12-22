@@ -1320,8 +1320,8 @@ tile.concrete.4.desc=風化混凝土
 tile.concrete.5.desc=風化混凝土塊
 tile.concrete.6.desc=風化雙層混凝土臺階
 tile.concrete.7.desc=風化方磚混凝土
-tile.concrete.8.desc=區域性風化的混凝土
-tile.concrete.9.desc=區域性風化的混凝土塊
+tile.concrete.8.desc=局部風化的混凝土
+tile.concrete.9.desc=局部風化的混凝土塊
 tile.concrete.10.desc=瀝青
 
 #Concrete Slabs
@@ -2023,9 +2023,9 @@ tile.laboratory.9.desc=乾淨牆板
 tile.laboratory.10.desc=毛面牆板
 tile.laboratory.11.desc=大塊鋼地磚
 tile.laboratory.12.desc=方磚鋼地磚
-tile.laboratory.13.desc=方向控制檯(右)
-tile.laboratory.14.desc=方向控制檯(左)
-tile.laboratory.15.desc=資訊控制檯
+tile.laboratory.13.desc=方向控制台(右)
+tile.laboratory.14.desc=方向控制台(左)
+tile.laboratory.15.desc=資訊控制台
 
 #Planks (They go in order of creative tab appearance if that helps)
 #Oak
@@ -2742,7 +2742,7 @@ tile.neonite.10.desc=深水灣
 tile.neonite.11.desc=隕石
 tile.neonite.12.desc=顯赫之石
 tile.neonite.13.desc=暖紫
-tile.neonite.14.desc=樹莓粉
+tile.neonite.14.desc=覆盆子粉
 tile.neonite.15.desc=西瓜粉
 
 #Glotek

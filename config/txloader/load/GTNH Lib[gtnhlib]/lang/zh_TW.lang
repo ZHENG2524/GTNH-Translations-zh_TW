@@ -109,7 +109,7 @@ gtnhlib.chat.rpupdater.checking=§3正在檢查資源包更新...
 gtnhlib.chat.rpupdater.no_updates=§3未找到已啟用的資源包的相關更新。
 gtnhlib.chat.rpupdater.already_running=§4更新檢查正在進行中。
 gtnhlib.chat.rpupdater.cooldown=§4由於最近一次失敗，更新檢查處於冷卻狀態。請稍後再試或使用§f%s§4。
-gtnhlib.chat.rpupdater.disabled=§4資源包更新檢查已在配置中禁用。請在§fGTNH Lib配置§4中啟用，或使用§f%s §f引數§4執行。
+gtnhlib.chat.rpupdater.disabled=§4資源包更新檢查已在配置中禁用。請在§fGTNH Lib配置§4中啟用，或使用§f%s §f參數§4執行。
 gtnhlib.chat.rpupdater.manual_cooldown=§4請稍等片刻再執行此命令。
 gtnhlib.chat.rpupdater.commands=§2資源包更新器命令：
 gtnhlib.chat.rpupdater.list.header=§2啟用的資源包（§f%s§2）：
@@ -183,7 +183,7 @@ gtnhlib.chat.teams.message.demoted_to_officer=%s不再是團隊所有者。
 gtnhlib.chat.teams.message.demoted_to_member=%s 不再是團隊管理員。
 gtnhlib.chat.teams.message.merge_request_sent=向 %s 傳送了一個合併請求。
 gtnhlib.chat.teams.message.merge_request_cancelled=已取消向%s傳送的合併請求。
-gtnhlib.chat.teams.message.merge_request_received=%s 已請求將其團隊合併到您的團隊中。接受將會把他們所有的成員移至您的團隊併合並資料。此操作不可撤銷！使用 %s 接受或 %s 拒絕。
+gtnhlib.chat.teams.message.merge_request_received=%s 已請求將其團隊合併到您的團隊中。接受將會把他們所有的成員移至您的團隊並合並資料。此操作不可撤銷！使用 %s 接受或 %s 拒絕。
 gtnhlib.chat.teams.message.merge_complete=%s 已合併到 %s。所有成員和資料已轉移。
 gtnhlib.chat.teams.message.merge_denied=拒絕了來自 %s 的合併請求。
 gtnhlib.chat.teams.message.team_name_too_long=團隊名稱過長！
@@ -231,7 +231,7 @@ gtnhlib.chat.teams.admin.help.3=%s rename <團隊> <新名字> - 強制重新命
 gtnhlib.chat.teams.admin.help.4=%s promote <團隊> <玩家> - 強制擢升團隊中的目標玩家。
 gtnhlib.chat.teams.admin.help.5=%s demote <團隊> <玩家> - 強制降級團隊中的目標玩家。
 gtnhlib.chat.teams.admin.help.6=%s kick <團隊> <玩家> - 強制從團隊踢出目標玩家。
-gtnhlib.chat.teams.admin.help.7=%s merge <源團隊> <目標團隊> - 強制將源團隊合併到目標團隊，轉移其成員併合並資料。
+gtnhlib.chat.teams.admin.help.7=%s merge <源團隊> <目標團隊> - 強制將源團隊合併到目標團隊，轉移其成員並合並資料。
 gtnhlib.chat.teams.admin.help.8=%s 解散了<團隊> - 強制解散團隊。玩家會立刻被送回其單人團隊中，且團隊資料將永久消失。
 
 # GTNHTeams MUI2 Integration Commands

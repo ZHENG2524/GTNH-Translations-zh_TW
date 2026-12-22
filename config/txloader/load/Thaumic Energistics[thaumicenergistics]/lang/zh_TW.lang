@@ -53,7 +53,7 @@ thaumicenergistics.item.material.iron.gear.name=鐵齒輪
 thaumicenergistics.item.knowledge.core.name=知識核心
 thaumicenergistics.item.focus.aewrench.name=法杖核心: AE扳手
 thaumicenergistics.item.focus.aewrench.disabled.name=法杖核心: AE扳手 - 扳手模式已禁用
-thaumicenergistics.item.golem.wifi.backpack.name=無線傀儡揹包
+thaumicenergistics.item.golem.wifi.backpack.name=無線傀儡背包
 thaumicenergistics.item.cell.microscope.name=元件顯微鏡
 
 #Tooltips
@@ -79,7 +79,7 @@ thaumicenergistics.tooltip.button.reset.aspect.description=將左側表格重置
 thaumicenergistics.tooltip.advanced.infusion.provider.working.on=工作模式
 thaumicenergistics.tooltip.advanced.infusion.provider.normal=普通供應器
 thaumicenergistics.tooltip.advanced.infusion.provider.advanced=高階供應器
-thaumicenergistics.tooltip.advanced.infusion.provider.totalbind=共繫結%d個矩陣
+thaumicenergistics.tooltip.advanced.infusion.provider.totalbind=共綁定%d個矩陣
 
 #GUI
 thaumicenergistics.gui.arcane.assembler.title=奧術裝配室
@@ -135,7 +135,7 @@ thaumicenergistics.research_page.TEARCANETERM.1=你已發現將初始源質注�
 # Research Essentia Provider
 tc.research_name.thaumicenergistics.TEESSPROV=源質供應器
 tc.research_text.thaumicenergistics.TEESSPROV=應汝所呼
-thaumicenergistics.research_page.TEESSPROV.1=儘管輸入和輸出匯流排適用於許多工作，它們還缺乏與複雜鍊金裝置相接的靈活性。為了突破這個限制你做出了一個使得這些裝置能直接的從網路中獲取源質的裝置。<BR>使用§l源質供應器§r時就成了項輕鬆的工作。只要將它連線網路和裝置，它就會完成剩下所有的事。<BR>和源質緩衝器相似，它也有少量吸力(8)。
+thaumicenergistics.research_page.TEESSPROV.1=儘管輸入和輸出匯流排適用於許多工作，它們還缺乏與複雜鍊金裝置相接的靈活性。為了突破這個限制你做出了一個使得這些裝置能直接的從網路中獲取源質的裝置。<BR>使用§l源質供應器§r時就成了項輕鬆的工作。只要將它連接網路和裝置，它就會完成剩下所有的事。<BR>和源質緩衝器相似，它也有少量吸力(8)。
 
 # Research Infusion Provider
 tc.research_name.thaumicenergistics.TEINFPROV=注魔供應器
@@ -146,14 +146,14 @@ thaumicenergistics.research_page.TEINFPROV.1=透過研究源質注魔的過程�
 # Research Advanced Infusion Provider
 tc.research_name.thaumicenergistics.TEADVINFPROV=高階注魔供應器
 tc.research_text.thaumicenergistics.TEADVINFPROV=極簡注魔
-thaumicenergistics.research_page.TEADVINFPROV.1=不斷最佳化網路合成自動化時，注魔配方的緩慢速度肯定讓你頭疼了無數次。<BR>§l高階注魔供應器§r能瞬間將所有所需源質注入啟用的注魔祭壇，<BR>並自動按精確數量下單任何缺失的源質。<BR>它可以繫結任意數量的注魔矩陣，水平最遠12格，垂直最遠5格。
+thaumicenergistics.research_page.TEADVINFPROV.1=不斷最佳化網路合成自動化時，注魔配方的緩慢速度肯定讓你頭疼了無數次。<BR>§l高階注魔供應器§r能瞬間將所有所需源質注入啟用的注魔祭壇，<BR>並自動按精確數量下單任何缺失的源質。<BR>它可以綁定任意數量的注魔矩陣，水平最遠12格，垂直最遠5格。
 
 # Research Vis Interface
 tc.research_name.thaumicenergistics.TEVISINT=Vis中繼介面
 tc.research_text.thaumicenergistics.TEVISINT=數位化使用源質魔力
-thaumicenergistics.research_page.TEVISINT.1=發現源質能量網之後，你開始研究將其與數字網路連線的方法。<BR>在細緻觀察要源質在§l源質中繼§r網路中的流動後，你確信自己也能做出一個有著相似功能的數字化裝置。利用數字網路的點對點能力你就可以匯入，傳導源質，併為數字裝置所用，但要儲存源質你還需要進行更深入的研究。
-thaumicenergistics.research_page.TEVISINT.2=要使用§lVis中繼介面§r，只需將其接入數字網路並在其上放置一個Vis中繼器。中繼器的底端必須附在介面上。<BR>若要將其他裝置連線到介面則需§l記憶體卡§r。<BR>用記憶體卡shift右擊介面，之後右擊一個裝置來建立連線。
-thaumicenergistics.research_page.TEVISINT.3=§l連線§r<LINE>§lVis中繼介面§r。構建一個VisP2P通道。<BR>§l奧術合成終端§r。在A.C.T（奧術合成終端）中給法杖充能。<BR>§l奧術裝配室§r。儲存Vis，並用於合成。
+thaumicenergistics.research_page.TEVISINT.1=發現源質能量網之後，你開始研究將其與數字網路連線的方法。<BR>在細緻觀察要源質在§l源質中繼§r網路中的流動後，你確信自己也能做出一個有著相似功能的數字化裝置。利用數字網路的點對點能力你就可以匯入，傳導源質，並為數字裝置所用，但要儲存源質你還需要進行更深入的研究。
+thaumicenergistics.research_page.TEVISINT.2=要使用§lVis中繼介面§r，只需將其接入數字網路並在其上放置一個Vis中繼器。中繼器的底端必須附在介面上。<BR>若要將其他裝置連接到介面則需§l記憶體卡§r。<BR>用記憶體卡shift右擊介面，之後右擊一個裝置來建立連接。
+thaumicenergistics.research_page.TEVISINT.3=§l連接§r<LINE>§lVis中繼介面§r。構建一個VisP2P通道。<BR>§l奧術合成終端§r。在A.C.T（奧術合成終端）中給法杖充能。<BR>§l奧術裝配室§r。儲存Vis，並用於合成。
 
 # Research Iron Gear Box
 tc.research_name.thaumicenergistics.TEIRONGEARBOX=鐵齒輪箱
@@ -174,7 +174,7 @@ thaumicenergistics.research_page.TECERTUSDUPE.1=你現在能用鍊金術複製§
 # Research Knowledge Inscriber + Core
 tc.research_name.thaumicenergistics.TEKNOWLEDGEINSCRIBER=知識記錄儀
 tc.research_text.thaumicenergistics.TEKNOWLEDGEINSCRIBER=魔力模板
-thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.1=做出了§l奧術裝配室§r，你需要告訴它該裝配什麼。你發明瞭一個可儲存有限的奧術配方的裝置。§l知識核心§r就可以儲存這些配方的模板，將其放入裝配室來協助它組裝物品。<BR>為了將配方模板寫入核心，你就需要用到§l知識記錄儀§r。
+thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.1=做出了§l奧術裝配室§r，你需要告訴它該裝配什麼。你發明了一個可儲存有限的奧術配方的裝置。§l知識核心§r就可以儲存這些配方的模板，將其放入裝配室來協助它組裝物品。<BR>為了將配方模板寫入核心，你就需要用到§l知識記錄儀§r。
 thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.2=使用知識記錄儀<BR>首先在右上角的槽放入一個§l知識核心§r。接下來，用合成欄來設定物品的合成配方。如果你有配方所需的知識（研究），就會顯示出可合成的物品。再按下儲存按鈕就會將配方寫入核心。製作的成品會顯示在模板儲存區。<BR>若要從核心移除一個配方，先在模板儲存區選擇一個模板。選擇的配方模板就會顯示在合成區。最後，點選刪除按鈕就會移除模板。
 
 # Research Arcane Assembler
@@ -202,22 +202,22 @@ tc.research_text.thaumicenergistics.TEDISTILLATIONPATTERNENCODER=買買買
 thaumicenergistics.research_page.TEDISTILLATIONPATTERNENCODER.1=將AE自動合成的原理進行推廣後，你找到了將源質蒸餾過程寫入§l編碼樣板§r的方法。<BR>將物品放入魔導透鏡的格子中後會揭示其源質組成。選中你想要的源質後，其資料就可以寫入樣板中了。
 
 # Research Golem Wifi Backpack
-tc.research_name.thaumicenergistics.TEGOLEMWIFIBACKPACK=無線傀儡揹包
+tc.research_name.thaumicenergistics.TEGOLEMWIFIBACKPACK=無線傀儡背包
 tc.research_text.thaumicenergistics.TEGOLEMWIFIBACKPACK=DigitalGolem423@ae2.net
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.1=你的傀儡不斷地奔波於各個箱子之間，幫你儲存收集到的物品，以供不時之需。在看到這一切後，你開始思考一個問題：有沒有可能把這個中間人裁掉？ 而當你想到你的ME網路可以做到無線存取後，你恍然大悟：你完全可以用一樣的方法完成這個任務。<BR>在熱火朝天地奮鬥數小時後，你終於做出來了一個特製揹包，傀儡可以透過這個揹包存取ME網路。然而這個揹包也有一些侷限。傀儡必須處在§lAccess Point§r的範圍內方可存取網路。天線上的福魯伊克斯珍珠可以告訴你傀儡是否能存取ME網路。
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.2=有鑑於連線網路也需要耗能，你對充能器做了些修改，使得它可以從兩個內嵌的閃耀之光中吸取能量。充能後，揹包僅有一小段可與網路建立連線的時間。在這段寶貴的時間裡傀儡便可與網路進行無線互動。<BR>要將揹包與你的網路連線，將其置於安全終端中即可。<LINE>隨著你對傀儡學研究的不斷深入，請不要忘記繼續瀏覽本頁以檢視新的用法。
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.3=§n迷彩§r<BR>各種迷彩可以為揹包帶來各種不同的風格。可用的偽裝材質有：神秘塊（預設），宏偉之木，磚，草垛，油脂塊，腐肉塊，石頭，鐵塊，金塊以及鑽石塊。<BR>手持目標方塊右擊背有揹包的傀儡以改變迷彩。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.1=你的傀儡不斷地奔波於各個箱子之間，幫你儲存收集到的物品，以供不時之需。在看到這一切後，你開始思考一個問題：有沒有可能把這個中間人裁掉？ 而當你想到你的ME網路可以做到無線存取後，你恍然大悟：你完全可以用一樣的方法完成這個任務。<BR>在熱火朝天地奮鬥數小時後，你終於做出來了一個特製背包，傀儡可以透過這個背包存取ME網路。然而這個背包也有一些侷限。傀儡必須處在§lAccess Point§r的範圍內方可存取網路。天線上的福魯伊克斯珍珠可以告訴你傀儡是否能存取ME網路。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.2=有鑑於連線網路也需要耗能，你對充能器做了些修改，使得它可以從兩個內嵌的閃耀之光中吸取能量。充能後，背包僅有一小段可與網路建立連線的時間。在這段寶貴的時間裡傀儡便可與網路進行無線互動。<BR>要將背包與你的網路連線，將其置於安全終端中即可。<LINE>隨著你對傀儡學研究的不斷深入，請不要忘記繼續瀏覽本頁以檢視新的用法。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.3=§n迷彩§r<BR>各種迷彩可以為背包帶來各種不同的風格。可用的偽裝材質有：神秘塊（預設），宏偉之木，磚，草垛，油脂塊，腐肉塊，石頭，鐵塊，金塊以及鑽石塊。<BR>手持目標方塊右擊背有背包的傀儡以改變迷彩。
 thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREGATHER=§n聚集核心 解鎖§r<IMG>thaumicenergistics:textures/gui/states.png:16:0:16:16:1.0</IMG>裝備有§l聚集核心§r的傀儡可將收集到的物品直接存入網路。單次儲存物品之最大數取決於傀儡管理每次充能的效率。
 thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREFILL=§n填充核心 解鎖§r<IMG>thaumicenergistics:textures/gui/states.png:32:0:16:16:1.0</IMG>裝備有§l填充核心§r的傀儡可直接從網路中抽取物品。單次提取物品之最大數取決於傀儡的GUI以及傀儡管理每次充能的效率。
 thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.CORELIQUID=§n移液核心 解鎖§r<IMG>thaumicenergistics:textures/gui/states.png:48:0:16:16:1.0</IMG>裝備有§l移液核心§r的傀儡可直接從網路中抽取液體。單次提取流體之最大數取決於傀儡管理每次充能的效率。<LINE>特別提醒：在ME網路中儲存流體的功能需要別的MOD支援，例如Extra Cells 2。
 thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREALCHEMY=§n鍊金核心 解鎖§r<IMG>thaumicenergistics:textures/gui/states.png:64:0:16:16:1.0</IMG>裝備有§l鍊金核心§r的傀儡可自動從網路中自動存入或抽取源質。單次傳輸源質之最大數取決於傀儡管理每次充能的效率。<BR>當傀儡被放置於源質來源上時，例如放置於鍊金熔爐上時，它會自動將源質存入網路。<BR>若是要求傀儡填裝源質容器，例如罐子，那麼它會從網路中提取源質。
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.UPGRADEORDER=§n秩序升級 解鎖§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>裝備有秩序升級的傀儡會更高效地管理揹包能量，這為其帶來了單次充能後工作量的提升。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.UPGRADEORDER=§n秩序升級 解鎖§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>裝備有秩序升級的傀儡會更高效地管理背包能量，這為其帶來了單次充能後工作量的提升。
 thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.ADVANCEDGOLEM=§n高階傀儡§r<IMG>thaumcraft:textures/items/brain.png:0:0:255:255:0.0625</IMG>高階傀儡每次充能後的工作量是原來的兩倍。
 
 # Research Cell Microscope
 tc.research_name.thaumicenergistics.TECELLMICROSCOPE=元件顯微學
 tc.research_text.thaumicenergistics.TECELLMICROSCOPE=風夸克與地夸克
-thaumicenergistics.research_page.TECELLMICROSCOPE.1=經過仔細的研究與實驗，你發明瞭一種顯微掃描裝置，可以生成儲存元件中所包含能量的詳細影象。 這個過程十分複雜，在此過程中元件需要處於地面上。<LINE>元件中包含的所有物品都將被掃描，就像使用§l魔導透鏡§r掃描一樣。
+thaumicenergistics.research_page.TECELLMICROSCOPE.1=經過仔細的研究與實驗，你發明了一種顯微掃描裝置，可以生成儲存元件中所包含能量的詳細影像。 這個過程十分複雜，在此過程中元件需要處於地面上。<LINE>元件中包含的所有物品都將被掃描，就像使用§l魔導透鏡§r掃描一樣。
 thaumicenergistics.fluid.gaseous=超臨界流體
 thaumicenergistics.block.essentia.cell.workbench.name=源質元件工作台
 thaumicenergistics.aeparts.essentia.levelemitter.name=源質發信器

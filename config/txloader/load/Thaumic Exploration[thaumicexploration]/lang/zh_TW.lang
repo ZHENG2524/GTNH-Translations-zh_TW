@@ -58,9 +58,9 @@ potion.taintWithdrawl=腐化
 soulbrazier.invalidplayer=火盆發出抱怨並吐出了它，因為火盆拒絕為未知靈魂工作。
 soulbrazier.nopower=火盆拒絕工作,因為它都快被燒乾了.
 soulbrazier.noWarp=你沒有需要擺脫的永久扭曲了.
-soulbrazier.norange=火盆離你太遠了，無法與你的靈魂建立連線。
+soulbrazier.norange=火盆離你太遠了，無法與你的靈魂建立連接。
 soulbrazier.storeWarp=隨著火盆接過永久扭曲的負擔，你感到意識清明。
-soulbrazier.returnWarp=隨著火盆中的永久扭曲迴歸，你感到頭痛欲裂。
+soulbrazier.returnWarp=隨著火盆中的永久扭曲回歸，你感到頭痛欲裂。
 txitems.boundJar.networkInfo=網路 ID: %s
 txitems.boundJar.noNetworkInfo=沒有網路
 
@@ -150,8 +150,8 @@ tile.thaumicexploration:crucibleSouls.name=靈魂坩堝
 tile.thaumicexploration:replicator.name=神秘複製器
 tile.thaumicexploration:trashJar.name=泯滅之罐
 tile.thaumicexploration:soulBrazier.name=靈魂火盆
-tile.boundJar.name=繫結罐子
-tile.boundChest.name=繫結箱子
+tile.boundJar.name=綁定罐子
+tile.boundChest.name=綁定箱子
 tile.thaumicexploration:floatCandle.name=浮燭
 tile.thaumicexploration:floatCandle.0.name=白色浮燭
 tile.thaumicexploration:floatCandle.1.name=橙色浮燭
@@ -228,13 +228,13 @@ te.text.THINKTANK.2=冥想之缸有著很特別的放置要求。要建立一個
 
 --Chest Sealing
 te.name.CHESTSEAL=箱子封蠟
-te.tag.CHESTSEAL=神奇的容器連線
-te.text.CHESTSEAL.1=將普通的油脂製成的封蠟浸泡在各種源質的混合物中，你發現了一種方法讓箱子相互繫結從而共享所有物品。出於區分的目的可以給封蠟染上不同的顏色，而可建立的箱子繫結網路數量是無限制的。<BR><BR>用箱子封蠟右擊箱子，你能建立一個網路。右擊繫結箱子會將封蠟與該網路關聯。再用已關聯的封蠟右擊未繫結的箱子會將它他加入連線網路。注意只有空箱子才能被繫結。
+te.tag.CHESTSEAL=神奇的容器連接
+te.text.CHESTSEAL.1=將普通的油脂製成的封蠟浸泡在各種源質的混合物中，你發現了一種方法讓箱子相互綁定從而共享所有物品。出於區分的目的可以給封蠟染上不同的顏色，而可建立的箱子綁定網路數量是無限制的。<BR><BR>用箱子封蠟右擊箱子，你能建立一個網路。右擊綁定箱子會將封蠟與該網路關聯。再用已關聯的封蠟右擊未綁定的箱子會將它他加入連接網路。注意只有空箱子才能被綁定。
 
 --Jar Sealing
 te.name.JARSEAL=罐子封蠟
 te.tag.JARSEAL=源質，無處不在的源質
-te.text.JARSEAL.1=透過調整油脂封蠟浸泡的源質混合來探究源質的神秘性，使你能繫結源質容器，尤其是，源質罐子。就像之前的封蠟一樣，罐子封蠟也能染色並且有無限制的網路數量。<BR><BR>如何建立網路參見箱子封蠟繫結相關頁面。注意只有空的罐子才能繫結。你無法繫結虛空罐子或是標籤罐子。<BR><BR>封蠟罐子有比未貼標籤的罐子強，比標籤罐子弱的吸力。
+te.text.JARSEAL.1=透過調整油脂封蠟浸泡的源質混合來探究源質的神秘性，使你能綁定源質容器，尤其是，源質罐子。就像之前的封蠟一樣，罐子封蠟也能染色並且有無限制的網路數量。<BR><BR>如何建立網路參見箱子封蠟綁定相關頁面。注意只有空的罐子才能綁定。你無法綁定虛空罐子或是標籤罐子。<BR><BR>封蠟罐子有比未貼標籤的罐子強，比標籤罐子弱的吸力。
 
 --Everfull Urn
 te.name.URN=無盡之壺
@@ -310,7 +310,7 @@ te.text.TALISMANFOOD.1=在馬拉松式的研究過程中，你常常需要停下
 --Disarming Enchantment
 te.name.ENCHDISARM=附魔： 繳械
 te.tag.ENCHDISARM=卑劣手段
-te.text.ENCHDISARM.1=你做出了一個有小几率從生物手中打落武器的附魔。<BR><BR>該附魔能用於劍。附魔後，擊打生物時有機率掉落它們所持的武器。這個附魔對其他玩家無效。附魔等級越高武器掉落機率越大。
+te.text.ENCHDISARM.1=你做出了一個有小機率從生物手中打落武器的附魔。<BR><BR>該附魔能用於劍。附魔後，擊打生物時有機率掉落它們所持的武器。這個附魔對其他玩家無效。附魔等級越高武器掉落機率越大。
 
 --Binding Enchantment
 te.name.ENCHBINDING=附魔： 束縛
@@ -351,7 +351,7 @@ te.text.ROD_TRANSMUTATION.1=研究元始魔力的性質時，你發現你能偶�
 --Necro Wand
 te.name.ROD_NECROMANCER=亡靈杖柄
 te.tag.ROD_NECROMANCER=邪惡的Vis儲存
-te.text.ROD_NECROMANCER.1=對你而言到處找節點補充法杖魔力是個麻煩事。為瞭解決這一問題，你製作了這一有效利用死亡能量的杖柄。<BR><BR>它能兩倍吸收怪物死後遺留的魔力，快速充能法杖。不幸的是，用於注入的黑暗能量與其它形式的魔力適用性不佳。抽取節點以及其他方式獲得的魔力會有四分之一的損失。又因為該杖柄有相當於銀樹杖的儲存容量，使得二選一成為了艱難的選項。
+te.text.ROD_NECROMANCER.1=對你而言到處找節點補充法杖魔力是個麻煩事。為了解決這一問題，你製作了這一有效利用死亡能量的杖柄。<BR><BR>它能兩倍吸收怪物死後遺留的魔力，快速充能法杖。不幸的是，用於注入的黑暗能量與其它形式的魔力適用性不佳。抽取節點以及其他方式獲得的魔力會有四分之一的損失。又因為該杖柄有相當於銀樹杖的儲存容量，使得二選一成為了艱難的選項。
 
 --Taint Basics
 te.name.TAINTBASICS=腐化
@@ -369,4 +369,4 @@ te.name.NECROINFUSION=亡靈注魔
 te.tag.NECROINFUSION=Kali ma! Kali maaa!
 te.text.NECROINFUSION.1=利用自然界的神秘能量固然好,不過你還想要更多.活體生物的能量是你長久以來的所求之物.終於,這一天到來了.<BR><BR>透過給奧術基座注入邪惡能量,裝飾上亡靈生物的頭顱,圍繞著基座擺放五芒星形的蠟燭,你做出了一個能讓你融合擁有邪惡能量的物品的祭壇.法杖右擊就能啟動祭壇.拿物品右擊祭壇放入物品,shift並右擊祭壇移除物品.
 te.text.NECROINFUSION.2=要注魔一個物品,只需用法杖點選一下.每次注魔都需要一定量的亡靈能量,或稱NE(Necromantic Energy),可透過向祭壇獻祭含有NE的物品來提供.為此,在祭壇上方點火然後投入物品.NE提供足夠時,注魔就完成了.
-te.text.NECROINFUSION.3=下面展示了一個亡靈注魔祭壇的安裝示例.<IMG>thaumicexploration:textures/tabs/altarSetup.png:0:0:255:255:0.5</IMG> 放在祭壇的頭顱可以來自殭屍,骷髏射手,或是凋零骷髏.
+te.text.NECROINFUSION.3=下面展示了一個亡靈注魔祭壇的安裝範例.<IMG>thaumicexploration:textures/tabs/altarSetup.png:0:0:255:255:0.5</IMG> 放在祭壇的頭顱可以來自殭屍,骷髏射手,或是凋零骷髏.

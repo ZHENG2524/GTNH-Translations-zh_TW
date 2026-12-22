@@ -65,7 +65,7 @@ GT5U.gui.text.recipe_result.gtnhlanth.wrongparticle=不正確的粒子!
 GT5U.gui.text.recipe_result.gtnhlanth.toolowenergy=低於所需能量！
 GT5U.gui.text.recipe_result.gtnhlanth.toohighenergy=超出所需能量！
 GT5U.gui.text.shutdown_reason.gtnhlanth.noparticle=粒子缺失（通量為0）！
-GT5U.gui.text.shutdown_reason.gtnhlanth.boostinterrupt=助推流體供應不足！
+GT5U.gui.text.shutdown_reason.gtnhlanth.boostinterrupt=增幅流體供應不足！
 
 # NEI
 value.disstank=比例: %s:1

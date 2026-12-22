@@ -27,7 +27,7 @@ item.waterdrop.name=仙人掌汁
 item.saguaro.fruit.name=仙人掌果
 
 item.berry.name=漿果
-item.berry.rasp.name=樹莓
+item.berry.rasp.name=覆盆子
 item.berry.blue.name=藍莓
 item.berry.black.name=黑莓
 item.berry.geo.name=桑葚
@@ -40,7 +40,7 @@ item.berry.sky.name=天莓
 item.berry.sting.name=刺莓
 
 tile.berrybush.name=莓果叢
-block.rasp.berryBush.name=樹莓灌木
+block.rasp.berryBush.name=覆盆子灌木
 block.blue.berryBush.name=藍莓灌木
 block.black.berryBush.name=黑莓灌木
 block.geo.berryBush.name=桑葚灌木

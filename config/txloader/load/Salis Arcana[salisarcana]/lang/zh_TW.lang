@@ -1,7 +1,7 @@
 salisarcana:command.category_header=類別：%s
 salisarcana:command.desc=描述：
 salisarcana:command.usage=用途：
-salisarcana:command.args=引數：
+salisarcana:command.args=參數：
 
 salisarcana:command.error.tabcomplete=使用縮排鍵補全時發生了錯誤。請在Salis Arcana GitHub倉庫中新建一個issue，並附上伺服器日誌。
 salisarcana:command.error.execute=執行該命令時發生了錯誤。如果該錯誤再次出現，請在Salis Arcana GitHub倉庫中新建一個issue，並附上伺服器日誌。
@@ -14,20 +14,20 @@ salisarcana:command.create-node.args.modifier=§7§o[-m <特性>]§r 節點的�
 salisarcana:command.create-node.args.silverwood=§7§o[--silverwood]§r 生成一個純淨的小型節點，與在銀樹中生成的類似；與§7--eerie§r和§7--small§r選項互斥
 salisarcana:command.create-node.args.eerie=§7§o[--eerie]§r 生成一個黑暗節點，與在黑曜石圖騰中生成的類似；與§7--silverwood§r選項互斥
 salisarcana:command.create-node.args.small=§7§o[--small]§r 節點將擁有較低的要素容量；與§7--silverwood§r和§7-a§r選項互斥
-salisarcana:command.create-node.args.aspect=§7§o[-a <要素> <數量>]§r 覆蓋節點的要素設定；可傳入多組該引數以指定多種要素；與§7--small§r選項互斥
+salisarcana:command.create-node.args.aspect=§7§o[-a <要素> <數量>]§r 覆蓋節點的要素設定；可傳入多組該參數以指定多種要素；與§7--small§r選項互斥
 
 salisarcana:command.create-node.failure=無法在%d %d %d處建立節點。
 
-salisarcana:command.forget-research.desc=使玩家遺忘研究專案。
-salisarcana:command.forget-research.usage=§7/salisarcana-forget-research §7<--all §7§l或§r §7--research-key §7<研究專案鍵>[ §7--research-key §7<研究專案鍵2> §7...]> §7[--player §7<玩家名>] §7[--scalpel]§r
-salisarcana:command.forget-research.args.all=§7<--all>§r 從該玩家的已知研究中移除所有專案；未指定§7research-key§r選項時必需，與§7research-key§r和§7scalpel§r選項互斥
-salisarcana:command.forget-research.args.research=§7<--research-key>§r 指定要移除的研究專案ID；可傳入多組該引數；未指定§7all§r選項時必需，與§7all§r選項互斥
+salisarcana:command.forget-research.desc=使玩家遺忘研究項目。
+salisarcana:command.forget-research.usage=§7/salisarcana-forget-research §7<--all §7§l或§r §7--research-key §7<研究項目鍵>[ §7--research-key §7<研究項目鍵2> §7...]> §7[--player §7<玩家名>] §7[--scalpel]§r
+salisarcana:command.forget-research.args.all=§7<--all>§r 從該玩家的已知研究中移除所有項目；未指定§7research-key§r選項時必需，與§7research-key§r和§7scalpel§r選項互斥
+salisarcana:command.forget-research.args.research=§7<--research-key>§r 指定要移除的研究項目ID；可傳入多組該參數；未指定§7all§r選項時必需，與§7all§r選項互斥
 salisarcana:command.forget-research.args.player=§7[--player <玩家名>]§r 指定研究列表將被變更的玩家；未指定該選項時，預設為執行該命令的玩家
 salisarcana:command.forget-research.args.scalpel=§7[--scalpel]§r 指定該選項時，被指定的研究的同級或下級研究不會被移除；這可能會產生預料外的效應；與§7all§r選項互斥
-salisarcana:command.forget-research.args.retain-warp=§7[--retain-warp]§r 指定該選項時，與研究專案相應的永久扭曲和黏性扭曲會被保留
+salisarcana:command.forget-research.args.retain-warp=§7[--retain-warp]§r 指定該選項時，與研究項目相應的永久扭曲和黏性扭曲會被保留
 
-salisarcana:command.forget-research.remove=§9成功：§r已移除%d個研究專案和相應的扭曲，包括%d點永久扭曲和%d點黏性扭曲。
-salisarcana:command.forget-research.retain=§9成功：§r已移除%d個研究專案（相應的%d點永久扭曲和%d點黏性扭曲§l未§r移除）。
+salisarcana:command.forget-research.remove=§9成功：§r已移除%d個研究項目和相應的扭曲，包括%d點永久扭曲和%d點黏性扭曲。
+salisarcana:command.forget-research.retain=§9成功：§r已移除%d個研究項目（相應的%d點永久扭曲和%d點黏性扭曲§l未§r移除）。
 
 salisarcana:command.forget-scanned.desc=重置玩家掃描過的物品列表，使這些物品可被再次掃描。
 salisarcana:command.forget-scanned.usage=§7/salisarcana-forget-scanned §7[--player §7<玩家名>] §7[--objects] §7[--entities] §7[--nodes] §7[--all] §7[--aspects <...>]§r
@@ -42,7 +42,7 @@ salisarcana:command.forget-scanned.args.container=§7[--container]§r 重置你�
 salisarcana:command.forget-scanned.args.all=§7[--all]§r 等同於§7objects§r、§7entities§r、§7nodes§r選項之和
 
 salisarcana:command.forget-scanned.success=§9成功：§r%d個實體已從%s的掃描列表中移除。
-salisarcana:command.forget-scanned.failure=§c失敗：§r%s的掃描列表中沒有可以移除的專案。
+salisarcana:command.forget-scanned.failure=§c失敗：§r%s的掃描列表中沒有可以移除的項目。
 
 salisarcana:command.forget-aspect.desc=使玩家遺忘要素或重置對其的瞭解。
 salisarcana:command.forget-aspect.usage=§7/salisarcana-forget-aspect §7[--player §7<玩家名>] §7[--reset] §7[--forget] §7[--aspect <...>] §7[--all] §r
@@ -104,8 +104,8 @@ salisarcana:command.update-node.usage=§7/salisarcana-update-node §7<x> §7<y> 
 salisarcana:command.update-node.args.coord=§7§o<x> <y> <z>§r §c必需§r，需要修改的節點所在的座標
 salisarcana:command.update-node.args.type=§7§o[-t <節點類型>]§r 更改節點類型
 salisarcana:command.update-node.args.modifier=§7§o[-m <節點特性>]§r 更改節點特性
-salisarcana:command.update-node.args.set=§7§o[--set <要素> <數量>]§r 設定節點特定要素的數量。可以傳入多組該引數以指定多種要素
-salisarcana:command.update-node.args.rem=§7§o[--rem <要素> <數量>]§r 從節點中移除一定數量的一種要素。可傳入多組該引數以指定多種要素
+salisarcana:command.update-node.args.set=§7§o[--set <要素> <數量>]§r 設定節點特定要素的數量。可以傳入多組該參數以指定多種要素
+salisarcana:command.update-node.args.rem=§7§o[--rem <要素> <數量>]§r 從節點中移除一定數量的一種要素。可傳入多組該參數以指定多種要素
 salisarcana:command.update-node.not_found=在%d %d %d處未找到節點
 
 salisarcana:command.upgrade-focus.desc=給你自己或其他玩家手持的法杖核心新增升級。不能超過5次升級的限制
@@ -134,11 +134,11 @@ salisarcana:update_link=§9點選這裡開啟下載頁面§r
 
 salisarcana:tcinventoryscan_notice=§e注意：§rThaumic Inventory Scanning模組已經被Salis Arcana模組§c停用§r，為避免衝突，你應該刪除該模組。你可以在salisarcana/enhancements.cfg中開啟Salis Arcana提供的掃描功能
 
-tc.research_name.CAP_iron=鐵杖端
-tc.research_name.ROD_wood=木杖柄
+tc.research_name.CAP_iron=基礎神秘學
+tc.research_name.ROD_wood=基礎神秘學
 
 salisarcana:tcinventoryscan.scanning=掃描中
-salisarcana:tcinventoryscan.thaumometerTooltip=揹包(箱子)掃描可用
+salisarcana:tcinventoryscan.thaumometerTooltip=背包(箱子)掃描可用
 salisarcana:tcinventoryscan.thaumometerTooltipMore=將魔導透鏡懸停在\n物品之上以掃描它.
 
 tc.research_name.salisarcana:REPLACEWANDCAPS=杖端替換

@@ -28,4 +28,4 @@ changelog.reworks.coke_oven.ponder.text.inputs=可以使用漏斗或輸送帶把
 changelog.reworks.coke_oven.ponder.label.item_outputs=物品輸出自動化
 changelog.reworks.coke_oven.ponder.text.item_outputs=物品可以抽取到儲存區域中。焦爐倉會自動把物品推入管道！
 changelog.reworks.coke_oven.ponder.label.fluid_outputs=流體輸出自動化
-changelog.reworks.coke_oven.ponder.text.fluid_outputs=可以透過另一個連線好管道的倉來抽取雜酚油
+changelog.reworks.coke_oven.ponder.text.fluid_outputs=可以透過另一個連接好管道的倉來抽取雜酚油

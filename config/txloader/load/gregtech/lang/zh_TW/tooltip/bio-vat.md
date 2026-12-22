@@ -1,0 +1,9 @@
+進階生物處理！
+在控制器中放入{color_key:培養皿}以設定細菌
+{hr}
+部分配方需要使用{bold:{green:{lang:tooltip.bw.structure.radio_hatch}}}來提供{green:輻}{dark_green:射}
+輻射要求可以為最小值或精確的數值
+{green:{lang:tooltip.bw.structure.radio_hatch}}可透過{color_name:機器控制覆蓋板}開關
+{hr}
+{color_efficiency:效率}取決於{color_name:輸出倉}流體儲量，在{color_efficiency:50%儲量}時效率達到峰值
+將輸入/輸出{bold:流體}量按比例提升至最高{color_efficiency:{var:eff_mult}倍}

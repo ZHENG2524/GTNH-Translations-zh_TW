@@ -15,7 +15,7 @@ modularui2.fluid.temperature=§c溫度: %,d K
 modularui2.fluid.state=§a狀態: %s
 modularui2.fluid.gas=氣體
 modularui2.fluid.liquid=液體
-modularui2.item.phantom.control=§7向上滾動滑鼠滾輪增加數量，向下減少。\n§7Shift[§6x8§7],Ctrl[§ex64§7],Alt[§ax512§7]\n§7右鍵增加數量，左鍵減少.\n§7Shift + 左鍵清空。
+modularui2.item.phantom.control=§7向上滾動滑鼠滾輪增加數量，向下減少。\n§7Shift[§6x4§7],Ctrl[§ex16§7],Alt[§ax64§7]\n§7右鍵增加數量，左鍵減少.\n§7Shift + 左鍵清空。
 
 modularui2.fluid.click_to_fill=§7手持流體容器§b左鍵§7單擊流體槽以§b填入§7流體。\n§c右鍵§7單擊以填入一次。
 modularui2.fluid.click_combined=§7手持流體容器§c右鍵§7或§b左鍵§7單擊流體槽以§c倒出§7或§b填入§7流體。\n§c右鍵§7單擊以倒出或填入一次。

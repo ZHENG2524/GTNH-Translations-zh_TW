@@ -52,7 +52,7 @@ item.fluid_part.3.name=%s64k%s-ME流體儲存元件
 item.fluid_part.4.name=%s256k%s-ME流體儲存元件
 item.fluid_part.5.name=%s1024k%s-ME流體儲存元件
 item.fluid_part.6.name=%s4096k%s-ME流體儲存元件
-item.fluid_part.7.name=16384k-ME流體儲存元件
+item.fluid_part.7.name=%s16384k%s ME流體儲存元件
 item.fluid_storage_housing.name=ME儲存外殼
 item.fluid_storage_housing.0.name=ME流體儲存外殼
 item.fluid_storage_housing.1.name=ME高階流體儲存外殼
@@ -78,7 +78,7 @@ ae2fc.waila.disable=禁用
 
 ae2fc.tooltip.shift_for_more=§r> 按住§3Shift鍵§r檢視詳情
 ae2fc.tooltip.ctrl_for_more=§r> 按住§3Ctrl鍵§r檢視詳情
-ae2fc.tooltip.fluid_packet_decoder.desc=流體封包解碼器可以將流體封包轉換迴流體形式.解碼器只會在連結到ME網路中且網路中有流體儲存(流體元件,流體儲存匯流排等)時工作
+ae2fc.tooltip.fluid_packet_decoder.desc=流體封包解碼器可以將流體封包轉換回流體形式.解碼器只會在連結到ME網路中且網路中有流體儲存(流體元件,流體儲存匯流排等)時工作
 ae2fc.tooltip.fluid_buffer.desc=這是一個高速流體介面
 ae2fc.tooltip.walrus.desc=GTNH 就像一份工作 :)
 ae2fc.tooltip.fluid_auto_filler=自動新增使用給定容器的流體灌裝模板。
@@ -118,16 +118,16 @@ ae2fc.tooltip.ultra_terminal.restock.on=庫存補充已啟用
 ae2fc.tooltip.ultra_terminal.restock.off=庫存補充已停用
 ae2fc.tooltip.fluid_storage.void=無為有處有還無
 
-ae2fc.tooltip.quantum_bridge_card.desc=允許無線終端連線到量子橋，實現無限距離的使用。
+ae2fc.tooltip.quantum_bridge_card.desc=允許無線終端連接到量子橋，實現無限距離的使用。
 ae2fc.tooltip.energy_card.desc=為無線終端提供無限的能源
 
-ae2fc.tooltip.cell_portable=右鍵來開啟其介面.它的工作原理與揹包一樣,但你在使用前要給它充電.
+ae2fc.tooltip.cell_portable=右鍵來開啟其介面.它的工作原理與背包一樣,但你在使用前要給它充電.
 ae2fc.tooltip.fluid_terminal=啊哈，所以我們不再需要 更多儲存單元2(Extra Cells 2)了吧？
 ae2fc.tooltip.level_terminal=嗯..
 ae2fc.tooltip.invalid_fluid=無效流體！
 ae2fc.tooltip.item_fluid_packet=§c如果這在你預料之外，那麼你正在使用§6介面§c而不是§6二合一介面
 ae2fc.tooltip.encode_pattern=編碼樣板
-ae2fc.tooltip.fluid_packet=使用ME流體封包解碼器\n來將其轉換迴流體形式。
+ae2fc.tooltip.fluid_packet=使用ME流體封包解碼器\n來將其轉換回流體形式。
 ae2fc.tooltip.empty=空
 ae2fc.tooltip.dump_tank=排空該流體槽
 ae2fc.tooltip.switch_fluid_interface=切換ME二合一介面GUI

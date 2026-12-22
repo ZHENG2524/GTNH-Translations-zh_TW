@@ -308,7 +308,7 @@ cropsnh_tooltip.industrialFarm.structure.error.MultiAmpNotAllowed=不能在沒�
 
 # Industrial Farm block tooltips
 cropsnh_tooltip.upgradeTierMustMatchSeedBed=升級模組的§c等級§7必須和§f苗床§7一致
-cropsnh_tooltip.upgradeCountLimited=你最多隻能使用§6%1$s§7個升級模組
+cropsnh_tooltip.upgradeCountLimited=你最多只能使用§6%1$s§7個升級模組
 
 # Industrial Farm UI
 cropsnh_tooltip.industrialFarm.capacity=最大容量: %1$d
@@ -598,7 +598,7 @@ cropsnh_crops.barley=大麥
 cropsnh_crops.blackberry=黑莓
 cropsnh_crops.blueberry=藍莓
 cropsnh_crops.maloberry=桑葚
-cropsnh_crops.raspberry=樹莓
+cropsnh_crops.raspberry=覆盆子
 cropsnh_crops.saguaroCactus=巨型仙人掌
 # Food Crops Names
 cropsnh_crops.chilly=辣椒

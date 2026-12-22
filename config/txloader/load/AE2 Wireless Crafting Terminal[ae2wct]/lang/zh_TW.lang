@@ -8,10 +8,10 @@ itemGroup.ae2wct=§9AE2無線合成終端
 gui.tooltips.ae2wct.PressShift=按住Shift檢視詳情
 gui.tooltips.ae2wct.OnlyWorks=只有在無線合成終端中才能使用
 gui.tooltips.ae2wct.TitleDesc=描述
-gui.tooltips.ae2wct.InfinityBoosterDesc=能在任意世界、無視距離連線到AE網路的無線合成終端
+gui.tooltips.ae2wct.InfinityBoosterDesc=能在任意世界、無視距離連接到AE網路的無線合成終端
 gui.tooltips.ae2wct.MagnetDesc=一個自動將物品吸入AE網路的磁卡
 gui.tooltips.ae2wct.MagnetDesc2=右鍵設定過濾名單
-gui.tooltips.ae2wct.LinkStatus=連線狀態
+gui.tooltips.ae2wct.LinkStatus=連接狀態
 gui.tooltips.ae2wct.Installed=已安裝
 gui.tooltips.ae2wct.NotInstalled=未安裝
 gui.tooltips.ae2wct.Active=啟用
@@ -65,7 +65,7 @@ chatmessages.ae2wct.NoNetworkPower=網路中沒有能量!
 chatmessages.ae2wct.MagnetMode1=磁場增幅卡停用
 chatmessages.ae2wct.MagnetMode2=磁場增幅卡啟用-不進入AE網路的物品將被收到身上
 chatmessages.ae2wct.MagnetMode3=磁場增幅卡啟用-不進入AE網路的物品將被留在地上
-chatmessages.ae2wct.InitializeMagnet=在繫結之前你必須先右鍵點選手中的磁場增幅卡!
+chatmessages.ae2wct.InitializeMagnet=在綁定之前你必須先右鍵點選手中的磁場增幅卡!
 
 #Keybindings
 ae2wct.OpenTerminal=開啟無線合成終端

@@ -45,7 +45,7 @@ item.dolly.normal.folded.name=手推車（摺疊）
 item.dolly.diamond.empty.name=鑽石手推車
 item.dolly.diamond.full.name=鑽石手推車（滿）
 item.dolly.folding_hint.1=潛行右鍵以摺疊
-item.dolly.folding_hint.2=摺疊手推車可以存入箱子或揹包
+item.dolly.folding_hint.2=摺疊手推車可以存入箱子或背包
 item.dolly.folded_hint=右鍵以開啟
 item.fork.name=B空間音叉
 
@@ -69,7 +69,7 @@ text.jabba.bsapce_structure=結構差異巨大，以至於難以找到共同頻�
 text.jabba.bspace_fork_resonating=音叉開始產生共鳴
 text.jabba.bspace_fork_lost=音叉已失去原始共鳴來源
 text.jabba.bspace_resonating=桶在共鳴
-text.jabba.hammer_normal=你的桶錘已迴歸正常狀態
+text.jabba.hammer_normal=你的桶錘已回歸正常狀態
 text.jabba.hammer_bspace=你感到你的錘子開始共鳴
 text.jabba.hammer_redstone=你的錘開始發出紅色的螢光
 text.jabba.hammer_hopper=你開始難以握住錘子

@@ -292,7 +292,7 @@ BW.NEI.display.radhatch.0=輻射劑量: %s Sv
 BW.NEI.display.radhatch.1=質量: %s kg
 BW.NEI.display.radhatch.2=時間: %s s
 
-tooltip.cal.imprintedWith=已壓印：
+tooltip.cal.imprintedWith=已壓印：§e%s
 chat.cal.mode.0=電路裝配線模式
 chat.cal.mode.1=電路組裝機模式
 
@@ -332,7 +332,7 @@ bw.bioname.xenoxene_xenoxsis=異氙菌
 bw.bioname.ova_evolutionis=演化卵細胞
 bw.bioname.derivantur_cellula_evolutionis=演化衍生細胞
 bw.bioname.cellula_biologicum_evolutione=演化生物細胞
-bw.bioname.binni_growth_medium=培養基賓尼菌
+bw.bioname.binni_growth_medium=賓尼培養基
 bw.bioname.binni_bacteria=賓尼菌
 bw.bioname.mutagen_bacteria_a_spatio=太空誘變菌
 bw.bioname.null=除錯用菌

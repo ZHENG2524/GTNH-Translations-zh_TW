@@ -2,6 +2,13 @@
 
 本頁保存早期批次紀錄，最新狀態以 [README](../README.md) 與[持續校對進度](TRANSLATION_PROGRESS.md)為準。2.8.4 時期完整校對與驗證報告已歸檔於 `docs/archive/2.8.4/`。
 
+## 2026-12-23 GTNH 2.9.0 全面校準（未發布）
+
+- 對照 2.9.0 英文修正 3,700 多條語言值、補 108 條缺漏，新增 188 份 GregTech 機器提示與 370 頁遊戲內指南。
+- `verify` 新增 Markdown 檢查，並支援「刻意修正格式記號」清單；`terms.json` 增加 40 多條常駐用語規則。
+- 「揹包」統一為「背包」（500 多條），遊戲內搜尋改用「背包」。
+- 尚未遊戲實測，範圍與待查項見[持續校對進度](TRANSLATION_PROGRESS.md)。
+
 ## 2026-11-29 工具鏈重構
 
 - 收斂過去 5 支分散的日期正規化腳本與 4.5 MB 歷史校準 JSON，抽出資料驅動的常駐規則集 `tools/rules/terms.json` 與純標準函式庫統一 CLI `tools/gtnh_tw.py`（`normalize`、`verify`、`diff-game`、`sync-game`、`package`）。

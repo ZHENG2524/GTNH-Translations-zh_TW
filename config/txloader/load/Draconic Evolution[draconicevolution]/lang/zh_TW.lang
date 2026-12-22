@@ -104,7 +104,7 @@ item.draconicevolution:creativeStructureSpawner.name=結構生成器
 item.draconicevolution:creativeStructureSpawnerComet.name=生成彗星
 item.draconicevolution:creativeStructureSpawnerEnderIsland.name=生成終界島
 item.draconicevolution:infoTablet.name=龍之研究資訊板
-item.draconicevolution:wrench.name=連線扳手
+item.draconicevolution:wrench.name=連接扳手
 item.draconicevolution:dezilsMarshmallow.name=Dezil的棉花糖
 item.draconicevolution:reactorCraftingPart.name=反應爐穩定器
 item.draconicevolution:reactorCraftingPart.frame.name=反應爐穩定器支架
@@ -144,11 +144,11 @@ msg.bowmodeexplosive.txt=§3射擊模式:§6爆炸
 msg.bowmodedevistation.txt=§3射擊模式:§6崩壞！(僅創造模式)
 msg.bowoutofgunpowder.txt=§4你需要4個火藥來使用爆炸模式
 msg.teleporterUnSet.txt=§c你在傳送之前必須首先設定目的地(Shift +右鍵)
-msg.teleporterBound.txt=§a傳送器繫結到:
+msg.teleporterBound.txt=§a傳送器綁定到:
 msg.teleporterLowHealth.txt= 你生命值低
 msg.teleporterSentMob.txt=實體已被送到 
 msg.teleporterEntityDimensional.txt=§c你不能跨維度傳送生物！
-msg.teleporterAlreadySet.txt=§c[錯誤]傳送石只能被繫結到一個位置! 
+msg.teleporterAlreadySet.txt=§c[錯誤]傳送石只能被綁定到一個位置! 
 msg.teleporterOutOfFuel.txt=§c燃料耗盡! ! !
 msg.teleporterOutOfPearls.txt=§c終界珍珠耗盡! ! !
 msg.teleporterPlayerT1.txt=你需要一個更強大的傳送符咒
@@ -192,19 +192,19 @@ msg.de.insufficientPowerToFire.txt=沒有足夠的力量射擊
 msg.de.outOfArrows.txt=沒箭啦！
 
 //Energy Net
-msg.de.wrenchMode.bind.txt=功能:繫結
+msg.de.wrenchMode.bind.txt=功能:綁定
 msg.de.wrenchMode.unBind.txt=功能:解綁
 msg.de.wrenchMode.unBindAll.txt=功能:全部解綁
 msg.de.wrenchMode.modeSwitch.txt=功能:選擇模式
 msg.de.rightClickUnbind.txt=右擊空氣解綁
-msg.de.boundTo.txt=繫結到
+msg.de.boundTo.txt=綁定到
 msg.de.posSaved.txt=座標已儲存
 msg.de.invalidTile.txt=此目標無效
 msg.de.outOfRange.txt=目標超出範圍
 msg.de.maxConnections.txt=達到連線上限
-msg.de.linked.txt=已連線裝置
+msg.de.linked.txt=已連接裝置
 msg.de.unLinked.txt=已移除裝置
-msg.de.wrongSide.txt=無法連線到目標裝置的另一側
+msg.de.wrongSide.txt=無法連接到目標裝置的另一側
 
 //Reactor
 msg.de.reactorRSMode.0.txt=比較器模式: 溫度
@@ -217,14 +217,14 @@ msg.de.reactorRSMode.6.txt=比較器模式: 燃料轉換
 msg.de.reactorRSMode.7.txt=比較器模式: 燃料轉換[反轉]
 
 //Tool Tips/other localizations ----------------------------------------------------------------------------------------------------------------------------------------
-info.teleporterInfUnset1.txt=未繫結
-info.teleporterInfUnset2.txt=Shift+右鍵以繫結當前
+info.teleporterInfUnset1.txt=未綁定
+info.teleporterInfUnset2.txt=Shift+右鍵以綁定當前
 info.teleporterInfUnset3.txt=x， y， z 座標
 info.teleporterInfUnset4.txt=以及你所面對的方向
 info.teleporterInfUnset5.txt=和你當前的次元
 info.teleporterInfDest.txt=終點
 info.teleporterInfFuel.txt=燃料:
-info.teleporterInfSet1.txt=繫結到
+info.teleporterInfSet1.txt=綁定到
 info.teleporterInfSet2.txt=使用剩餘
 info.de.rightClickToTeleport.txt=點選右鍵傳送
 
@@ -310,8 +310,8 @@ info.de.dislocatorInhibitor.txt=磁力遮蔽器
 info.de.modeIn.txt=模式：輸入
 info.de.modeOut.txt=模式：輸出
 info.de.5xTransfer.txt= (5x 轉移)
-info.de.connections.txt=連線
-info.de.wirelessConnections.txt=無線連線
+info.de.connections.txt=連接
+info.de.wirelessConnections.txt=無線連接
 
 
 info.infusedObsidian.txt=這個方塊可以抵抗凋零
@@ -628,7 +628,7 @@ gui.de.particleGenerator.renderCore.name=渲染核心：%s
 gui.de.particleGenerator.saveSettings.name=記錄數值
 
 gui.de.particleGenerator.info.1=  粒子發生器是可以讓你自由建立粒子特效的裝飾性裝置。\n  這個裝置用起來非常簡單，你只要修改介面上的一些欄位(變數)就能改變生成的粒子的樣式和行為。\n  這個方塊仍在開發中，新的特性和粒子可能會在未來的版本中加入。\n  下面的列表包含了所有的欄位以及它們的用途。
-gui.de.particleGenerator.info.2=  首先需要關注的是大多數字段後都跟著一個隨機值，可以給欄位加上一個從0到最大(或者最小)的隨機值。\n  -開頭的三個欄位(紅，綠，藍)控制粒子的顏色。大多數人應該都熟悉這套顏色系統，如果不熟悉的話就百度一下。注意：每個顏色的最大值不能超過255，因此顏色欄位限制了隨機值。例如如果顏色值被設定為255，而隨機值被設定為20，那麼實際值永遠還是255。
+gui.de.particleGenerator.info.2=  首先需要關注的是大多數字段後都跟著一個隨機值，可以給欄位加上一個從0到最大(或者最小)的隨機值。\n  -開頭的三個欄位(紅，綠，藍)控制粒子的顏色。大多數人應該都熟悉這套顏色系統，如果不熟悉的話就上網查一下。注意：每個顏色的最大值不能超過255，因此顏色欄位限制了隨機值。例如如果顏色值被設定為255，而隨機值被設定為20，那麼實際值永遠還是255。
 gui.de.particleGenerator.info.3=  - 接下來的三個欄位(移動X，Y，Z）控制粒子的方向和移動速度。\n  -“生存時間”欄位設定粒子消失前能存在多久(單位tick)。\n  -“放縮”欄位設定粒子的大小。\n  -接下來的三個欄位(生成 X，Y，Z)控制粒子的生成位置(相對於粒子發生器的位置)。
 gui.de.particleGenerator.info.4=  -“延遲”欄位設定每個粒子生成的延遲時間(單位tick)，例如1=20/s，20=1/s，100=1/5s。\n  -“淡出”欄位設定粒子消失時的淡出時間(單位tick)。注意：這會加到粒子的生存時間上。\n  -“重力”欄位設定粒子如何被重力影響。\n  -“方塊碰撞”決定粒子是否會與方塊碰撞。\n  -“選擇的粒子”可以在不同的可選的粒子間切換。 
 gui.de.particleGenerator.info.5.title=紅石控制\n\n
@@ -659,10 +659,10 @@ gui.de.reacCoreMass.txt=這裡顯示了反應爐中的燃料，當你新增或�
 gui.de.reacGenRate.txt=這是當前的反應爐的效率。
 gui.de.reacInputRate.txt=這是確切的生產效率，當反應爐場強增大時，這個數值會上升。
 gui.de.reacConversionRate.txt=這是反應爐目前使用的燃料的最高效率，隨著能量飽和度的增加效率將會降低。
-gui.de.noCoresInInventory0.txt=你的揹包裡沒有龍芯
-gui.de.noCoresInInventory1.txt=你的揹包裡沒有雙足飛龍核心
-gui.de.noCoresInInventory2.txt=你的揹包裡沒有覺醒核心
-gui.de.noCoresInInventory3.txt=你的揹包裡沒有混沌核心
+gui.de.noCoresInInventory0.txt=你的背包裡沒有龍芯
+gui.de.noCoresInInventory1.txt=你的背包裡沒有雙足飛龍核心
+gui.de.noCoresInInventory2.txt=你的背包裡沒有覺醒核心
+gui.de.noCoresInInventory3.txt=你的背包裡沒有混沌核心
 gui.de.addCore.txt=新增核心
 gui.de.removeCore.txt=移除核心
 gui.de.cores.txt=核心
@@ -678,7 +678,7 @@ gui.de.pointCost.txt=點數消耗
 gui.de.value.txt=價值
 gui.de.points.txt=點數
 gui.de.point.txt=點數
-gui.de.itemInventory.txt=物品揹包
+gui.de.itemInventory.txt=物品背包
 gui.de.configureGuiElements.txt=配置HUD詳情
 gui.de.hudDisplaySettings.txt=HUD顯示設定
 gui.de.shieldDisplaySettings.txt=護甲顯示設定
@@ -708,7 +708,7 @@ gui.de.dislocatorInhibitor.tooltip.activity.always.txt=總是啟用
 gui.de.dislocatorInhibitor.tooltip.activity.with.txt=紅石訊號啟用
 gui.de.dislocatorInhibitor.tooltip.activity.without.txt=無紅石訊號時啟用
 gui.de.dislocatorInhibitor.tooltip.activity.never.txt=總是停用
-gui.de.dislocatorInhibitor.tooltip.activity.cycle.txt=點選迴圈切換啟用控制
+gui.de.dislocatorInhibitor.tooltip.activity.cycle.txt=點選循環切換啟用控制
 gui.de.dislocatorInhibitor.tooltip.whitelist.txt=過濾器內的物品不會被磁鐵吸走
 gui.de.dislocatorInhibitor.tooltip.blacklist.txt=只有過濾器裡的物品才會被磁鐵吸走
 

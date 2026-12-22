@@ -156,8 +156,8 @@ enchantment.wg.unveiling=揭示
 enchantment.wg.stealth=潛行
 enchantment.wg.backstab=背刺
 enchantment.wg.rideProtect=解縛
-enchantment.wg.soulbound=靈魂繫結
-enchantment.wg.soultether=靈魂繫結
+enchantment.wg.soulbound=靈魂綁定
+enchantment.wg.soultether=靈魂綁定
 #
 # -- Random bits of text --
 wg.config.activateKey=用於啟用某些穿戴物品的快捷鍵。
@@ -174,7 +174,7 @@ wg.gui.noFeathersToMigrate=你沒有回到巢穴需要的物品
 wg.desc.noGlide=滑翔禁用
 wg.desc.glide=滑翔啟用
 wg.desc.enableCloak=§7按下 §a%s1§7 來啟用或禁用。
-wg.desc.cycleArmor=§7按住 §a%s1§7 然後按下 §a%s2§7 來迴圈此物品。
+wg.desc.cycleArmor=§7按住 §a%s1§7 然後按下 §a%s2§7 來循環此物品。
 
 wg.gui.visSize=Vis容量
 wg.gui.shiftForAspectList=§7按住§aShift§7檢視源質列表§r
@@ -269,8 +269,8 @@ witchinggadgets_research_page.AGEINGSTONE.1=每一個年輕的神秘使都想要
 #
 witchinggadgets_research_name.SPINNINGWHEEL=紡織工藝
 witchinggadgets_research_text.SPINNINGWHEEL=[WG]別戳到自己
-witchinggadgets_research_page.SPINNINGWHEEL.1=有不少巫師會忽視紡織的重要性，但那也只是因為他們低估了它的實力。魔法制品中不乏紡織產物，比如每個神秘使的法袍。一些巫師將會證明在法袍上印刻符文與紡織有著極為相似之處，兩者都需要謹慎對待所用的原料，不管是純生的源質還是纖細的絲線。
-witchinggadgets_research_page.SPINNINGWHEEL.2=對每個初入紡織的實踐者而言，都要先做出自己的§l紡車§r。你可以用它來紡出各種紗線，普通的，精緻的或是賦予魔法的。然後再將它們織成布匹，做成各種裝備或魔法制品-
+witchinggadgets_research_page.SPINNINGWHEEL.1=有不少巫師會忽視紡織的重要性，但那也只是因為他們低估了它的實力。魔法製品中不乏紡織產物，比如每個神秘使的法袍。一些巫師將會證明在法袍上印刻符文與紡織有著極為相似之處，兩者都需要謹慎對待所用的原料，不管是純生的源質還是纖細的絲線。
+witchinggadgets_research_page.SPINNINGWHEEL.2=對每個初入紡織的實踐者而言，都要先做出自己的§l紡車§r。你可以用它來紡出各種紗線，普通的，精緻的或是賦予魔法的。然後再將它們織成布匹，做成各種裝備或魔法製品-
 witchinggadgets_research_page.SPINNINGWHEEL.r1=<IMG>witchinggadgets:textures/gui/research/spinningRecipes1.png:0:0:255:255:0.5</IMG>§l紗線§r
 witchinggadgets_research_page.SPINNINGWHEEL.r2=<IMG>witchinggadgets:textures/gui/research/spinningRecipes2.png:0:0:255:255:0.5</IMG>§l金絲線§r
 witchinggadgets_research_page.SPINNINGWHEEL.r3=<IMG>witchinggadgets:textures/gui/research/spinningRecipes3.png:0:0:255:255:0.5</IMG>§l神秘絲線§r
@@ -283,7 +283,7 @@ witchinggadgets_research_page.CALCULATOR.2=§o已知最高的注魔風險來自*
 #
 witchinggadgets_research_name.LABYRINTHSTRING=引路線卷
 witchinggadgets_research_text.LABYRINTHSTRING=[WG]阿里阿德涅的驕傲（希臘神話中給愛人線團幫其走出迷宮）
-witchinggadgets_research_page.LABYRINTHSTRING.1=迷宮一直以來都被用於從入侵者的手中守護秘密。那其中真正的危險便是再也找不到回去的路。<BR>為瞭解決那個問題，你發明瞭引路線卷。當你在暗中摸索前行時，它會在你所經之處留下一道光徑。右擊就可以啟用或者關閉。啟用時它會記錄你轉過的每一個彎。只有手持線卷時才能看見光徑，潛行時右擊可以清除記錄。
+witchinggadgets_research_page.LABYRINTHSTRING.1=迷宮一直以來都被用於從入侵者的手中守護秘密。那其中真正的危險便是再也找不到回去的路。<BR>為了解決那個問題，你發明了引路線卷。當你在暗中摸索前行時，它會在你所經之處留下一道光徑。右擊就可以啟用或者關閉。啟用時它會記錄你轉過的每一個彎。只有手持線卷時才能看見光徑，潛行時右擊可以清除記錄。
 #
 witchinggadgets_research_name.LABELLIB=要素標記庫
 witchinggadgets_research_text.LABELLIB=[WG]目錄創造的簡單！
@@ -360,7 +360,7 @@ witchinggadgets_research_page.CLOAK_WOLF.1=古老的傳說講述了那些狂戰�
 #
 witchinggadgets_research_name.CLOAKKAMA=卡瑪短袍
 witchinggadgets_research_text.CLOAKKAMA=[WG]這不是一個短裙！
-witchinggadgets_research_page.CLOAKKAMA.1=斗篷及其派生物都兼顧了外觀與實用性，但未必太大而顯得有點笨重了。將它們縮短然後連線到腰帶上就有了卡瑪短袍，一種半遮蔽式的護腿。它們的功能保持不變，只是穿著的位置發生了變化。<BR>§l§4警告： 由於未知的錯誤，shift點選取出工作台的合成物會丟失NBT資料。如果想要保留斗篷的附魔，染色及其內容物，請確保以正常的點選取出合成品。
+witchinggadgets_research_page.CLOAKKAMA.1=斗篷及其派生物都兼顧了外觀與實用性，但未必太大而顯得有點笨重了。將它們縮短然後連接到腰帶上就有了卡瑪短袍，一種半遮蔽式的護腿。它們的功能保持不變，只是穿著的位置發生了變化。<BR>§l§4警告： 由於未知的錯誤，shift點選取出工作台的合成物會丟失NBT資料。如果想要保留斗篷的附魔，染色及其內容物，請確保以正常的點選取出合成品。
 #
 
 
@@ -370,7 +370,7 @@ witchinggadgets_research_page.CLOAKKAMA.1=斗篷及其派生物都兼顧了外�
 #-----------------------#
 witchinggadgets_research_name.ALCHEMICALTRANSMOGRIFY=鍊金轉變
 witchinggadgets_research_text.ALCHEMICALTRANSMOGRIFY=[WG]綠草生長，孢子紛飛
-witchinggadgets_research_page.ALCHEMICALTRANSMOGRIFY.1=擴充套件你的鍊金學知識，讓你能進一步活化泥土，粉碎圓石，或是純化沙礫。
+witchinggadgets_research_page.ALCHEMICALTRANSMOGRIFY.1=擴充你的鍊金學知識，讓你能進一步活化泥土，粉碎圓石，或是純化沙礫。
 #
 witchinggadgets_research_name.PURECINNABAR=晶簇化：硃砂
 witchinggadgets_research_text.PURECINNABAR=[WG]提純硃砂成為礦簇
@@ -422,7 +422,7 @@ witchinggadgets_research_page.INFERNALBLASTFURNACE.3=§o魔導手冊中對於建
 #MIRRORPUMP
 witchinggadgets_research_name.MIRRORPUMP=源質泵
 witchinggadgets_research_text.MIRRORPUMP=[WG]吸乾它！
-witchinggadgets_research_page.MIRRORPUMP.1=源質魔鏡能讓注魔祭壇遠距離抽取源質，但大部分其他的裝置卻沒法使用這些源質。為了省去鋪設管道的麻煩，你發明瞭源質泵。當它接入管道系統時，它會識別系統中當前的吸力並從鄰近的鏡子抽取源質。
+witchinggadgets_research_page.MIRRORPUMP.1=源質魔鏡能讓注魔祭壇遠距離抽取源質，但大部分其他的裝置卻沒法使用這些源質。為了省去鋪設管道的麻煩，你發明了源質泵。當它接入管道系統時，它會識別系統中當前的吸力並從鄰近的鏡子抽取源質。
 
 witchinggadgets_research_name.ROSEVINE=玫瑰藤
 witchinggadgets_research_text.ROSEVINE=[WG]尖刺！
@@ -430,13 +430,13 @@ witchinggadgets_research_page.ROSEVINE.1=這些帶刺的植物來自某位研究
 #
 witchinggadgets_research_name.SCANCAMERA=神秘相機
 witchinggadgets_research_text.SCANCAMERA=[WG]裡面並沒有小淘氣！
-witchinggadgets_research_page.SCANCAMERA.1=鏡面玻璃的研究顯示，在特定情況下它不會對映影象而是儲存它們。利用這一原理，你就能將旅途中所見之物的掃描資訊存入玻璃板中。之後，再將這些資訊轉移到紙上，就能與其他神秘使分享了。
-witchinggadgets_research_page.SCANCAMERA.2=§l神秘相機§r的用法和魔導透鏡類似。你可以用它來掃描物體，消耗揹包中的§l鏡面玻璃§r以獲取§l成像底片§r。即便是先前掃描過的物體也能再次成像，但只有使用§l成像洗片§r才能獲取研究點數。透過這種方式獲取的點數會受到和透鏡掃描相同的限制。增加所用的紙墨數量可以製作更多的成像副本。
+witchinggadgets_research_page.SCANCAMERA.1=鏡面玻璃的研究顯示，在特定情況下它不會對映影像而是儲存它們。利用這一原理，你就能將旅途中所見之物的掃描資訊存入玻璃板中。之後，再將這些資訊轉移到紙上，就能與其他神秘使分享了。
+witchinggadgets_research_page.SCANCAMERA.2=§l神秘相機§r的用法和魔導透鏡類似。你可以用它來掃描物體，消耗背包中的§l鏡面玻璃§r以獲取§l成像底片§r。即便是先前掃描過的物體也能再次成像，但只有使用§l成像洗片§r才能獲取研究點數。透過這種方式獲取的點數會受到和透鏡掃描相同的限制。增加所用的紙墨數量可以製作更多的成像副本。
 #
 #SAUNASTOVE
 witchinggadgets_research_name.SAUNASTOVE=神秘桑拿爐
 witchinggadgets_research_text.SAUNASTOVE=[WG]芬蘭的魔法！
-witchinggadgets_research_page.SAUNASTOVE.1=清潔衛生以及浴場似乎成為了神秘使們的新潮流。在此之下就有了神秘桑拿爐，它會向周圍的空間釋放出潔淨而怡人的蒸汽。<BR>沉浸在這蒸汽中時，你可以免受扭曲效果的影響，同時也有小几率減少臨時扭曲值。然而這伴隨著輕微的副作用，一次桑拿過後你也會倍感飢餓！<BR>爐子本身只需要水就能執行，你可以用流體容器或是管道來輸入。一桶水就能讓它持續執行10分鐘！
+witchinggadgets_research_page.SAUNASTOVE.1=清潔衛生以及浴場似乎成為了神秘使們的新潮流。在此之下就有了神秘桑拿爐，它會向周圍的空間釋放出潔淨而怡人的蒸汽。<BR>沉浸在這蒸汽中時，你可以免受扭曲效果的影響，同時也有小機率減少臨時扭曲值。然而這伴隨著輕微的副作用，一次桑拿過後你也會倍感飢餓！<BR>爐子本身只需要水就能執行，你可以用流體容器或是管道來輸入。一桶水就能讓它持續執行10分鐘！
 witchinggadgets_research_page.SAUNASTOVE.2=如果你安裝了EnviroMine，桑拿會使你口渴以及輕微的過熱，但它也有助於保持神智清醒！
 
 #CRYSTALCAPSULE
@@ -469,7 +469,7 @@ witchinggadgets_research_name.ENCH_RIDEPROTECT=附魔：解縛
 witchinggadgets_research_text.ENCH_RIDEPROTECT=[WG]下來，小子！
 witchinggadgets_research_page.ENCH_RIDEPROTECT.1=當有人騎在你頭上時移動會很困難。給頭盔加上這個附魔就能解決那個問題。每個試圖跳到你頭上的傢伙都會被甩下來並受到傷害。
 #
-witchinggadgets_research_name.ENCH_SOULBOUND=附魔： 靈魂繫結
+witchinggadgets_research_name.ENCH_SOULBOUND=附魔： 靈魂綁定
 witchinggadgets_research_text.ENCH_SOULBOUND=[WG]死亡只是另一個開始。
 witchinggadgets_research_page.ENCH_SOULBOUND.1=死亡總有點不方便。除了死了，你也往往失去重要的東西，如工具，有價值的材料和盔甲。<BR>透過將終界人產物的奇怪屬性注入物品，它似乎與你的精神聯絡在一起並隨你從一個生命到另一個生命。不再失去你最喜歡的襪子了！<BR>由於注魔祭壇總是挑剔的，它也可以製成附魔書。
 
@@ -510,7 +510,7 @@ witchinggadgets_research_page.GEMCUT_OVAL.1=<IMG>witchinggadgets:textures/gui/re
 #-----------------------#
 witchinggadgets_research_name.WGELDRITCHBASE=邪術研究
 witchinggadgets_research_text.WGELDRITCHBASE=[WG]凝視虛空
-witchinggadgets_research_page.WGELDRITCHBASE.1=你的研究表明虛空金屬是製作工具的絕佳選擇，但它們也能作出強有力的屏障，使得除所有者以外的任何人都無法透過。
+witchinggadgets_research_page.WGELDRITCHBASE.1=你的研究表明虛空金屬是製作工具的絕佳選擇，但它們也能作出強有力的屏障，使得除所有者以外的任何人都無法通過。
 
 #PRIMORDIALGLOVE
 witchinggadgets_research_name.PRIMORDIALGLOVE=元始手套
@@ -544,7 +544,7 @@ witchinggadgets_research_page.PRIMORDIALHAMMER.1=元始戰錘擁有著巨大的�
 #PRIMORDIALGREATAXE
 witchinggadgets_research_name.PRIMORDIALGREATAXE=元始巨斧
 witchinggadgets_research_text.PRIMORDIALGREATAXE=[WG]將它們撕碎
-witchinggadgets_research_page.PRIMORDIALGREATAXE.1=元始巨斧可以輕而易舉地破壞樹葉和木頭。但它那鋒利的邊緣可不是隻能用來砍樹的。
+witchinggadgets_research_page.PRIMORDIALGREATAXE.1=元始巨斧可以輕而易舉地破壞樹葉和木頭。但它那鋒利的邊緣可不是只能用來砍樹的。
 
 witchinggadgets_research_name.PRIMORDIALARMOR=元始護甲
 witchinggadgets_research_text.PRIMORDIALARMOR=[WG]雙足坦克
@@ -670,7 +670,7 @@ witchinggadgets_research_page.ANGELIC_HELM.1=就算在最深邃的黑暗中，�
 #
 witchinggadgets_research_name.ANGELIC_CHEST=熾天使胸鎧
 witchinggadgets_research_text.ANGELIC_CHEST=[WG]聖光致盲！
-witchinggadgets_research_page.ANGELIC_CHEST.1=穿上這件胸甲，神秘使被光的力量所強化。他們被賦予了飛翔的能力，並獲得更多力量。所站在的位置越亮，有更高的機會再生一些生命值。最後，這個胸甲包含一個異世界的口袋，可以讓你在裡面存放物品。用繫結的斗篷快捷鍵開啟它們（預設：'G'）。
+witchinggadgets_research_page.ANGELIC_CHEST.1=穿上這件胸甲，神秘使被光的力量所強化。他們被賦予了飛翔的能力，並獲得更多力量。所站在的位置越亮，有更高的機會再生一些生命值。最後，這個胸甲包含一個異世界的口袋，可以讓你在裡面存放物品。用綁定的斗篷快捷鍵開啟它們（預設：'G'）。
 #
 witchinggadgets_research_name.ANGELIC_LEGS=智天使護脛
 witchinggadgets_research_text.ANGELIC_LEGS=[WG]綠……膝蓋骨？

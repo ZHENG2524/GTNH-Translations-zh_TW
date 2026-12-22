@@ -42,10 +42,10 @@ cookingforblockheads:recipebook_tier0.tooltip=#無過濾版
 cookingforblockheads:recipebook_tier0.tooltipDesc=顯示所有的食譜.
 
 cookingforblockheads:recipebook_tier1.tooltip=食譜
-cookingforblockheads:recipebook_tier1.tooltipDesc=顯示你揹包食材能夠烹飪的食物.
+cookingforblockheads:recipebook_tier1.tooltipDesc=顯示你背包食材能夠烹飪的食物.
 
 cookingforblockheads:recipebook_tier2.tooltip=合成書
-cookingforblockheads:recipebook_tier2.tooltipDesc=能夠使用揹包食材合成食物.
+cookingforblockheads:recipebook_tier2.tooltipDesc=能夠使用背包食材合成食物.
 
 cookingforblockheads:multiblockKitchen=多方塊廚房
 cookingforblockheads:dyeable=可染色
@@ -57,7 +57,7 @@ cookingforblockheads:counter.tooltipDesc=儲存食譜原料.
 cookingforblockheads:countercorner.tooltipDesc=裝飾
 cookingforblockheads:cabinet.tooltipDesc=儲存食譜原料.
 cookingforblockheads:cabinetcorner.tooltipDesc=裝飾
-cookingforblockheads:kitchen_floor.tooltipDesc=遠距離連線廚房方塊.
+cookingforblockheads:kitchen_floor.tooltipDesc=遠距離連接廚房方塊.
 cookingforblockheads:toolrack.tooltipDesc=提供烹飪工具.
 cookingforblockheads:toaster.tooltipDesc=吐司麵包.
 
@@ -67,7 +67,7 @@ cookingforblockheads:sort_by_saturation.tooltip=按飽和度排列
 cookingforblockheads:sort_by_sol.tooltip=按食用次數排序
 
 cookingforblockheads:no_ingredients=食材\n不\n足
-cookingforblockheads:no_selection=在右邊選定專案\n以檢視食譜
+cookingforblockheads:no_selection=在右邊選定項目\n以檢視食譜
 cookingforblockheads:click_to_see_recipe=點選檢視食譜
 cookingforblockheads:click_to_craft_one=點選合成食物
 cookingforblockheads:click_to_smelt_one=點選烹飪食物

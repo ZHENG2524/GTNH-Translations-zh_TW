@@ -5,7 +5,7 @@ storageDrawers.container.drawers=抽屜
 storageDrawers.container.compDrawers=壓縮抽屜
 storageDrawers.container.upgrades=升級元件
 storageDrawers.container.controller=抽屜管理器
-storageDrawers.container.unboundSlave=未連線的控制器傳動方塊
+storageDrawers.container.unboundSlave=未連接的控制器傳動方塊
 storageDrawers.container.framingTable=成型臺
 
 storagedrawers.msg.maxUpgrades=這個抽屜已無法容納更多的升級元件。
@@ -231,11 +231,11 @@ storageDrawers.config.prop.controllerMaxDrawers.tooltip=抽屜管理器檢測的
 storageDrawers.config.prop.enableFramedDrawers=啟用鑲框抽屜
 storageDrawers.config.prop.enableFramedDrawers.tooltip=自定義抽屜的材質。
 
-storageDrawers.config.addons=擴充套件包
-storageDrawers.config.addons.tooltip=配置全域性擴充套件包設定。
+storageDrawers.config.addons=擴充包
+storageDrawers.config.addons.tooltip=配置全域擴充包設定。
 
-storageDrawers.config.addons.showNEI=在NEI中顯示擴充套件包方塊。
-storageDrawers.config.addons.showCreative=在創造模式視窗中顯示擴充套件包方塊。
+storageDrawers.config.addons.showNEI=在NEI中顯示擴充包方塊。
+storageDrawers.config.addons.showCreative=在創造模式視窗中顯示擴充包方塊。
 storageDrawers.config.addons.separateTabs=創造模式標籤分類
 
 storageDrawers.config.integration=關聯設定
@@ -249,9 +249,9 @@ storageDrawers.config.integration.enableRefinedRelocation=允許關聯簡單分�
 storageDrawers.config.integration.enableThermalExpansion=允許關聯熱力膨脹
 storageDrawers.config.integration.enableThermalFoundation=允許關聯熱力基礎
 
-storageDrawers.config.packs=擴充套件包
-storageDrawers.config.packs.enableNatura=啟用Natura擴充套件包
-storageDrawers.config.packs.enableBop=啟用BOP擴充套件包
-storageDrawers.config.packs.enableForestry=啟用林業擴充套件包
-storageDrawers.config.packs.enableErebus=啟用混沌之地擴充套件包
-storageDrawers.config.packs.enableMisc=啟用雜項擴充套件包（植物魔法、更多生態群系、高地、神秘時代、巫術）
+storageDrawers.config.packs=擴充包
+storageDrawers.config.packs.enableNatura=啟用Natura擴充包
+storageDrawers.config.packs.enableBop=啟用BOP擴充包
+storageDrawers.config.packs.enableForestry=啟用林業擴充包
+storageDrawers.config.packs.enableErebus=啟用混沌之地擴充包
+storageDrawers.config.packs.enableMisc=啟用雜項擴充包（植物魔法、更多生態群系、高地、神秘時代、巫術）

@@ -4,7 +4,7 @@ customtooltip.blast_resistance_warning=§4爆炸抗性: %s。無法抵禦核彈�
 customtooltip.cooldown_seconds=冷卻時間：%s秒
 customtooltip.infinite_energy=§d無限能源
 customtooltip.expensive_device=§3現在：相當昂貴的裝置
-customtooltip.riches_imagination=§3超乎想象的財富
+customtooltip.riches_imagination=§3超乎想像的財富
 customtooltip.ender_collector_warning=§4警告：破壞時，強大的終界收集器可能會在試圖收集自身時消失……還會帶走附近的物品！
 customtooltip.max_voltage_eu=§4最高輸入電壓：%s EU/t
 customtooltip.need_gloves=§4想要攜帶它的話，可能需要一雙手套？
@@ -18,7 +18,7 @@ customtooltip.recharge_tier_machine=可以在%s§7機器§r中充電
 
 ## Bags
 customtooltip.backpack_slots=%s 格
-customtooltip.crafting_backpack_slots=有 %s 格空間，自帶工作台的揹包
+customtooltip.crafting_backpack_slots=有 %s 格空間，自帶工作台的背包
 
 ## Chisel
 customtooltip.chisel_mod=§5鑿子mod的鑿子

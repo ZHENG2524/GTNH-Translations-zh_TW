@@ -1,8 +1,8 @@
 item.graviChestPlate.name=重力胸甲
 item.advNanoChestPlate.name=進階奈米重力胸甲
-item.ultLappack.name=終極蘭波頓電池揹包
-item.advLappack.name=進階蘭波頓電池揹包
-item.advElJetpack.name=進階電力噴氣揹包
+item.ultLappack.name=終極蘭波頓電池背包
+item.advLappack.name=進階蘭波頓電池背包
+item.advElJetpack.name=進階電力噴氣背包
 item.vajra.name=金剛杵
 item.advDDrill.name=高階金剛石鑽頭
 item.advChainsaw.name=進階鏈鋸

@@ -104,7 +104,7 @@ info.cofh.work=執行
 
 info.cofh.command.friend=本命令可用於在你的好友列表中新增或刪除好友.
 info.cofh.command.help=本命令可以幫助你瞭解其他命令的使用!
-info.cofh.command.syntax=本命令可以幫助你瞭解其他命令的引數!
+info.cofh.command.syntax=本命令可以幫助你瞭解其他命令的參數!
 info.cofh.command.killall=清除全部與給定名字相同的實體,預設會清除全部敵對生物.
 info.cofh.command.tps=獲得當前伺服器的TPS（每秒tick數），理想的伺服器中此資料應為20。
 info.cofh.command.tpx=增強版/tp指令,可進行跨維度傳送.
@@ -112,10 +112,10 @@ info.cofh.command.version=返回本MOD的版本資訊.
 info.cofh.command.enchant=增強版/enchant.無等級限制,忽略可附魔
 info.cofh.command.clearblocks=清零指定世界的指定區域的指定方塊.
 info.cofh.command.countblocks=統計指定世界的指定區域的指定方塊.
-info.cofh.command.pregen=預載入世界中的一部分割槽塊.
+info.cofh.command.pregen=預載入世界中的一部分區塊.
 info.cofh.command.replaceblocks=替換指定世界的指定區域的方塊為其他方塊.
-info.cofh.command.reloadworldgen=從磁碟上過載世界生成.
-info.cofh.command.unloadchunk=解除安裝玩家目視的區塊.
+info.cofh.command.reloadworldgen=從磁碟上重新載入世界生成.
+info.cofh.command.unloadchunk=卸載玩家目視的區塊.
 
 info.cofh.command.friend.syntax=/cofh friend {gui | add <使用者名稱> | remove <使用者名稱>}
 info.cofh.command.help.syntax=/cofh help [指令]
@@ -132,7 +132,7 @@ info.cofh.command.replaceblocks.syntax=/cofh replaceblocks {<使用者名稱> <x
 info.cofh.command.reloadworldgen.syntax=/cofh reloadworldgen
 info.cofh.command.unloadchunk.syntax=/cofh unloadchunk
 
-info.cofh.command.syntaxError=無效引數.
+info.cofh.command.syntaxError=無效參數.
 info.cofh.command.notFound=未知指令.請使用/cofh help獲取可用指令列表.
 info.cofh.command.world.notFound=指定世界不存在.
 
@@ -162,7 +162,7 @@ info.cofh.command.tpx.dimensionOtherTo=成功將%s傳送至%s所在的%3$s的%4$
 info.cofh.command.tpx.otherToSelf=成功將%s傳送至%.2f %.2f %.2f
 info.cofh.command.tpx.dimensionOtherToSelf=成功將%s傳送至%2$s的%3$.2f %4$.2f %5$.2f
 
-info.cofh.command.reloadworldgen.success=成功過載世界生成器.
+info.cofh.command.reloadworldgen.success=成功重新載入世界生成器.
 
 info.cofh.command.replaceblocks.failure=沒有要替換的方塊.
 info.cofh.command.replaceblocks.start=正在替換%s個方塊,範圍為 %s:%s:%s 到 %s:%s:%s,使用%s替換.
@@ -178,7 +178,7 @@ info.cofh.command.countblocks.success=找到%s個方塊,範圍為 %s:%s:%s 到 %
 
 info.cofh.command.pregen.start=預載入%s個區塊,範圍為 %s:%s 到 %s:%s.
 
-info.cofh.command.unloadchunk.success=解除安裝位於 %s:%s 的區塊
+info.cofh.command.unloadchunk.success=卸載位於 %s:%s 的區塊
 
 info.cofh.updater.download=下載
 info.cofh.updater.tooltip=點選以獲取新版本
@@ -196,7 +196,7 @@ item.invalid.name=無效物品（請銷毀之）
 
 key.cofh.category=CoFH按鍵設定
 key.cofh.empower=允許/制止物品
-key.cofh.multimode=物品迴圈模式
+key.cofh.multimode=物品循環模式
 key.cofh.augments=開啟玩家增強GUI
 
 tab.cofh.friend.0=新增/刪除好友!

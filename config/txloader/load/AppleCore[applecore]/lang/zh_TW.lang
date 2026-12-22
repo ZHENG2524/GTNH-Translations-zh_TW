@@ -5,10 +5,10 @@ applecore.cfg.client=客戶端
 applecore.cfg.server=服務端
 applecore.cfg.general=通用
 applecore.cfg.exhaustion.sync.threshold=同步消耗度閾值
-applecore.cfg.show.food.values.in.tooltip=在tooltip中顯示食物引數值
-applecore.cfg.show.food.values.in.tooltip.always=總是在tooltip中顯示食物引數值
+applecore.cfg.show.food.values.in.tooltip=在tooltip中顯示食物參數值
+applecore.cfg.show.food.values.in.tooltip.always=總是在tooltip中顯示食物參數值
 applecore.cfg.show.saturation.hud.overlay=顯示飽和度HUD疊加層
-applecore.cfg.show.food.values.hud.overlay=顯示食物引數值HUD疊加層
+applecore.cfg.show.food.values.hud.overlay=顯示食物參數值HUD疊加層
 applecore.cfg.show.food.exhaustion.hud.underlay=顯示食物消耗度HUD疊加層
 applecore.cfg.show.food.stats.in.debug.overlay=在Debug介面顯示食物資料
 

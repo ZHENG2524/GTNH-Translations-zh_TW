@@ -18,13 +18,13 @@ wrcbe_core.label.name=頻率名稱
 wrcbe_core.label.colour=當前顏色
 wrcbe_core.label.freq=頻率
 
-wrcbe_core.command.usage=WR-CBE訊號維度管理。命令使用方式：freq [引數...]
-wrcbe_core.command.usage1=引數: %s
-wrcbe_core.command.usage2=使用 /freq help [引數] 以獲取更多資訊
+wrcbe_core.command.usage=WR-CBE訊號維度管理。命令使用方式：freq [參數...]
+wrcbe_core.command.usage1=參數: %s
+wrcbe_core.command.usage2=使用 /freq help [參數] 以獲取更多資訊
 
-wrcbe_core.param.invalidno=引數數目無效
-wrcbe_core.param.invalid=無效引數
-wrcbe_core.param.missing=無此引數
+wrcbe_core.param.invalidno=參數數目無效
+wrcbe_core.param.invalid=無效參數
+wrcbe_core.param.missing=無此參數
 wrcbe_core.param.invalidfreq=無效頻率
 wrcbe_core.param.invalidfreqrange=無效的頻率範圍
 
@@ -37,7 +37,7 @@ wrcbe_core.param.get.shared=頻率%d-%d為共享
 wrcbe_core.param.get.shared0=沒有共享頻率
 wrcbe_core.param.get.private=所有玩家允許%d個專用頻率
 
-wrcbe_core.param.private.usage=用法：freq private [引數...]
+wrcbe_core.param.private.usage=用法：freq private [參數...]
 wrcbe_core.param.private.usage1=例如：“freq private [username|all]”會返回[username]擁有的私有頻率
 wrcbe_core.param.private.usage2=例如：“freq private [username] [freq]”會將[freq]的擁有者設定為[username]
 wrcbe_core.param.private.usage3=例如：“freq private [freq]”會返回[freq]的擁有者

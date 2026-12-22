@@ -454,7 +454,7 @@ phrase.bop.updateAvaliable=你當前沒有使用最新推薦版本的BOP。最�
 warning.bopStartup1=超多生物群系（以下簡稱BOP）使用一個自定義的世界類型生成其群系。
 warning.bopStartup2=你可以透過在生成世界時點選“更多世界的選項”->“世界類型”直至其顯示
 warning.bopStartup3=“超多生物群系”以啟用它。
-warning.bopStartup4=透過將server.properties中的“level-type”引數改成“BIOMESOP”，
+warning.bopStartup4=透過將server.properties中的“level-type”參數改成“BIOMESOP”，
 warning.bopStartup5=你也可以在伺服器中啟用這一世界類型。
 warning.bopStartup6=這個提示只會出現一次。
 

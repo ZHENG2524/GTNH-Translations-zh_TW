@@ -24,7 +24,7 @@ emt.remaining_second=剩餘秒數：
 #This comes after a player name. The 's is depicting ownership.
 tooltip.EMT.hammer.broken.The Hammer of Thor=破碎的雷神之錘
 tooltip.EMT.hammer.electric=%player%的雷神之錘
-tooltip.EMT.hammer.broken.thor=它曾經是屬於託爾的雷神之錘
+tooltip.EMT.hammer.broken.thor=它曾經是屬於托爾的雷神之錘
 tooltip.EMT.hammer.broken.danger=現在它充滿著危險的能量
 tooltip.EMT.hammer.broken.plsNoRightClick=千萬不要使用
 tooltip.EMT.hammer.broken.plsRightClick=右鍵使用
@@ -197,7 +197,7 @@ emt.text.Electric Magic Tools=誰說魔法和科技不能共同工作?我們的�
 
 emt.rsname.Energy Ball Focus=法杖核心:能量球
 emt.tag.Energy Ball Focus=這可不是玩具
-emt.text.Energy Ball Focus=要使用此法杖核心必須裝備電池揹包或奈米/量子胸甲.每製造一個能量球需要消耗5120EU.請勿在密閉空間內使用此法杖核心!
+emt.text.Energy Ball Focus=要使用此法杖核心必須裝備電池背包或奈米/量子胸甲.每製造一個能量球需要消耗5120EU.請勿在密閉空間內使用此法杖核心!
 
 emt.rsname.Electric Cloud=雷雲之光
 emt.tag.Electric Cloud=閃耀之光?
@@ -254,7 +254,7 @@ emt.text.Wand Focus: Maintenance=在深入研究了裝置的機械特性之後,�
 
 emt.rsname.Potentia Generator=能量源質發電機
 emt.tag.Potentia Generator=利用源質來發電
-emt.text.Potentia Generator=在許多的學習與研究後,你終於發現瞭如何從多餘的源質中提取電力.<BR><BR>只需要在機器邊8格範圍內放置一個裝有能量源質的罐子它就會吸收源質產生電力.<BR><BR>儘管能量是產生電力最合理的選擇,但你相信經過一些探索在未來你能從其他不同的源質中獲得電力.
+emt.text.Potentia Generator=在許多的學習與研究後,你終於發現了如何從多餘的源質中提取電力.<BR><BR>只需要在機器邊8格範圍內放置一個裝有能量源質的罐子它就會吸收源質產生電力.<BR><BR>儘管能量是產生電力最合理的選擇,但你相信經過一些探索在未來你能從其他不同的源質中獲得電力.
 
 emt.rsname.Lucrum Generator=貪婪源質發電機
 emt.tag.Lucrum Generator=貪婪也是能量...?
@@ -286,7 +286,7 @@ emt.text.Drill of the Rockbreaker=在研究了熾心鎬,后土鏟和神秘電鑽
 
 emt.rsname.Shield Block=護盾方塊
 emt.tag.Shield Block=魔法保護
-emt.text.Shield Block=研究了盾牌核心製造出的方塊後,你已發現瞭如何自己製作它們,再也不用需要核心來召喚.它們有很高的爆炸抗性,並且甚至能防止核彈的破壞.然而,在一次核爆炸試驗中,儘管盾方塊毫髮無損,它周圍的方塊卻不是.<BR><BR>這些方塊不穩定並且破壞時不會掉落,就算你使用精準採集也是如此.
+emt.text.Shield Block=研究了盾牌核心製造出的方塊後,你已發現了如何自己製作它們,再也不用需要核心來召喚.它們有很高的爆炸抗性,並且甚至能防止核彈的破壞.然而,在一次核爆炸試驗中,儘管盾方塊毫髮無損,它周圍的方塊卻不是.<BR><BR>這些方塊不穩定並且破壞時不會掉落,就算你使用精準採集也是如此.
 
 emt.rsname.Tiny Uranium=小撮鈾
 emt.tag.Tiny Uranium=可能會有些縮減
@@ -298,7 +298,7 @@ emt.text.Mjolnir=你走遍了世界,為了找到這個可能存在的雷神之�
 
 emt.rsname.The Legend=傳說之物
 emt.tag.The Legend=童年的記憶...
-emt.text.The Legend=你總是聽到關於那個錘子的傳說.<BR><BR>傳說有一個閃電之神,託爾,有一把能夠召喚閃電的錘子.<BR><BR>傳說神在他的次元隱退,留下了他的錘子,在某個被保護好的地牢裡藏了起來,只有有能力的傢伙才能找到它.<BR><BR>你有很多時間去探索這個世界,去試著找到這把錘子.
+emt.text.The Legend=你總是聽到關於那個錘子的傳說.<BR><BR>傳說有一個閃電之神,托爾,有一把能夠召喚閃電的錘子.<BR><BR>傳說神在他的次元隱退,留下了他的錘子,在某個被保護好的地牢裡藏了起來,只有有能力的傢伙才能找到它.<BR><BR>你有很多時間去探索這個世界,去試著找到這把錘子.
 
 emt.rsname.Lightning Summoner=雷電碎片
 emt.tag.Lightning Summoner=從死敵那裡所得
@@ -306,7 +306,7 @@ emt.text.Lightning Summoner=這個物品是你的死敵:高壓苦力怕所掉落
 
 emt.rsname.Supercharged Mjolnir=高壓雷神之錘
 emt.tag.Supercharged Mjolnir=將它據為己有
-emt.text.Supercharged Mjolnir=在對各個世界和維度中的地牢進行探索之後，你已經成功地找到了一種方法來壓制託爾(雷神)的力量，使得他的錘子變為你的所有物。此外，你可以用你的錘子召喚守衛(類似雪傀儡的奇怪生物)來保護你。然而，這把錘子失去了在你所指之處召喚閃電的力量，並且使用時會在你的周圍召喚一圈閃電。
+emt.text.Supercharged Mjolnir=在對各個世界和維度中的地牢進行探索之後，你已經成功地找到了一種方法來壓制托爾(雷神)的力量，使得他的錘子變為你的所有物。此外，你可以用你的錘子召喚守衛(類似雪傀儡的奇怪生物)來保護你。然而，這把錘子失去了在你所指之處召喚閃電的力量，並且使用時會在你的周圍召喚一圈閃電。
 
 emt.rsname.Industrial Wand Charging Station=工業法杖充能站
 emt.tag.Industrial Wand Charging Station=用工業的方式為你的法杖充能
@@ -358,7 +358,7 @@ emt.text.Water Infused Solar Panels=你總是討厭下雨,他別是當你所有�
 
 emt.rsname.Entropy Infused Solar Panels=混沌注魔太陽能
 emt.tag.Entropy Infused Solar Panels=不要懼怕黑暗
-emt.text.Entropy Infused Solar Panels=你知道太陽能晚上會停止工作.為瞭解決這個問題,你找到了一種讓你的太陽能在晚上工作的方法!(只能在晚上工作)
+emt.text.Entropy Infused Solar Panels=你知道太陽能晚上會停止工作.為了解決這個問題,你找到了一種讓你的太陽能在晚上工作的方法!(只能在晚上工作)
 
 emt.rsname.Order Infused Solar Panels=秩序注魔太陽能
 emt.tag.Order Infused Solar Panels=我得到了能量!
@@ -373,7 +373,7 @@ emt.tag.Air Infused Solar Panels=高度不是問題
 emt.text.Air Infused Solar Panels=你的大膽的想法和在高空存在的大量的風使得這些太陽能在Y=160層以上能提供更多的電力.
 
 emt.rsname.Earth Infused Solar Panels=地注魔太陽能
-emt.tag.Earth Infused Solar Panels=非幽閉症患者定製
+emt.tag.Earth Infused Solar Panels=非幽閉症患者訂製
 emt.text.Earth Infused Solar Panels=你已決定向地心更進一步.這些太陽能在Y=10層以下的地方工作,但是記住它們仍需要在太陽的沐浴下才能工作.
 
 emt.rsname.UU-Matter Infusion=UU物質注魔
@@ -428,4 +428,4 @@ emt.text.Quantum Wings=在探索完奈米科技所有的可能性後,你決定�
 
 emt.rsname.Infused Quantum Armor=注魔量子胸甲
 emt.tag.Infused Quantum Armor=最後的一步...
-emt.text.Infused Quantum Armor=你已經無事可做,於是你決定做一些有用的東西.你的腦海中浮現出一個想法,在製作盔甲時可以把羽翼或者揹包系在一起以保證你自己在飛行時的安全.持有羽翼或者揹包時在潛行狀態下右擊可以將它們系在盔甲上.要將它們拿下來時只需要按住Shift + [卸下裝備]鍵(詳見[選項]-[控制]).
+emt.text.Infused Quantum Armor=你已經無事可做,於是你決定做一些有用的東西.你的腦海中浮現出一個想法,在製作盔甲時可以把羽翼或者背包系在一起以保證你自己在飛行時的安全.持有羽翼或者背包時在潛行狀態下右擊可以將它們系在盔甲上.要將它們拿下來時只需要按住Shift + [卸下裝備]鍵(詳見[選項]-[控制]).

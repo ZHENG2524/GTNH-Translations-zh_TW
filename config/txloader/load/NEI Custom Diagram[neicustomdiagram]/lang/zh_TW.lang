@@ -1,8 +1,8 @@
 neicustomdiagram.api.stacksize=最大堆疊：%,d
 neicustomdiagram.api.hasnbt=有NBT(<Shift>檢視)
-neicustomdiagram.api.cycleindex=迴圈頁碼：%,d / %,d
-neicustomdiagram.api.cycleindexwithshift=迴圈頁碼：%,d / %,d (<Shift>檢視)
-neicustomdiagram.api.cyclecomponents=迴圈工具：
+neicustomdiagram.api.cycleindex=循環頁碼：%,d / %,d
+neicustomdiagram.api.cycleindexwithshift=循環頁碼：%,d / %,d (<Shift>檢視)
+neicustomdiagram.api.cyclecomponents=循環工具：
 neicustomdiagram.api.excesscyclecomponents=（還有 %,d 個）
 neicustomdiagram.api.showalldiagrams=顯示所有圖表
 
@@ -82,7 +82,7 @@ neicustomdiagram.generators.forge.worldgenloot.twilightforest.loot.hill2=山丘 
 neicustomdiagram.generators.forge.worldgenloot.twilightforest.loot.hill3=山丘 （3）
 neicustomdiagram.generators.forge.worldgenloot.twilightforest.loot.hedgemaze=樹籬迷宮
 neicustomdiagram.generators.forge.worldgenloot.twilightforest.loot.labyrinth_room=迷宮房間
-neicustomdiagram.generators.forge.worldgenloot.twilightforest.loot.labyrinth_deadend=迷宮死衚衕
+neicustomdiagram.generators.forge.worldgenloot.twilightforest.loot.labyrinth_deadend=迷宮死胡同
 neicustomdiagram.generators.forge.worldgenloot.twilightforest.loot.tower_room=高塔房間
 neicustomdiagram.generators.forge.worldgenloot.twilightforest.loot.tower_library=高塔圖書館
 neicustomdiagram.generators.forge.worldgenloot.twilightforest.loot.basement=地下室
@@ -245,7 +245,7 @@ neicustomdiagram.generators.gregtech5.oreprocessing.thermalcentrifugeslot=熱力
 neicustomdiagram.generators.gregtech5.oreprocessing.furnacelabel=附加熔爐合成表
 neicustomdiagram.generators.gregtech5.oreprocessing.electricblastfurnacelabel=附加工業高爐合成表
 neicustomdiagram.generators.gregtech5.oreprocessing.chemicalreactorlabel=附加化學反應釜合成表
-neicustomdiagram.generators.gregtech5.oreprocessing.mixerlabel=擴充套件攪拌配方
+neicustomdiagram.generators.gregtech5.oreprocessing.mixerlabel=擴充攪拌配方
 neicustomdiagram.generators.gregtech5.oreprocessing.autoclavelabel=附加高壓釜合成表
 neicustomdiagram.generators.gregtech5.oreprocessing.additionalrecipeoutputsslot=附加合成表輸出
 

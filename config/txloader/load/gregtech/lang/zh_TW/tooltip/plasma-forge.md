@@ -1,0 +1,10 @@
+超越維度的邊界。
+需要連續執行{color_time:{var:hours}}小時，才能完全突破維度邊界
+並達到最大效率。最多可降低{color_amount:{var:max_discount}%}的燃料消耗
+{color_danger:當機器未執行時，燃料消耗折扣以累計速度的{var:decay_rate}倍速度衰減，優先消耗已儲存的總執行時間。}
+{hr}
+達到{color_mode:最大燃料減免}時，多維空間可以對齊並{color_misc:交匯}
+要達到形成維度收斂的穩定程度，需要在控制器中放入{color_eu_usage:超維校準矩陣}。
+{color_misc:維度收斂}被啟用時，這臺機器能進行{color_mechanic:4/4無損超頻}
+{color_note:額外能耗將改以增加催化劑用量的形式支付}
+{hr}

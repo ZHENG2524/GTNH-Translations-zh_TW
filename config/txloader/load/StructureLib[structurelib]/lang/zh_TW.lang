@@ -39,12 +39,12 @@ item.structurelib.constructableTrigger.gui.unset=移除
 item.structurelib.constructableTrigger.gui.wipe=§4清空
 item.structurelib.constructableTrigger.gui.wipe.confirm=§4確認？
 item.structurelib.constructableTrigger.gui.channels.from=§rMod：§9§o%s
-item.structurelib.constructableTrigger.gui.info=許多多方塊結構支援一定程度的變化。可以使用子通道來指定變體。\n子通道的鍵由小寫字元組成，值取正整數。最常使用的一些子通道可透過輸入提示自動補全。\n你還可以從NEI中拖拽並放置物品來設定對應的子通道值。這些物品均有“§o對應子通道值X（子通道：Y）§r”的tooltip。
+item.structurelib.constructableTrigger.gui.info=許多多方塊結構支援一定程度的變化。可以使用子通道來指定變體。\n子通道的鍵由小寫字元組成，值取正整數。最常使用的一些子通道可透過輸入提示自動補全。\n你還可以從NEI中拖曳並放置物品來設定對應的子通道值。這些物品均有“§o對應子通道值X（子通道：Y）§r”的tooltip。
 
 channels.structurelib.show_errors=設定的話，將突出顯示多方塊結構中一定是錯誤的部分
 
 structurelib.tooltip.channelvalue=§7對應子通道值§6%d§r§7（子通道：§6%s§r§7）
-structurelib.tooltip.indicator_dnd=拖到GUI中，為此通道選擇此值
+structurelib.tooltip.indicator_dnd=拖到GUI中或點選滑鼠中鍵，為此通道選擇此值
 structurelib.pickchannel.success=§a已將 §b%s§r§a 設為 §b%d§r
 structurelib.pickchannel.cleared=§a已清除所有頻道§r
 structurelib.pickchannel.confirmwipe=§6再次潛行+滑鼠中鍵點擊可清除所有頻道
@@ -202,5 +202,5 @@ structurelib.configgui.drag.tooltip=拖動該按鈕改變該項位置
 structurelib.sortedregistry.inventoryproviders.5000-main-inventory=玩家主物品欄
 structurelib.sortedregistry.inventoryproviders.5000-main-inventory.tooltip=你的主物品欄中的36個槽位。護甲槽除外。
 structurelib.sortedregistry.inventoryproviders.7000-ender-inventory=終界箱子物品欄
-structurelib.sortedregistry.inventoryproviders.7000-ender-inventory.tooltip=連線到你的原版終界箱。需要身上至少有一個“終界揹包”之類的物品才能工作。
+structurelib.sortedregistry.inventoryproviders.7000-ender-inventory.tooltip=連接到你的原版終界箱。需要身上至少有一個“終界背包”之類的物品才能工作。
 item.structurelib.debugConstructableTrigger.name=除錯多方塊結構全息投影機

@@ -67,13 +67,13 @@ tm.research.name.AURA_FIELD=靈氣場
 tm.research.desc.AURA_FIELD=全球資訊網……
 tm.research.page.AURA_FIELD.1=透過研究破壞節點產生的天域之華，你發現了一個前人並未發現的新領域。<BR>宇宙由許多小空間區域組成，所有這些區域都被一個特殊的場包裹，該場控制Vis的流動。你將這個場稱為靈氣場。<BR>靈氣場類似於引力場，它是一個動態且不斷變化的特殊場，任何物質和能量都能扭曲周圍的場。靈氣場實際上控制了什麼？當然是Vis。
 tm.research.page.AURA_FIELD.2=嗯，更具體地說，靈氣場控制著整個宇宙中的vis流動。Vis將從具有較高靈氣密度的區域流向較低靈氣密度的區域。靈氣場只能以一種方式改變：它的一部分可以被變得更加密集或稀疏。<LINE>如果你以幾何方式考慮靈氣場，將場看成一系列的線，當相鄰的線越接近，那麼就表示該點的場越密集。
-tm.research.page.AURA_FIELD.3=想象一個具有完全恆定的密度值的靈氣場，沒有任何區域密度更高或更低。如果我們在中心放置一塊vis碎片，由於其所具有的vis，靈氣場將會向物質彎曲。這樣，靈氣場的場線就會被推擠靠近，於是該區域的靈氣密度就會變得更高。但這種理想情況在現實世界裡並不存在，有許許多多的小靈氣場存在，而這些靈氣場會發生相互作用，這些相互作用會導緻密度值的隨機上升和下降。
+tm.research.page.AURA_FIELD.3=想像一個具有完全恆定的密度值的靈氣場，沒有任何區域密度更高或更低。如果我們在中心放置一塊vis碎片，由於其所具有的vis，靈氣場將會向物質彎曲。這樣，靈氣場的場線就會被推擠靠近，於是該區域的靈氣密度就會變得更高。但這種理想情況在現實世界裡並不存在，有許許多多的小靈氣場存在，而這些靈氣場會發生相互作用，這些相互作用會導致密度值的隨機上升和下降。
 tm.research.page.AURA_FIELD.4=你還發現這些場也產生類似於磁場的效果，可以吸引某些物質。對這種現象的進一步研究已經證明，這種類似磁場的作用對低魔抗的物質比較有效。
 
 # Vis General
 tm.research.name.VIS=Vis
 tm.research.desc.VIS=神秘使的能源
-tm.research.page.VIS.1=Vis是整個宇宙中普遍存在的魔法能量。它在空間中的某些被稱為靈氣節點的區域附近濃鬱得多。你對vis的現有知識十分有限，雖然也足以讓你進入神秘學的基礎領域，但你相信要探索神秘學的更復雜的分支，你會需要對vis的更深理解。
+tm.research.page.VIS.1=Vis是整個宇宙中普遍存在的魔法能量。它在空間中的某些被稱為靈氣節點的區域附近濃郁得多。你對vis的現有知識十分有限，雖然也足以讓你進入神秘學的基礎領域，但你相信要探索神秘學的更複雜的分支，你會需要對vis的更深理解。
 
 # Vis Studies
 tm.research.name.VIS_STUDIES=Vis研究
@@ -83,8 +83,8 @@ tm.research.page.VIS_STUDIES.1=對Vis的進一步研究表明，Vis是由多種�
 # Charge
 tm.research.name.VIS_CHARGE=魔子，以及它是如何運作的
 tm.research.desc.VIS_CHARGE=與電荷相似，但比它更好！
-tm.research.page.VIS_CHARGE.1=Vis和物質如何相互作用的研究向你展示了神秘使之前未發現的Vis另一面。你發現vis穿過物體時經常產生一種魔法充能效應。因此，你決定將vis的這種屬性稱為魔子。<BR>魔子是一種複雜的物件，觀察顯示隨著一系列引數的不同其產生的效果也不同。這些引數包括穿過的物體、vis的要素、物件受到的擾動以及觀測的方式等。
-tm.research.page.VIS_CHARGE.2=每種材料都有一個被稱為“魔子抗性”（簡稱魔抗）的數值。當魔子試圖穿過物體的原子晶格時，其可能受到阻力，取決於晶格的具體狀態和行為。原子振動、電子運動、原子密度等引數都會對充魔抗性作出貢獻。
+tm.research.page.VIS_CHARGE.1=Vis和物質如何相互作用的研究向你展示了神秘使之前未發現的Vis另一面。你發現vis穿過物體時經常產生一種魔法充能效應。因此，你決定將vis的這種屬性稱為魔子。<BR>魔子是一種複雜的物件，觀察顯示隨著一系列參數的不同其產生的效果也不同。這些參數包括穿過的物體、vis的要素、物件受到的擾動以及觀測的方式等。
+tm.research.page.VIS_CHARGE.2=每種材料都有一個被稱為“魔子抗性”（簡稱魔抗）的數值。當魔子試圖穿過物體的原子晶格時，其可能受到阻力，取決於晶格的具體狀態和行為。原子振動、電子運動、原子密度等參數都會對充魔抗性作出貢獻。
 tm.research.page.VIS_CHARGE.3=對魔子在宇宙中的運動方式的進一步研究顯示，它通常選取最小魔抗路徑運動。這點對於法杖也是一樣的；不同的法杖材料有不同的魔抗值。這從某種意義上解釋了為什麼某些杖芯和杖端相比於別的杖芯在儲存與使用Vis方面做得更好。<LINE>對魔子概念的進一步研究揭示了其運動似乎會導致自發的靈氣場產生。
 
 # Essentia Studies
@@ -112,7 +112,7 @@ tm.research.page.WAND_AUGMENTATION_CHARGE_BUFFER.1=對法杖儲存實際vis方�
 # Wand Augmentation: Vis Channel
 tm.research.name.WAND_AUGMENTATION_VIS_CHANNEL=法杖強化： Vis隧道
 tm.research.desc.WAND_AUGMENTATION_VIS_CHANNEL=條條大路通羅馬
-tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.1=你對法杖的研究表明，使用更好的杖端材料可以提高引導vis的效率。為此你花了大量時間和心思來尋找合適的新材料，但如果你能從現有材料中榨取更多效率呢？你最新的發現表明，大部分損耗都來自杖芯與杖端之間的傳輸。加入專門的神秘錠-水銀通道來連線兩者，可以形成低阻通路，從而有效降低法杖使用時的vis消耗。
+tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.1=你對法杖的研究表明，使用更好的杖端材料可以提高引導vis的效率。為此你花了大量時間和心思來尋找合適的新材料，但如果你能從現有材料中榨取更多效率呢？你最新的發現表明，大部分損耗都來自杖芯與杖端之間的傳輸。加入專門的神秘錠-水銀通道來連接兩者，可以形成低阻通路，從而有效降低法杖使用時的vis消耗。
 tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.3=在法杖上安裝此強化後，杖端的vis消耗將在基礎上乘以90%。例如，神秘杖端的vis消耗倍率為90%，安裝此強化後將變為81%。來自裝備、飾品和權杖的額外vis減免會在此效果之後正常計算。
 
 # Wand Augmentation: Tainted Core
@@ -122,7 +122,7 @@ tm.research.page.WAND_AUGMENTATION_TAINTED_CORE.1=一切都有光明的一面和
 
 # Wand Augmentation: Taint Capping
 tm.research.name.WAND_AUGMENTATION_TAINT_CAPPING=法杖強化： 腐化杖端
-tm.research.desc.WAND_AUGMENTATION_TAINT_CAPPING=[WIP]迴圈再利用
+tm.research.desc.WAND_AUGMENTATION_TAINT_CAPPING=[WIP]循環再利用
 tm.research.page.WAND_AUGMENTATION_TAINT_CAPPING.1=你對魔法的研究經驗告訴你，你做出的每一個選擇都可能產生黑暗的後果。粗心的神秘使經常導致咒波的積累。透過你的研究，你發現咒波僅僅是一種被腐蝕、並且轉變成了一種淡紫色的物質的vis。你已經找到了一種方法，可以將一種強化整合到你的杖端中，使你可以直接從咒波和腐化的物體中吸取vis。不幸的是，這種轉化並非1：1，在轉化過程中vis常常會中途崩潰。
 tm.research.page.WAND_AUGMENTATION_TAINT_CAPPING.3=將這個強化應用到法杖中將給予法杖從咒波和腐化的物體中吸取Vis的能力。Vis非常不穩定，有50%的機率散失在環境中而無法被法杖吸收，還有25%（如果吸收成功）的機率變異成Perditio（混沌）。<LINE>這個強化需要先安裝“腐化核心”強化。
 
@@ -145,12 +145,12 @@ tm.research.page.BODY.1=身體一直是一個奇蹟，它在生命中扮演了�
 # Soul
 tm.research.name.SOUL=精神與靈魂
 tm.research.desc.SOUL=[WIP]生物的控制中樞
-tm.research.page.SOUL.1=對於許多人來說，靈魂是一個有爭議的主題，但這是一個沒有很好記錄的主題。許多人認為我們都有一個與我們身體相關的靈魂，但也有許多人覺得沒有。透過對神秘學神奇藝術的研究，你會遇到無數的發現和經驗，這些發現和經驗指向靈魂確實存在的事實。你推論它可能是一種vis體，被包含在宇宙中區域性靈氣場中。<BR>你在物理狀態下操縱它的程度目前還不得而知。
+tm.research.page.SOUL.1=對於許多人來說，靈魂是一個有爭議的主題，但這是一個沒有很好記錄的主題。許多人認為我們都有一個與我們身體相關的靈魂，但也有許多人覺得沒有。透過對神秘學神奇藝術的研究，你會遇到無數的發現和經驗，這些發現和經驗指向靈魂確實存在的事實。你推論它可能是一種vis體，被包含在宇宙中局部靈氣場中。<BR>你在物理狀態下操縱它的程度目前還不得而知。
 
 # Crimson Philosophy
 tm.research.name.CRIMSON_PHILOSOPHY=血腥教徒們的哲學
 tm.research.desc.CRIMSON_PHILOSOPHY=進入宇宙黑暗面的切入點……
-tm.research.page.CRIMSON_PHILOSOPHY.1=作為一名神秘使，你聽過很多關於一群被稱為血腥邪徒的邪教徒的訊息。絕大多數訊息都將它們粉飾為一群相信儀式式宗教信仰的傻子，其終極目標是一個稱為“開眼”的儀式。在親自閱讀了血腥儀式之後，你發現看起來他們對宇宙的瞭解比你那些思維封閉的同行們想象的要多得多。
+tm.research.page.CRIMSON_PHILOSOPHY.1=作為一名神秘使，你聽過很多關於一群被稱為血腥邪徒的邪教徒的訊息。絕大多數訊息都將它們粉飾為一群相信儀式式宗教信仰的傻子，其終極目標是一個稱為“開眼”的儀式。在親自閱讀了血腥儀式之後，你發現看起來他們對宇宙的瞭解比你那些思維封閉的同行們想像的要多得多。
 tm.research.page.CRIMSON_PHILOSOPHY.2=雖然它們尚未觸及神秘學的秘密，血腥儀式中的許多頁面似乎致力於某些非常細節的理論和公式。不幸的是，書中的行文難以置信地晦澀，很多條目不進行進一步研究就無法理解。
 
 # Crimson Astronomy
@@ -173,7 +173,7 @@ tm.research.page.CRIMSON_CELESTIAL_FIELD.1=經過數小時艱苦的學習和研�
 tm.research.name.CRIMSON_THAUMATURGY=血腥神秘學
 tm.research.desc.CRIMSON_THAUMATURGY=進一步研究
 tm.research.page.CRIMSON_THAUMATURGY.1=儘管血腥教徒不瞭解神秘學，但他們確實對能量的管理很瞭解。。很多條目都談到了一種非常強大的能量，在宇宙中無處不在，並且這種能量常常會引起物質中的“正向充能”，並且有時會進入我們的物質世界。在自己整理了他們的理論後，你意識到那些教士實際上已經發現了操縱vis的基礎，即使它們將其稱為“天體能量”。
-tm.research.page.CRIMSON_THAUMATURGY.2=一些條目似乎包括了vis注入不同材料的實驗的詳細分析，並且得出了你意料之外的結果。其中許多都包含了對非自願的實驗物件的vis使用……或許研究這些資訊可以讓你獲得關於武器化vis的更深理解。
+tm.research.page.CRIMSON_THAUMATURGY.2=一些條目似乎包括了vis注入不同材料的實驗的詳細分析，並且得出了你意料之外的結果。其中許多都包含了對非自願的實驗對象的vis使用……或許研究這些資訊可以讓你獲得關於武器化vis的更深理解。
 
 # Crimson - Wand Augmentation
 tm.research.name.CRIMSON_WAND_AUGMENTATION=血腥法杖強化
@@ -188,5 +188,5 @@ tm.research.desc.WAND_STABILITY=升級的代價...
 tm.research.page.WAND_STABILITY.1=隨著你在你的法杖上安裝越來越多的強化,你注意到你的法杖不穩定性持續增加.這就是在基礎層次修改你的法杖的結果.<BR>每次強化都會在你的法杖中增加一定比例的不穩定性,百分比往往相當低,但是一些強化會將你的法杖推向極限並且具有更高的百分比(參見每個強化的研究條目以檢視不穩定百分比).<BR>在數量較少的情況下,法杖不穩定只會令人煩惱,但是當你的法杖變得越來越不穩定時,效果會非常嚴重.
 tm.research.page.WAND_STABILITY.2=不穩定性一旦產生就不能被移除,但你可以減少它...<BR>Vis流失:<BR>這種效應更像是一種煩惱而非危險的效應.這種不穩定性效應導致隨機量的Vis在任何給定時間從你的法杖中排出.此效應會在不穩定百分比超過0%後出現.隨著你的不穩定性增加而穩步惡化.
 tm.research.page.WAND_STABILITY.3=強化反轉:<BR>這種效應是潛在的更嚴重效應之一.這種不穩定效應將反轉隨機選擇的強化效果,例如,如果你安裝了魔子快取強化,這種不穩定效應會導致法杖基礎容量的25%被減去,而不是額外增加25%.被此效應影響的法杖強化將會顯示為紅色.此效用將會在不穩定百分比超過25%後出現.
-tm.research.page.CRIMSON_PHILOSOPHY.3=來進一步擴充套件它們.
+tm.research.page.CRIMSON_PHILOSOPHY.3=來進一步擴充它們.
 tm.research.page.CRIMSON_CELESTIAL_FIELD.2=靈氣場這個名字不適合這種場,你將其命名為天體場.

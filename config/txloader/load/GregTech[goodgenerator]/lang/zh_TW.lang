@@ -301,10 +301,10 @@ scanner.info.YOTTank.next=無. 將鎖定為進入容器的下一種流體
 scanner.info.XHE.0=輸出蒸汽量：
 scanner.info.XHE.1=超臨界閾值：
 scanner.info.UX.0=並行執行：
-scanner.info.CASS.tier=外殼等級：
+scanner.info.CASS.tier=外殼等級：%s
 scanner.info.CASS.tier.none=無！
 
-gg.scanner.info.antimatter_forge=反物質熔爐
+gg.scanner.info.antimatter_forge=反物質鍛爐
 gg.scanner.info.antimatter_generator=反物質發電機
 gg.scanner.info.les.parallel=並行：
 gg.scanner.info.les.node_power=節點能量：
@@ -452,7 +452,7 @@ gg.chat.antimatter_generator.wireless_mode.enable.hint=無線電網模式僅適�
 gg.chat.antimatter_output_hatch.front_face_input.enable=正面輸入已啟用。
 gg.chat.antimatter_output_hatch.front_face_input.disable=正面輸入已禁用。
 gg.chat.ae_modes.no_access=無權限
-gg.chat.ae_modes.read=只讀
+gg.chat.ae_modes.read=唯讀
 gg.chat.ae_modes.write=寫入
 gg.chat.ae_modes.read_write=讀寫
 
@@ -515,7 +515,7 @@ research.ESSENTIA_CELL.page.0=新手源質擴散單元的效率實在太低，�
 research.ESSENTIA_SMELTERY.page.0=荒古鍊金爐已經不足以支撐你的源質生產了……<BR><BR>大型源質冶煉廠(LES)是荒古鍊金爐的進階版，消耗EU和Centivis，用以冶煉源質。
 research.ESSENTIA_SMELTERY.page.1=Ignis與Aqua是LES執行的基本條件，最低需求約為最高能源倉等級^2*1.15CV/每次工作，滿足後機器才能執行。<BR><BR>Ordo影響汙染、咒波瓦斯生成機率（冶煉源質時隨機在消聲倉排出咒波瓦斯）。<BR><BR>Perditio可以加速機器工作，最高200% (100cV/5t)。
 research.ESSENTIA_SMELTERY.page.2=擴散單元等級及結構大小僅影響機器並行，最大並行為64x。<BR><BR>不含源質的物品會冶煉出1點perditio。
-research.ESSENTIA_OUTPUT_HATCH_ME.page.0=總有一天你會用到它……<BR><BR>請務必連線網路使用，它沒有快取！
+research.ESSENTIA_OUTPUT_HATCH_ME.page.0=總有一天你會用到它……<BR><BR>請務必連接網路使用，它沒有快取！
 
 # Multiblocks
 gt.blockmachines.antimatterforge.name=半穩定反物質穩定序列器

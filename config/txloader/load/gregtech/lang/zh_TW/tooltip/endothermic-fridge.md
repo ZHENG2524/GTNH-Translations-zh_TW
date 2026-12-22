@@ -1,0 +1,14 @@
+{isolate:{aqua:{italic:……與子共生！}}}
+{hr}
+啟動時，機器將開始製冷，並逐步將速度增幅提升至最多{color_amount:{var:max_speed}倍}
+需持續執行{color_time:{var:warmup_minutes}分鐘}方能達到最大增幅
+若停止執行，機器將恢復至常溫狀態
+當供給{aqua:{var:min_cryo}-{var:max_cryo}{L}/s}{aqua:極寒之凜冰}時，以{color_mechanic:{var:cryo_speedup}倍速}加速冷卻（可選）
+{aqua:極寒之凜冰}的消耗速率會隨速度增幅呈線性增長
+{hr}
+升級至2級後，可解鎖{color_mode:亞空間冷卻}功能。
+可選消耗{color_cold:特殊冷卻劑}，提供{color_mechanic:無損超頻}機會次數
+{color_cold:{var:booster_drain}{L}/s}的{color_cold:熔融無盡}：{color_mechanic:1}
+{color_cold:{var:booster_drain}{L}/s}的{color_cold:熔融時空}：{color_mechanic:2}
+{color_cold:{var:booster_drain}{L}/s}的{color_cold:熔融永恆}：{color_mechanic:3}
+{hr}

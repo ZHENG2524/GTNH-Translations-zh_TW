@@ -69,7 +69,7 @@ achievement.lootgames.ms.beat_level_4=沒有壞工兵
 achievement.lootgames.ms.beat_level_4.desc=打贏一場4級的掃雷遊戲
 
 lootgames.command.usage=請輸入'/lootgames help'以檢視可用子命令
-lootgames.command.reloadconfigs.success=配置已過載
-lootgames.command.reloadconfigs.usage=%s - 過載LootGame的所有配置
+lootgames.command.reloadconfigs.success=配置已重新載入
+lootgames.command.reloadconfigs.usage=%s - 重新載入LootGame的所有配置
 lootgames.command.help.usage=%s - 顯示幫助選單
 tile.chessGame.name=象棋

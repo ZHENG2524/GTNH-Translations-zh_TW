@@ -6,7 +6,7 @@ itemGroup.etfuturum.blocks=把未來帶回現實|方塊
 enchantment.frost_walker=冰霜行者
 enchantment.mending=經驗修補
 enchantment.waterWalker=深海探索者
-enchantment.binding_curse=§c繫結詛咒
+enchantment.binding_curse=§c綁定詛咒
 enchantment.vanishing_curse=§c消失詛咒
 enchantment.swift_sneak=迅捷潛行
 
@@ -1066,9 +1066,9 @@ tile.etfuturum.bop_pine_fence_gate.name=松木柵欄門
 tile.etfuturum.bop_pine_door.name=松木門
 tile.etfuturum.bop_pine_trapdoor.name=松木活板門
 tile.etfuturum.bop_pine_sign.name=松木告示牌
-tile.etfuturum.bop_stripped_pine_log.name=去皮鬆樹原木
+tile.etfuturum.bop_stripped_pine_log.name=去皮松樹原木
 tile.etfuturum.bop_pine_wood.name=松樹原木
-tile.etfuturum.bop_stripped_pine_wood.name=去皮鬆樹原木
+tile.etfuturum.bop_stripped_pine_wood.name=去皮松樹原木
 item.etfuturum.bop_pine_boat.name=松木船
 item.etfuturum.bop_pine_chest_boat.name=松木運輸船
 

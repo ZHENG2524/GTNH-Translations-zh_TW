@@ -1,0 +1,7 @@
+將太空鑽機功能新增到太空電梯
+{light_purple:{bold:吸乾氣態行星從未如此簡單}}
+{lang:gt.blockmachines.multimachine.project.ig.desc2}
+設定的行星和氣體類型決定了輸出的流體
+鎖定輸出倉即可防止溢位銷毀
+執行電壓：{VNF:voltageTier}，最大並行：{color_parallel:4}
+{lang:gt.blockmachines.multimachine.project.ig.motorT2}

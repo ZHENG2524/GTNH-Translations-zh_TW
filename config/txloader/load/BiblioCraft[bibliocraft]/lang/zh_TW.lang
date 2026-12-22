@@ -19,7 +19,7 @@ gui.catalog.close=關閉
 gui.catalog.count=數量
 gui.catalog.names=物品 / 方塊名稱
 screwgun.selected.chest1=已選中第一個箱子
-screwgun.selected.chest2=嘗試連線/分離箱子
+screwgun.selected.chest2=嘗試連接/分離箱子
 gui.left=左
 gui.right=右
 gui.craft=合成
@@ -36,11 +36,11 @@ gui.clock.solid=持續訊號
 jds.tileentityarmorstand=衣架
 jds.tileentitybookcase=書架
 jds.teclipboard=寫字板
-jds.tileentitycookiejar=曲奇罐
+jds.tileentitycookiejar=餅乾罐
 jds.tileentitywoodlabel=標籤
 jds.tileentitygenericshelf=架子
 jds.tileentitymapframe=地圖框架
-jds.tefurnituretile=板材傢俱
+jds.tefurnituretile=板材家具
 jds.tileentityfancyworkbench=精緻工作台
 jds.tileentityfancysign=精緻木牌
 jds.tileentitydiscrack=唱片架
@@ -65,15 +65,15 @@ item.FramingSaw.name=鑲框鋸
 item.FramingBoard.name=鑲框板
 item.FramingSheet.name=鑲框片
 
-OakPaneler.name=橡木傢俱板材機
-SprucePaneler.name=雲杉傢俱板材機
-BirchPaneler.name=白樺木傢俱板材機
-JunglePaneler.name=叢林木傢俱板材機
-AcaciaPaneler.name=金合歡木傢俱板材機
-OldOakPaneler.name=深色橡木傢俱板材機
-FramedPaneler.name=鑲框傢俱板材機
+OakPaneler.name=橡木家具板材機
+SprucePaneler.name=雲杉家具板材機
+BirchPaneler.name=白樺木家具板材機
+JunglePaneler.name=叢林木家具板材機
+AcaciaPaneler.name=金合歡木家具板材機
+OldOakPaneler.name=深色橡木家具板材機
+FramedPaneler.name=鑲框家具板材機
 
-FramedClock.name=鑲框鍾
+FramedClock.name=鑲框鐘
 FrameBookcase.name=鑲框書架
 FramedWorkbench.name=鑲框精緻工作台
 FramedSign.name=鑲框精緻木牌
@@ -93,7 +93,7 @@ gui.painting.showFrame=顯示畫框
 gui.painting.hideFrame=隱藏畫框
 
 screwgun.selected.desk1=已選擇第一張書桌。
-screwgun.selected.desk2=正在嘗試連線/分離書桌。
+screwgun.selected.desk2=正在嘗試連接/分離書桌。
 
 // BiblioCraft 1.9 additions
 item.AtlasBook.name=地圖冊
@@ -182,7 +182,7 @@ screwgun.selected.painting1=已選中第一張油畫
 screwgun.selected.painting2=已選中第二張油畫
 screwgun.selected.clock1=已選中第一面時鐘
 screwgun.selected.clock2=已選中第二面時鐘
-drill.failed=連線失敗
+drill.failed=連接失敗
 
 item.PaintingCanvas.name=畫布
 tile.BiblioPaintPress.name=壓印機
@@ -403,7 +403,7 @@ gui.typesetting.enableDiscard=放棄
 // Gui stuff
 gui.armorstand=衣架
 gui.bookcase=書架
-gui.cookiejar=曲奇罐
+gui.cookiejar=餅乾罐
 gui.shelf=架子
 gui.label=標籤
 gui.potionshelf=藥水架
@@ -448,7 +448,7 @@ lock.locked=該方塊已鎖
 lock.unlocked=該方塊已解鎖
 
 // Blocks
-CookieJar.name=曲奇罐
+CookieJar.name=餅乾罐
 MarkerPole.name=標桿
 tile.BiblioType.name=排版臺
 tile.BiblioPress.name=拓印機

@@ -448,7 +448,7 @@ item.itemWirelessLightInverted.tooltip.detailed.line4=可從無線充能器接�
 
 
 tile.blockCapBank.name=電容庫
-tile.blockCapBank.creative.name=創造模式電容庫
+tile.blockCapBank.creative.name=混沌電容庫
 tile.blockCapBank.simple.name=基礎電容庫
 tile.blockCapBank.activated.name=電容庫
 tile.blockCapBank.vibrant.name=諧振電容庫
@@ -514,7 +514,7 @@ tile.blockPowerMonitor.tooltip.detailed.line2=與儲存情況
 tile.blockPowerMonitor.tooltip.detailed.line3=可根據所儲存的能量
 tile.blockPowerMonitor.tooltip.detailed.line4=等級發射紅石訊號
 tile.blockPowerMonitor.tooltip.detailed.line5=必須與終界介面中
-tile.blockPowerMonitor.tooltip.detailed.line6=的導管連線
+tile.blockPowerMonitor.tooltip.detailed.line6=的導管連接
 
 tile.blockVat.name=釀液桶
 tile.blockVat.tooltip.detailed.line1=用於生產終界介面中的流體
@@ -624,7 +624,7 @@ item.itemBrokenSpawner.name=破損的刷怪籠
 item.itemBrokenSpawner.tooltip.detailed.line1=與電動刷怪籠在鐵砧
 item.itemBrokenSpawner.tooltip.detailed.line2=裡結合設定刷怪類型
 
-tile.blockSoulBinder.name=靈魂繫結器
+tile.blockSoulBinder.name=靈魂綁定器
 tile.blockSoulBinder.tooltip.detailed.line1=用於轉變破損的
 tile.blockSoulBinder.tooltip.detailed.line2=刷怪籠刷怪類型
 
@@ -807,12 +807,12 @@ tile.blockPainter.tooltip.detailed.line6=旅行錨
 #Items
 item.itemYetaWrench.name=以太扳手
 item.itemYetaWrench.tooltip.detailed.line1=手持時隱藏導管框架
-item.itemYetaWrench.tooltip.detailed.line2=右擊可立即
+item.itemYetaWrench.tooltip.detailed.line2=Shift+右鍵可立即
 item.itemYetaWrench.tooltip.detailed.line3=拆除機器與管道
-item.itemYetaWrench.tooltip.detailed.line4=Shift左擊一個導管
+item.itemYetaWrench.tooltip.detailed.line4=Shift+左鍵點選導管
 item.itemYetaWrench.tooltip.detailed.line5=可開啟導管設定GUI
-item.itemYetaWrench.tooltip.detailed.line6=使用Shift滑鼠滾輪或者按
-item.itemYetaWrench.tooltip.detailed.line7='Y'鍵可渲染單種類型導管
+item.itemYetaWrench.tooltip.detailed.line6=使用Shift+滑鼠滾輪或按“%s”鍵
+item.itemYetaWrench.tooltip.detailed.line7=可只渲染單一類型的導管
 
 item.itemMagnet.name=電磁鐵
 item.itemMagnet.tooltip.detailed.line1=吸引附近的物品
@@ -824,7 +824,7 @@ item.enderio.itemConduitProbe.name=導管探測器
 item.enderio.itemConduitProbe.tooltip.detailed.line1=探測模式下右擊導管
 item.enderio.itemConduitProbe.tooltip.detailed.line2=顯示其網路的詳情
 item.enderio.itemConduitProbe.tooltip.detailed.line3=複製/貼上模式下shift右擊
-item.enderio.itemConduitProbe.tooltip.detailed.line4=複製導管的連線設定
+item.enderio.itemConduitProbe.tooltip.detailed.line4=複製導管的連接設定
 item.enderio.itemConduitProbe.tooltip.detailed.line5=右擊以貼上
 item.enderio.itemConduitProbe.tooltip.detailed.line6=使用shift加滑鼠滾輪或Y鍵切換模式
 
@@ -1055,7 +1055,7 @@ enderio.gui.available=可用
 enderio.gui.disabled=禁用
 enderio.gui.enabled=啟用
 enderio.gui.max=最大:
-enderio.gui.progress=程序 {0,number}%
+enderio.gui.progress=進度 {0,number}%
 enderio.gui.receive=接收
 enderio.gui.send=傳送
 enderio.gui.sendReceive=傳送和接收
@@ -1136,16 +1136,16 @@ enderio.gui.mjReader.conduitBuffer=內部緩衝
 enderio.gui.mjReader.requestRange=每tick請求範圍
 enderio.gui.mjReader.currentRequest=當前請求
 enderio.gui.mjReader.itemHeading=物品導管
-enderio.gui.mjReader.itemNoConnections=沒有外部連線
+enderio.gui.mjReader.itemNoConnections=沒有外部連接
 enderio.gui.mjReader.noPowerFromSide=無法從這一面接收能量
-enderio.gui.mjReader.connectionDir=連線到
+enderio.gui.mjReader.connectionDir=連接到
 enderio.gui.mjReader.extractedItems=提取的物品
 enderio.gui.mjReader.extractedItem=物品
 enderio.gui.mjReader.noOutputs=沒有合法的輸入
 enderio.gui.mjReader.insertedInto=會被輸入於:
 enderio.gui.mjReader.noItems=未接收到物品.
 enderio.gui.mjReader.noItem=無法接收
-enderio.gui.mjReader.receiveItems=合法的接收物件:
+enderio.gui.mjReader.receiveItems=合法的接收對象:
 enderio.gui.mjReader.receiveItem1=可以接收
 enderio.gui.mjReader.receiveItem2=從:
 
@@ -1330,10 +1330,10 @@ enderio.gui.conduit.item.ignoreMetaData=忽略中繼資料
 enderio.gui.conduit.item.matchMetaData=比對中繼資料
 enderio.gui.conduit.item.whitelist=白名單
 enderio.gui.conduit.item.whitelist.tooltip.0=當沒有標記任何物品時，
-enderio.gui.conduit.item.whitelist.tooltip.1=阻止所有物品透過
+enderio.gui.conduit.item.whitelist.tooltip.1=阻止所有物品通過
 enderio.gui.conduit.item.blacklist=黑名單
 enderio.gui.conduit.item.blacklist.tooltip.0=當沒有標記任何物品時，
-enderio.gui.conduit.item.blacklist.tooltip.1=允許所有物品透過
+enderio.gui.conduit.item.blacklist.tooltip.1=允許所有物品通過
 enderio.gui.conduit.item.stickyEnabled=黏滯模式開啟.選定的物品只會被傳送到這個或別的黏滯輸出.
 enderio.gui.conduit.item.stickyDisbaled=黏滯模式關閉
 enderio.gui.conduit.item.ignoreNBT=忽略NBT資料
@@ -1380,8 +1380,8 @@ enderio.gui.weather.requiredfluid=需要流體: %s L
 enderio.weatherObelisk.fuelTank=大氣通量倉
 
 #Enchants
-enchantment.enderio.soulBound=靈魂繫結
-description.enchantment.enderio.soulBound=附魔有靈魂繫結的物品/工具/裝備在玩家死亡後仍然留在物品欄中,不會掉落.
+enchantment.enderio.soulBound=靈魂綁定
+description.enchantment.enderio.soulBound=附魔有靈魂綁定的物品/工具/裝備在玩家死亡後仍然留在物品欄中,不會掉落.
 
 #Configuration
 enderio.config.title=終界介面配置檔案
@@ -1447,7 +1447,7 @@ enderio.nei.enchanter=附魔器
 enderio.nei.sagmill=SAG磨粉機
 enderio.nei.sagmill.outputchance=機率: {0,choice,0#'<1'|0<{0,number}}%
 enderio.nei.slicensplice=頭顱裝配機
-enderio.nei.soulbinder=靈魂繫結器
+enderio.nei.soulbinder=靈魂綁定器
 enderio.nei.vat=釀液桶
 enderio.tooltip.burntime=燃燒時間:
 enderio.tooltip.oredict=礦物辭典:

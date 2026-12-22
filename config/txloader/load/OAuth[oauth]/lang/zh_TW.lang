@@ -3,12 +3,12 @@ oauth.status.loading=狀態：載入中
 oauth.status.online=狀態：線上
 oauth.status.offline=狀態：離線
 
-oauth.screen.title=選擇賬號類型
+oauth.screen.title=選擇帳號類型
 oauth.btn.login.mojang=Mojang登入
 oauth.btn.login.microsoft=微軟登入
 
 oauth.screen.title.mojang=OAuth登入
-oauth.text.usernameoremail=使用者名稱/郵箱
+oauth.text.usernameoremail=使用者名稱/電子郵件
 oauth.text.password=密碼
 oauth.text.savepassword=記住密碼
 oauth.text.username.missing=缺少使用者名稱！

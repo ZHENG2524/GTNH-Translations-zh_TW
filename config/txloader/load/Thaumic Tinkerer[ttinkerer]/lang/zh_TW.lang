@@ -2,15 +2,15 @@
 itemGroup.ThaumicTinkerer=神秘工匠
 ttmisc.connector.set=位置已設定!
 ttmisc.keyCategory=神秘工匠
-ttmisc.connector.complete=已繫結!
+ttmisc.connector.complete=已綁定!
 ttmisc.connector.notinterf=並非向量變換介面
-ttmisc.connector.interffail=不能將向量變換介面繫結到向量變換介面上去
-ttmisc.connector.dislfail=無法將向量變換介面繫結到另一個上去.
+ttmisc.connector.interffail=不能將向量變換介面綁定到向量變換介面上去
+ttmisc.connector.dislfail=無法將向量變換介面綁定到另一個上去.
 ttmisc.connector.notpresent=該向量變換介面已經不存在了
 ttmisc.connector.toofar=原來的向量變換介面太遠了
 ttmisc.golemconnector.set=連結已設定!
-ttmisc.golemconnector.complete=繫結已完成!
-ttmisc.golemconnector.notinterf=連結器未與傀儡連結方塊繫結.
+ttmisc.golemconnector.complete=綁定已完成!
+ttmisc.golemconnector.notinterf=連結器未與傀儡連結方塊綁定.
 ttmisc.golemconnector.notpresent=傀儡連結方塊當前損壞.
 ttmisc.leftClick=左擊
 ttmisc.rightClick=右擊
@@ -39,7 +39,7 @@ ttmisc.shareTome.notOnline=擁有這項研究的玩家當前不線上.
 ttmisc.shareTome.offlineshare=離線分享
 ttmisc.shareTome.sync=已獲得研究.
 ttmisc.shareTome.noAssign=未分配
-ttmisc.shareTome.playerName=繫結到%s的研究上.
+ttmisc.shareTome.playerName=綁定到%s的研究上.
 ttmisc.toggleArmor=切換啟用護甲
 
 # KAMI MISC
@@ -77,7 +77,7 @@ ttmisc.noTeleport=目的地處的仙域之門不接受傳入.
 
 # ITEM NAMES
 item.darkQuartzItem.name=煙黑石英
-item.connector.name=向量變換繫結器
+item.connector.name=向量變換綁定器
 item.gaseousLightItem.name=光明氣瓶
 item.gaseousShadowItem.name=暗影氣瓶
 item.gasRemover.name=煙霧驅散器
@@ -235,7 +235,7 @@ ttresearch.page.ASPECT_ANALYZER.0=你製造出一臺可以使用電腦來掃描�
 # -- SMOKEY QUARTZ
 ttresearch.name.DARK_QUARTZ=煙黑石英
 ttresearch.lore.DARK_QUARTZ=暗影之日
-ttresearch.page.DARK_QUARTZ.0=煙黑石英肖似普通的石英，但性狀相反。石英為材料的方塊都能用煙黑石英做，但是看起來是黑色的。<BR><BR>煙黑使用可以用煤炭或者木炭以及普通地獄石英制成。
+ttresearch.page.DARK_QUARTZ.0=煙黑石英肖似普通的石英，但性狀相反。石英為材料的方塊都能用煙黑石英做，但是看起來是黑色的。<BR><BR>煙黑使用可以用煤炭或者木炭以及普通地獄石英製成。
 
 # -- TOME OF KNOWLEDGE SHARING
 ttresearch.name.SHARE_TOME=知識分享之書
@@ -245,15 +245,15 @@ ttresearch.page.SHARE_TOME.0=假如有朝一日，你碰巧想要將你的知識
 # -- TRANSVECTOR INTERFACE
 ttresearch.name.INTERFACE=向量變換介面
 ttresearch.lore.INTERFACE=並不屬於妮悠
-ttresearch.page.INTERFACE.0=“事實就是，1個方塊只有6個面……”——Direwolf20如是說。<BR><BR>神秘等於化不可能為可能！你最新製作的這臺裝置能夠與附近的方塊繫結，之後它的面會變成你選中的方塊的面的樣子，並且你能夠用這個面與選中的方塊互動。它能夠作為能量（BuildCraft（建築）與IC2（工業）的能量）輸入介面以及物品，源質，流體的輸入輸出介面。<BR>[continued]
-ttresearch.page.INTERFACE.1=為了將介面與其他方塊繫結，你需要製作一個被稱作向量變換介面繫結器的特殊工具。<BR><BR>右擊目標方塊之後右擊介面就能完成繫結操作。（注意：建築模組的管道需要在繫結後拆掉再裝才能有效）
+ttresearch.page.INTERFACE.0=“事實就是，1個方塊只有6個面……”——Direwolf20如是說。<BR><BR>神秘等於化不可能為可能！你最新製作的這臺裝置能夠與附近的方塊綁定，之後它的面會變成你選中的方塊的面的樣子，並且你能夠用這個面與選中的方塊互動。它能夠作為能量（BuildCraft（建築）與IC2（工業）的能量）輸入介面以及物品，源質，流體的輸入輸出介面。<BR>[continued]
+ttresearch.page.INTERFACE.1=為了將介面與其他方塊綁定，你需要製作一個被稱作向量變換介面綁定器的特殊工具。<BR><BR>右擊目標方塊之後右擊介面就能完成綁定操作。（注意：建築模組的管道需要在綁定後拆掉再裝才能有效）
 ttresearch.page.INTERFACE.2=也可以手持另一個方塊右擊將其偽裝成那個方塊。要移除偽裝，只需要再次用空手右擊即可。
 
 # -- GOLEM CONNECTOR
 ttresearch.name.GOLEM_CONNECTOR=傀儡聯結器
 ttresearch.lore.GOLEM_CONNECTOR=老實說，無關傀儡心靈控制！
-ttresearch.page.GOLEM_CONNECTOR.0=運動，工具，以及一點點秩序源質能夠做些什麼呢？經過你的一番研究，你發現你能夠利用它們讓傀儡變得更加馴服一點！你研究出一種方塊，當連線電腦以後，它將能夠讀出附近傀儡的意識，並“說服”傀儡們按照電腦的命令列事。
-ttresearch.page.GOLEM_CONNECTOR.1=為了讓聯結器繫結傀儡，你需要製造一種特殊的工具。你稱其為向量變換繫結器。<BR><BR>手持該工具右擊聯結器，跟著按住shift右擊目標傀儡，兩者就會相互繫結，能夠進行接下來的操作。傀儡受到控制的範圍相當遠，足有三十格！
+ttresearch.page.GOLEM_CONNECTOR.0=運動，工具，以及一點點秩序源質能夠做些什麼呢？經過你的一番研究，你發現你能夠利用它們讓傀儡變得更加馴服一點！你研究出一種方塊，當連接電腦以後，它將能夠讀出附近傀儡的意識，並“說服”傀儡們按照電腦的命令列事。
+ttresearch.page.GOLEM_CONNECTOR.1=為了讓聯結器綁定傀儡，你需要製造一種特殊的工具。你稱其為向量變換綁定器。<BR><BR>手持該工具右擊聯結器，跟著按住shift右擊目標傀儡，兩者就會相互綁定，能夠進行接下來的操作。傀儡受到控制的範圍相當遠，足有三十格！
 ttresearch.page.GOLEM_CONNECTOR.2=如拿著其他方塊右擊聯結器，則會將它偽裝成所持方塊的樣子。空手再次右擊就能移除偽裝。
 ttresearch.page.GOLEM_CONNECTOR.3=<BR><BR>以方便故，該方塊所涉及之電腦模組操作函式皆列諸外接網頁。按下回車即可帶你進入相關頁面。<BR><BR>不幸的是，某些作業系統下超連結功能可能失效。若是，則請在瀏覽器中鍵入"vazkii.us/tt/docs.php"來進行存取相關頁面。
 # Note: For people who localize the mod. If you have custom documentation, feel free to include in your PR a
@@ -273,7 +273,7 @@ ttresearch.page.GASEOUS_SHADOW.0=對紛繁難懂的影的研究讓你能夠透�
 # -- FUME DISSIPATOR
 ttresearch.name.GAS_REMOVER=煙霧驅散器
 ttresearch.lore.GAS_REMOVER=高須龍兒的好幫手
-ttresearch.page.GAS_REMOVER.0=在製作出光明氣瓶和暗影氣瓶後，你發現如何驅散這些氣體成了麻煩。於是你發明瞭這件工具，手持它，按住shift加右鍵便可以驅散附近所有氣體。
+ttresearch.page.GAS_REMOVER.0=在製作出光明氣瓶和暗影氣瓶後，你發現如何驅散這些氣體成了麻煩。於是你發明了這件工具，手持它，按住shift加右鍵便可以驅散附近所有氣體。
 
 # -- SPELLBINDING CLOTH
 ttresearch.name.SPELL_CLOTH=祛魔之布
@@ -293,7 +293,7 @@ ttresearch.page.FOCUS_FLIGHT.0=研究風雷劍過程中積累的豐富知識讓�
 # -- WAND FOCUS: DISLOCATION
 ttresearch.name.FOCUS_DISLOCATION=法杖核心：轉移
 ttresearch.lore.FOCUS_DISLOCATION=在頭腦中構築堡壘因此它從不會崩塌。
-ttresearch.page.FOCUS_DISLOCATION.0=基於等價交換核心。你製作了這種新型的法杖核心。相比前者，新的法杖核心不但能夠儲存被施法物件的資訊，還能儲存被施法物件本身，並允許你將其放置到任意地方。<BR><BR>想要轉移一個方塊，需要先手持法杖右擊它。然後再右擊其他某處。這個法杖核心允許你轉移近乎任意方塊，包括箱子和刷怪籠。
+ttresearch.page.FOCUS_DISLOCATION.0=基於等價交換核心。你製作了這種新型的法杖核心。相比前者，新的法杖核心不但能夠儲存被施法對象的資訊，還能儲存被施法對象本身，並允許你將其放置到任意地方。<BR><BR>想要轉移一個方塊，需要先手持法杖右擊它。然後再右擊其他某處。這個法杖核心允許你轉移近乎任意方塊，包括箱子和刷怪籠。
 ttresearch.page.FOCUS_DISLOCATION.1=只在拾起方塊時才會消耗Vis。放置時並無消耗。<BR><BR>由於轉移需要消耗一定的能量，類似箱子和熔爐這樣帶有方塊附加值的方塊的消耗將是平常的5倍。刷怪籠的消耗則高達20倍。
 
 # -- TALISMAN OF REMEDIUM
@@ -314,8 +314,8 @@ ttresearch.page.FOCUS_TELEKINESIS.0=你製作了一種法杖核心能夠使用�
 # -- KINETIC ATTRACTION
 ttresearch.name.MAGNETS=奧術磁鐵
 ttresearch.lore.MAGNETS=啥原理呢？
-ttresearch.page.MAGNETS.0=在研究念力核心時，你試圖將相關知識應用到能夠向磁鐵那樣吸引物品或者生物的新裝置上。於是你發明瞭這兩臺新裝置。<BR><BR>它們都具有兩種狀態：北極（紅色）模式和南極（藍色）模式。紅色模式推開物品或者生物；藍色模式吸引物品或者生物。
-ttresearch.page.MAGNETS.1=你設計了兩種新裝置：奧術念力磁鐵以及奧術生物磁鐵、它們分佈針對物品或者生物有效。<BR><BR>奧術生物磁鐵支援一些更加複雜的機制，你可以手持鑄造法杖右鍵打開啟一個設定過濾的介面，可以選擇特定生物，如果可能還能設定該生物是否成年。裝置使用的模板可以使用靈魂模具右鍵生物得到。
+ttresearch.page.MAGNETS.0=在研究念力核心時，你試圖將相關知識應用到能夠向磁鐵那樣吸引物品或者生物的新裝置上。於是你發明了這兩臺新裝置。<BR><BR>它們都具有兩種狀態：北極（紅色）模式和南極（藍色）模式。紅色模式推開物品或者生物；藍色模式吸引物品或者生物。
+ttresearch.page.MAGNETS.1=你設計了兩種新裝置：奧術念力磁鐵以及奧術生物磁鐵、它們分佈針對物品或者生物有效。<BR><BR>奧術生物磁鐵支援一些更加複雜的機制，你可以手持鑄造法杖右鍵開啟一個設定過濾的介面，可以選擇特定生物，如果可能還能設定該生物是否成年。裝置使用的模板可以使用靈魂模具右鍵生物得到。
 
 # -- OSMOTIC ENCHANTER
 ttresearch.name.ENCHANTER=滲透附魔臺
@@ -437,12 +437,12 @@ ttresearch.page.SUMMON.1=透過製造注魔靈魂要素，無需消耗靈魂要�
 # -- TRANSVECTOR DISLOCATOR
 ttresearch.name.DISLOCATOR=向量轉位儀
 ttresearch.lore.DISLOCATOR=無需血魔法
-ttresearch.page.DISLOCATOR.0=透過研究Motion源質，你設法製造出一臺能夠交換方塊空間位置的裝置。<BR><BR>這臺裝置用起來類似向量變換介面，必須使用向量變換介面繫結器將它繫結到另一個位置，你可以透過法杖設定它的朝向，當接收到紅石訊號後它會將朝向的方塊與繫結位置的方塊交換位置。它也能夠傳輸這些位置上的實體（生物，船，礦車等）。<BR><BR>可以像偽裝向量變換介面那樣偽裝它。但它有更遠的工作範圍：高達16格。
+ttresearch.page.DISLOCATOR.0=透過研究Motion源質，你設法製造出一臺能夠交換方塊空間位置的裝置。<BR><BR>這臺裝置用起來類似向量變換介面，必須使用向量變換介面綁定器將它綁定到另一個位置，你可以透過法杖設定它的朝向，當接收到紅石訊號後它會將朝向的方塊與綁定位置的方塊交換位置。它也能夠傳輸這些位置上的實體（生物，船，礦車等）。<BR><BR>可以像偽裝向量變換介面那樣偽裝它。但它有更遠的工作範圍：高達16格。
 
 # -- HELMET OF REVEALING
 ttresearch.name.REVEALING_HELM=揭示之頭盔
 ttresearch.lore.REVEALING_HELM=這就是我不用PS的原因
-ttresearch.page.REVEALING_HELM.0=事實表明，揭示之護目鏡沒辦法防禦襲擊而來的殭屍。你認為已經有了解決方案：將護目鏡和神秘頭盔合二為一。好吧，事實證明不是看上去那麼簡單。需要施加一點點魔法來避免回饋迴圈，還需要再施加一點點魔法來防止脫落，但總的來說，它基本可以投入使用了。
+ttresearch.page.REVEALING_HELM.0=事實表明，揭示之護目鏡沒辦法防禦襲擊而來的殭屍。你認為已經有了解決方案：將護目鏡和神秘頭盔合二為一。好吧，事實證明不是看上去那麼簡單。需要施加一點點魔法來避免回饋循環，還需要再施加一點點魔法來防止脫落，但總的來說，它基本可以投入使用了。
 
 # -- THAUMIC REHABILITATOR
 ttresearch.name.REPAIRER=奧法修復臺
@@ -474,7 +474,7 @@ ttresearch.page.DIMENSION_SHARDS.0=類似主世界，地獄和終界同樣也有
 # -- ICHOR
 ttresearch.name.ICHOR=靈液
 ttresearch.lore.ICHOR=神之血
-ttresearch.page.ICHOR.0=涉獵神秘學的全部科類，進行廣泛的研究，你發現了一種物質，你認為它將是你今後竭力研究的物件。<BR><BR>這種極端強大的物質，你名之為“靈液”，蘊含著來自地獄之星的天然覺醒之力。你確信今後它將會被廣泛應用於不計其數的裝置。
+ttresearch.page.ICHOR.0=涉獵神秘學的全部科類，進行廣泛的研究，你發現了一種物質，你認為它將是你今後竭力研究的對象。<BR><BR>這種極端強大的物質，你名之為“靈液”，蘊含著來自地獄之星的天然覺醒之力。你確信今後它將會被廣泛應用於不計其數的裝置。
 
 # -- ICHORCLOTH
 ttresearch.name.ICHOR_CLOTH=靈布
@@ -530,7 +530,7 @@ ttresearch.page.CAT_AMULET.0=沒費多久功夫，你就想出法子讓那些你
 # -- ICHORIUM TOOLS
 ttresearch.name.ICHOR_TOOLS=靈寶工具
 ttresearch.lore.ICHOR_TOOLS=設計的巔峰
-ttresearch.page.ICHOR_TOOLS.0=你發現瞭如何利用靈寶製作工具。這些工具非常強大，比鑽石做的還了不起，更了不起的是，還不用壞。<BR><BR>要製作這樣了不起的工具，木棍當手柄就不太合適了，你決定換成銀樹杖芯來代替。
+ttresearch.page.ICHOR_TOOLS.0=你發現了如何利用靈寶製作工具。這些工具非常強大，比鑽石做的還了不起，更了不起的是，還不用壞。<BR><BR>要製作這樣了不起的工具，木棍當手柄就不太合適了，你決定換成銀樹杖芯來代替。
 
 # -- AWAKENED ICHORIUM PICKAXE
 ttresearch.name.ICHOR_PICK_GEM=覺醒靈寶鎬
@@ -563,7 +563,7 @@ ttresearch.page.ICHOR_POUCH.0=透過灌注行動式洞穴核心的魔力，你�
 # -- BLACK HOLE RING
 ttresearch.name.BLOCK_TALISMAN=黑洞指環
 ttresearch.lore.BLOCK_TALISMAN=頭腦所不能承受之壓
-ttresearch.page.BLOCK_TALISMAN.0=這枚指環能夠被用來壓縮放置任意類型的方塊。手持它拿著某種方塊右擊即可建立繫結關係，此後按住右鍵就能將物品欄中的數量超過一個堆疊的同類方塊收諸其內，並會保留至少一個堆疊於物品欄。收入的物品透過右擊可以放回物品欄，也可以直接放置在地上。<BR><BR>它最多能容納超過2百萬同類型的方塊，這下子不會存在圓石沒地方擱的問題了吧。護身符空置時按住shift右擊可以切換繫結物件。
+ttresearch.page.BLOCK_TALISMAN.0=這枚指環能夠被用來壓縮放置任意類型的方塊。手持它拿著某種方塊右擊即可建立綁定關係，此後按住右鍵就能將物品欄中的數量超過一個堆疊的同類方塊收諸其內，並會保留至少一個堆疊於物品欄。收入的物品透過右擊可以放回物品欄，也可以直接放置在地上。<BR><BR>它最多能容納超過2百萬同類型的方塊，這下子不會存在圓石沒地方擱的問題了吧。護身符空置時按住shift右擊可以切換綁定對象。
 
 # -- WORLDSHAPER'S LOOKING GLASS
 ttresearch.name.PLACEMENT_MIRROR=世界塑造者的觀察鏡
@@ -594,7 +594,7 @@ ttresearch.page.WARP_GATE.1=為方便仙域之門定位，需要用仙域珍珠�
 # -- WAND FOCUS: RECALL
 ttresearch.name.FOCUS_RECALL=法杖核心：仙域召喚
 ttresearch.lore.FOCUS_RECALL=爐石居處即家園
-ttresearch.page.FOCUS_RECALL.0=使用仙域之門傳送固然很好，但你決心更進一步，製作一種用於傳送的核心，讓你無論身處何地都能進行傳送。<BR><BR>如事先將繫結好後的仙域珍珠放入施法者的快捷欄內，經過短暫的吟唱後，就能夠將施法者傳送到繫結位置，猶如踏入仙域之門一般。當然，傳送是以消耗Vis為代價的。
+ttresearch.page.FOCUS_RECALL.0=使用仙域之門傳送固然很好，但你決心更進一步，製作一種用於傳送的核心，讓你無論身處何地都能進行傳送。<BR><BR>如事先將綁定好後的仙域珍珠放入施法者的快捷欄內，經過短暫的吟唱後，就能夠將施法者傳送到綁定位置，猶如踏入仙域之門一般。當然，傳送是以消耗Vis為代價的。
 
 # -- FIRE
 ttresearch.name.FIRE_IGNIS=元素之焰：離火
@@ -626,7 +626,7 @@ ttresearch.lore.INFUSED_POTIONS=誰提起的蜜蜂？沒人說過蜜蜂。
 ttresearch.page.INFUSED_POTIONS.0=將魔力碎片注入平凡的作物你便能夠創造出全新形式的作物。這些種子生長出的作物能夠收穫許多種類的物品。每種源質都對應諸多不同類型的物品。
 ttresearch.page.INFUSED_POTIONS.1=你只能直接做出元始源質種子，但其他類型的種子可以透過培育得到。當收穫成熟作物時，作物含有的魔法物質會殘存於土壤中。在殘存大量魔法物質的土壤中種植作物，殘存源質與新種植作物所含源質會融合，因而生成新類型的蘊魔種子。
 ttresearch.page.INFUSED_POTIONS.2=培育作物因不同的源質傾向將會受特定效果影響。Terra源質可以增加土壤中魔法物質的殘留量。Ignis源質有助於融合源質的形成。Ordo源質增加產量。Perditio源質增加種子掉落量。Aer源質使得作物受其他源質的影響效果更顯著。同一株作物受源質影響所產生的傾向不超過50點。
-ttresearch.page.INFUSED_POTIONS.3=有兩種方法能夠賦予作物元始源質傾向。首先，作物會偶然地受相鄰特定源質作物的影響而產生傾向，然而以這種方式同一株植物最多隻能增加同種源質傾向5點。
+ttresearch.page.INFUSED_POTIONS.3=有兩種方法能夠賦予作物元始源質傾向。首先，作物會偶然地受相鄰特定源質作物的影響而產生傾向，然而以這種方式同一株植物最多只能增加同種源質傾向5點。
 ttresearch.page.INFUSED_POTIONS.4=另外，作物還會直接抽走臨近作物的要素傾向，被抽走要素傾向的作物必須擁有相等或更多的要素傾向點。
 ttresearch.page.INFUSED_POTIONS.5=有些作物會產出特殊的穀物，可用於釀造藥水。<BR>地元藥水會在攻擊你的怪物與你之間召喚出障礙物。<BR>火元藥水會讓你的敵人陷入灼燒火球的包圍。<BR>風元藥水會讓你的敵人一衝飛天。<BR>水元藥水則會凝固鄰近的岩漿。
 

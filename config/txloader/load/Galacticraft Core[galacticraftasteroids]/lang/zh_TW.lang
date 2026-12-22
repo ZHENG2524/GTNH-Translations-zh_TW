@@ -110,7 +110,7 @@ gui.message.range.name=範圍: %dm
 gui.message.notEnoughEnergy.name=能量不足
 gui.message.targetNoEnergy.name=目標沒有足夠的能量
 gui.message.grapple.fail=我需要有足夠的線來丟擲攀緣鉤爪！
-gui.message.astroMiner.fail=該基地已經繫結過太空採礦機
+gui.message.astroMiner.fail=該基地已經綁定過太空採礦機
 gui.message.astroMiner1.fail=停泊區已經被佔用: 
 gui.message.astroMiner1A.fail=太空採礦機的行進路線被阻擋:
 gui.message.astroMiner2.fail=有一臺太空採礦機是多餘的！
@@ -132,12 +132,12 @@ gui.miner.docking=停泊中
 gui.miner.mined=採集完成
 
 tile.treasureT3.description=3階寶箱目前無法使用.
-tile.walkway.description=通道現作為裝飾,可在保持太空主題的同時,用於連線方塊.
+tile.walkway.description=通道現作為裝飾,可在保持太空主題的同時,用於連接方塊.
 tile.walkwayAluminumWire.description=鋁線通道在其可行走的表面下可佈置線纜.
 tile.walkwayOxygenPipe.description=氧氣管道在其可行走的表面下可佈置管道.
-tile.beamReflector.description=能量射束反射器用於改變源頭來的雷射束的方向.右擊以在不同目標間迴圈切換.
-tile.beamReceiver.description=能量射束接收器連線到機器以輸入和輸出能量,使用雷射束傳輸能量.
-tile.telepadShort.description=短距離傳送臺可用於短距離傳送(250格),將玩家和其他生物傳送至其他已建立連線的傳送臺.
+tile.beamReflector.description=能量射束反射器用於改變源頭來的雷射束的方向.右擊以在不同目標間循環切換.
+tile.beamReceiver.description=能量射束接收器連接到機器以輸入和輸出能量,使用雷射束傳輸能量.
+tile.telepadShort.description=短距離傳送臺可用於短距離傳送(250格),將玩家和其他生物傳送至其他已建立連接的傳送臺.
 tile.minerBase.description=太空採礦機基地用於停靠太空採礦機。它很大……嘗試用它們做一個2x2x2的立方體
 
 # SCHEMATICS

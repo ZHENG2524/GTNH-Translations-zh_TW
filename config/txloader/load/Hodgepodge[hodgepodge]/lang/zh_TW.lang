@@ -43,9 +43,9 @@ hodgepodge.soundsmenu.hrtf.tooltip=啟用耳機專屬音訊演算法，模擬來
 hodgepodge.soundsmenu.output_limiter=輸出限制
 hodgepodge.soundsmenu.output_limiter.tooltip=僅在即將產生爆音時，自動衰減混音總音量，避免機器轟鳴、爆炸等多個巨響重疊時造成刺耳雜音。預設跟隨 OpenAL 裝置設定。需依賴 lwjgl3ify 模組。
 hodgepodge.soundsmenu.environmental_reverb=環境混響
-hodgepodge.soundsmenu.environmental_reverb.tooltip=根據你所處空間的封閉程度，為定位聲效新增回聲，讓洞穴與室內聽起來不那麼幹癟。更改此設定後，請重新整理音訊，以更新正在播放的音效。
+hodgepodge.soundsmenu.environmental_reverb.tooltip=根據你所處空間的封閉程度，為定位聲效新增回聲，讓洞穴與室內聽起來不那麼乾癟。更改此設定後，請重新整理音訊，以更新正在播放的音效。
 hodgepodge.soundsmenu.reverb_strength=混響量
-hodgepodge.soundsmenu.reverb_strength.tooltip=控制環境回聲可以變得多強。更改會實時生效。預設值：30%%。
+hodgepodge.soundsmenu.reverb_strength.tooltip=控制環境回聲可以變得多強。更改會即時生效。預設值：30%%。
 hodgepodge.soundsmenu.downmix_stereo=立體聲縮混
 hodgepodge.soundsmenu.downmix_stereo.tooltip=在載入時，將位置立體聲效轉換為單聲道。這會將其解碼後的記憶體佔用減半，並讓舊版 OpenAL 能在 3D 空間中定位它們。流式音樂和唱片將保持不變。重新整理聲音以過載快取的音訊。
 hodgepodge.soundsmenu.spatialize_stereo=空間化立體聲
@@ -86,7 +86,7 @@ hodgepodge.debug.crash.count.6=時間到，按下任意按鍵以使得遊戲崩�
 hodgepodge.debug.crash.cancel=崩潰已取消。
 hodgepodge.debug.copy_location.message=已複製座標到剪貼簿。
 
-hodgepodge.debug.help.message=按鍵繫結：
+hodgepodge.debug.help.message=按鍵綁定：
 hodgepodge.debug.help.0=F3 = 開啟除錯螢幕
 hodgepodge.debug.help.1=Shift + F3 = 開啟除錯螢幕並顯示效能分析器圖表
 hodgepodge.debug.help.angelica=Alt + F3 = [Angelica] 開啟除錯螢幕並顯示FPS/TPS圖表

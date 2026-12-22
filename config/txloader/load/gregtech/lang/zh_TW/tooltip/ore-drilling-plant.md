@@ -1,0 +1,10 @@
+工作範圍：最大{color_range:{var:chunk_diameter}x{var:chunk_diameter}}區塊（{color_range:{var:block_diameter}x{var:block_diameter}}格）
+區塊載入模式下，工作區域中心為最靠近採礦場的區塊角落
+需要{color_key:鑽井液}來執行
+採礦場輸出的粉碎礦石數量約為正常處理的{color_speed:~{var:ore_multiplier}x}
+增產（時運）{color_amount:{var:fortune}}。只對貧瘠礦有效
+基礎工作週期：{color_time:{var:cycle_time}}
+{hr}
+使用{white:螺絲刀}調整採礦範圍
+使用{white:電烙鐵}關閉區塊載入模式
+使用{white:剪線鉗}關閉/啟用圓石回填功能
